@@ -1,0 +1,97 @@
+{
+  "format_version": "0.1",
+  "id": "xerj",
+  "name": "XERJ",
+  "kind": "product",
+  "layers": [
+    "knowledge-rag",
+    "skills-mcp",
+    "storage-db"
+  ],
+  "does": "Self-hosted Rust search engine with BM25 full-text, vector and hybrid retrieval over indexed documents and facts, plus an MCP server and Elasticsearch-compatible API.",
+  "pieces": [
+    {
+      "piece": "XERJ search node",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps",
+          "notes": "Self-hosted server binary; deployment and access controls separate."
+        }
+      ],
+      "holds_data": true
+    },
+    {
+      "piece": "XERJ MCP client-side bridge",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps",
+          "notes": "Stdio bridge runs on the MCP client's host and talks to the node."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "Open-source server; optional compute and hosting costs separate."
+  },
+  "links": {
+    "official": "https://xerj.org",
+    "repo": "https://github.com/xerj-org/xerj"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "README advertises release candidates; full release lifecycle not verified."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/xerj-org/xerj",
+        "accessed": "2026-12-19 21:57 Pacific",
+        "type": "official-repo",
+        "marker": "Local-first search engine and MCP server for AI agents.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/xerj-org/xerj",
+        "accessed": "2026-12-19 21:57 Pacific",
+        "type": "official-repo",
+        "marker": "the node index its own storage",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/xerj-org/xerj",
+        "accessed": "2026-12-19 21:57 Pacific",
+        "type": "official-repo",
+        "marker": "Prebuilt for Linux, macOS and Windows",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/xerj-org/xerj/main/LICENSE",
+        "accessed": "2026-12-19 22:06 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/xerj-org/xerj",
+        "accessed": "2026-12-19 21:57 Pacific",
+        "type": "official-repo",
+        "marker": "speaks MCP over stdio and proxies to the node",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "knowledge-rag: lexical, vector and hybrid retrieval; skills-mcp: documented stdio MCP server; storage-db: node stores indexes and records in its data directory, not a canonical authority record. Do not infer source-capture because operation-specific admission/rights are not established. Do not infer web-search, task-graph, notes, or agent-workspace. No installation, security or benchmark qualification. The optional remote reranker sends result text to its provider; not a local-only feature if enabled.",
+  "checked": "2026-12-19"
+}
