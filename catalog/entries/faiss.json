@@ -1,0 +1,75 @@
+{
+  "format_version": "0.1",
+  "id": "faiss",
+  "name": "Faiss",
+  "kind": "library",
+  "layers": [
+    "knowledge-rag"
+  ],
+  "does": "C++ library with Python wrappers for similarity search and clustering over dense vectors, including exact and approximate indexes.",
+  "pieces": [
+    {
+      "piece": "Faiss library",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps",
+          "notes": "Self-hosted library; verify compatible binary/runtime."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "Open-source library; compute, memory and storage costs separate."
+  },
+  "links": {
+    "official": "https://faiss.ai",
+    "repo": "https://github.com/facebookresearch/faiss"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Repository and licensing read; no release maturity or runtime qualification."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/facebookresearch/faiss",
+        "accessed": "2026-12-19 21:57 Pacific",
+        "type": "official-repo",
+        "marker": "efficient similarity search and clustering of dense vectors",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/facebookresearch/faiss/main/LICENSE",
+        "accessed": "2026-12-19 22:06 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/facebookresearch/faiss",
+        "accessed": "2026-12-19 21:57 Pacific",
+        "type": "official-repo",
+        "marker": "single server",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/facebookresearch/faiss",
+        "accessed": "2026-12-19 21:57 Pacific",
+        "type": "official-repo",
+        "marker": "precompiled libraries for Pypi in Python",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Knowledge-rag: vector retrieval in an application. Not storage-db: an index library does not supply the authoritative source database, permission model, or document store. No task-graph, skills-mcp, model-access or web-search layer inferred. Device/runtime and exact release compatibility not checked.",
+  "checked": "2026-12-19"
+}
