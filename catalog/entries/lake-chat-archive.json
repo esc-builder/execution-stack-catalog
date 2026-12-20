@@ -1,0 +1,93 @@
+{
+  "format_version": "0.4",
+  "id": "lake-chat-archive",
+  "name": "Lake (chat archive)",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag",
+    "context-delivery",
+    "skills-mcp"
+  ],
+  "does": "Local ChatGPT and Claude conversation import and SQLite search with keyword, local embeddings, context blocks and bounded read-only MCP.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit c34fb17f7c13 dated 2026-12-06; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/temanhattan/Lake/blob/c34fb17f7c134662dc7faa69e7902c27a66f76a5/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Imports** ChatGPT conversation JSON",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/temanhattan/Lake/blob/c34fb17f7c134662dc7faa69e7902c27a66f76a5/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Searches** with SQLite FTS5 and local embedding vectors",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/temanhattan/Lake/blob/c34fb17f7c134662dc7faa69e7902c27a66f76a5/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "read-only MCP tools over stdio",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/temanhattan/Lake/blob/c34fb17f7c134662dc7faa69e7902c27a66f76a5/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "build context blocks",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/temanhattan/Lake/blob/c34fb17f7c134662dc7faa69e7902c27a66f76a5/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/temanhattan/Lake/commits/c34fb17f7c134662dc7faa69e7902c27a66f76a5",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-12-06T15:20:37Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/temanhattan/Lake",
+    "repo": "https://github.com/temanhattan/Lake"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Windows, macOS and Linux setup documented. Embeddings and generated cards require configured local Ollama; keyword retrieval does not. Pattern redaction not a guarantee; original text and backups need protection. Brand separately reserved. Producer benchmark is not independent. Does not establish hosted account capture or branch fidelity."
+  },
+  "notes": "Windows, macOS and Linux setup documented. Embeddings and generated cards require configured local Ollama; keyword retrieval does not. Pattern redaction not a guarantee; original text and backups need protection. Brand separately reserved. Producer benchmark is not independent. Does not establish hosted account capture or branch fidelity. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

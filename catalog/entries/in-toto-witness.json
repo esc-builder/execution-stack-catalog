@@ -1,0 +1,82 @@
+{
+  "format_version": "0.4",
+  "id": "in-toto-witness",
+  "name": "In-toto Witness",
+  "kind": "product",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "CLI generates signed software-supply-chain provenance attestations and verifies artifact policy using embedded OPA Rego.",
+  "pieces": [
+    {
+      "piece": "CLI runtime",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit 1eaafd56616b dated 2026-09-21; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/in-toto/witness/blob/1eaafd56616bdf6c136e80ab92a9a0944e6c0ced/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Witness is a dynamic CLI tool",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/in-toto/witness/blob/1eaafd56616bdf6c136e80ab92a9a0944e6c0ced/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "with embedded support for OPA Rego",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/in-toto/witness/blob/1eaafd56616bdf6c136e80ab92a9a0944e6c0ced/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Attestation storage with",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/in-toto/witness/blob/1eaafd56616bdf6c136e80ab92a9a0944e6c0ced/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/in-toto/witness/commits/1eaafd56616bdf6c136e80ab92a9a0944e6c0ced",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-09-21T18:33:19Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/in-toto/witness",
+    "repo": "https://github.com/in-toto/witness"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Captures build-pipeline attestations, not general conversation or registry history. No inherent task board, human yes or generic database. Archivista storage is separate. Process tracing is experimental; signed evidence is not proof of owner intent."
+  },
+  "notes": "Captures build-pipeline attestations, not general conversation or registry history. No inherent task board, human yes or generic database. Archivista storage is separate. Process tracing is experimental; signed evidence is not proof of owner intent. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

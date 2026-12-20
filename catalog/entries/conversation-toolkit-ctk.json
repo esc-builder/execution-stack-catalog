@@ -1,0 +1,93 @@
+{
+  "format_version": "0.4",
+  "id": "conversation-toolkit-ctk",
+  "name": "Conversation Toolkit (CTK)",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "chat-client",
+    "knowledge-rag",
+    "skills-mcp"
+  ],
+  "does": "Multi-provider conversation import/export and tree editing with SQLite FTS, CLI/TUI chat, branch preservation, search and optional MCP.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit dcf2c70bdfee dated 2026-10-25; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/queelius/ctk/blob/dcf2c70bdfee94a3cfbaab27f87be73994e768d4/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Import, store, search, branch, and export",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/queelius/ctk/blob/dcf2c70bdfee94a3cfbaab27f87be73994e768d4/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Universal Tree Format",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/queelius/ctk/blob/dcf2c70bdfee94a3cfbaab27f87be73994e768d4/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MCP Server**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/queelius/ctk/blob/dcf2c70bdfee94a3cfbaab27f87be73994e768d4/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "SQLite + FTS5",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/queelius/ctk/blob/dcf2c70bdfee94a3cfbaab27f87be73994e768d4/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/queelius/ctk/commits/dcf2c70bdfee94a3cfbaab27f87be73994e768d4",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-10-25T07:02:43Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/queelius/ctk",
+    "repo": "https://github.com/queelius/ctk"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Can edit, branch and delete conversations; do not expose write-capable interfaces to evidence archive. Export path selection can choose subset; tree format supports all paths but exact provider-specific fidelity remains untested. Storage internal to this application, not a generic database engine."
+  },
+  "notes": "Can edit, branch and delete conversations; do not expose write-capable interfaces to evidence archive. Export path selection can choose subset; tree format supports all paths but exact provider-specific fidelity remains untested. Storage internal to this application, not a generic database engine. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

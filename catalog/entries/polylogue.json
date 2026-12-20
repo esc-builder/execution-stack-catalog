@@ -1,0 +1,93 @@
+{
+  "format_version": "0.4",
+  "id": "polylogue",
+  "name": "Polylogue",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag",
+    "context-delivery",
+    "skills-mcp"
+  ],
+  "does": "Local session archive and web UI imports vendor exports and local agent files/hooks, retains original bytes, and exposes search, annotations and archive-derived briefs via CLI and MCP.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit 22729496d638 dated 2026-12-16; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/Sinity/polylogue/blob/22729496d638ca974bfd3a4fa05823e72026858a/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "keeps the\noriginal bytes",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/Sinity/polylogue/blob/22729496d638ca974bfd3a4fa05823e72026858a/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "the command line, over MCP",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/Sinity/polylogue/blob/22729496d638ca974bfd3a4fa05823e72026858a/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "a brief\ndrawn from the archive",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/Sinity/polylogue/blob/22729496d638ca974bfd3a4fa05823e72026858a/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Exports you download",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/Sinity/polylogue/blob/22729496d638ca974bfd3a4fa05823e72026858a/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/Sinity/polylogue/commits/22729496d638ca974bfd3a4fa05823e72026858a",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-12-16T16:11:47Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/Sinity/polylogue",
+    "repo": "https://github.com/Sinity/polylogue"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Standalone SQLite and byte store documented; primary Sinex mode is planned, not established. Browser extension route is a separate sensitive capture route; permission not inferred. Nix/Cargo documented; Windows support unverified. MCP can annotate history, so it is not claimed read-only."
+  },
+  "notes": "Standalone SQLite and byte store documented; primary Sinex mode is planned, not established. Browser extension route is a separate sensitive capture route; permission not inferred. Nix/Cargo documented; Windows support unverified. MCP can annotate history, so it is not claimed read-only. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

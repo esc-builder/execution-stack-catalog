@@ -1,0 +1,94 @@
+{
+  "format_version": "0.4",
+  "id": "in-toto-archivista",
+  "name": "In-toto Archivista",
+  "kind": "product",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Stores signed in-toto attestations and exposes their metadata and relationships through GraphQL. Supports separate SQL and object-store backends.",
+  "pieces": [
+    {
+      "piece": "Attestation server and configured backing storage",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps",
+          "notes": "Documentation describes cloud/infrastructure deployments."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit e7211a0d5f3d dated 2026-09-04; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/in-toto/archivista/blob/e7211a0d5f3d6e29f120d2bde1ce8e43c5861164/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Store and retrieve in-toto attestations",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/in-toto/archivista/blob/e7211a0d5f3d6e29f120d2bde1ce8e43c5861164/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Query for relationships between attestations via a GraphQL API",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/in-toto/archivista/blob/e7211a0d5f3d6e29f120d2bde1ce8e43c5861164/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Support for MySQL and Postgres database backends",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/in-toto/archivista/blob/e7211a0d5f3d6e29f120d2bde1ce8e43c5861164/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Support for S3-compatible object storage",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/in-toto/archivista/blob/e7211a0d5f3d6e29f120d2bde1ce8e43c5861164/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/in-toto/archivista/commits/e7211a0d5f3d6e29f120d2bde1ce8e43c5861164",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-09-04T12:48:36Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/in-toto/archivista",
+    "repo": "https://github.com/in-toto/archivista"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Public test instance data is open with no SLA. Local Docker Compose option uses separately hosted backing services. This is a dedicated attestation store, not a general record journal, backup or assistant retrieval service."
+  },
+  "notes": "Public test instance data is open with no SLA. Local Docker Compose option uses separately hosted backing services. This is a dedicated attestation store, not a general record journal, backup or assistant retrieval service. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

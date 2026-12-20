@@ -4,7 +4,8 @@
   "name": "Qdrant",
   "kind": "product",
   "layers": [
-    "knowledge-rag"
+    "knowledge-rag",
+    "storage-db"
   ],
   "does": "Open-source vector database with its own server, also offered as a hosted cloud.",
   "pieces": [
@@ -175,6 +176,13 @@
         "type": "official-repo",
         "marker": "Cloudflare Workers (OpenAPI only)",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/qdrant/qdrant/blob/master/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "vector similarity search engine and vector database",
+        "read": "full"
       }
     ]
   },
@@ -187,10 +195,10 @@
     "Pricing page drops the free cloud tier.",
     "Proposed check (not executed): determine whether a collection-level snapshot also restores aliases; verify scope and compatibility for the selected release and deployment."
   ],
-  "checked": "2026-12-06",
+  "checked": "2026-12-19",
   "provider": {
     "regions": "Pricing comparison lists AWS, Azure and GCP for managed cloud; exact selected region not verified.",
     "move_off": "Collection snapshots include points, payloads and configuration but exclude aliases; distributed collections require per-node snapshots. Full storage snapshots include aliases. Verify selected cloud-plan export and restore compatibility. Free clusters do not have scheduled backups; documentation directs free users to snapshots. Cloud scheduled backups have configurable retention; CLI/API documented 1–365 days, API may retain indefinitely when omitted. Verify actual plan and restore target before relying on them."
   },
-  "notes": "2026-12-06: Qdrant Cloud Inference lists free models all-minilm-l6-v2, multilingual-e5-small and qdrant/bm25, usable on free clusters; bge-m3 is not offered. The official JS REST client lists Cloudflare Workers support (OpenAPI only). Only these facts and the free-cluster inactivity rule were checked on this date."
+  "notes": "2026-12-06: Qdrant Cloud Inference lists free models all-minilm-l6-v2, multilingual-e5-small and qdrant/bm25, usable on free clusters; bge-m3 is not offered. The official JS REST client lists Cloudflare Workers support (OpenAPI only). Only these facts and the free-cluster inactivity rule were checked on this date.\n\nActual vector database; storage-db as vector data backend, not canonical task/decision authority. Snapshot API not independent backup by itself.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed."
 }

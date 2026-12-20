@@ -1,0 +1,91 @@
+{
+  "format_version": "0.4",
+  "id": "to-wit",
+  "name": "To Wit",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag"
+  ],
+  "does": "Archives Claude Code messages with SQLite FTS and optional LLM-generated metadata and Claude Code skill search.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-3.0-only",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit 1f306758a815 dated 2026-12-10; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/chrisbloom7/to-wit/blob/1f306758a815a90ffc6fdb68896da394a3f8c8e6/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "SQLite's full-text search",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/chrisbloom7/to-wit/blob/1f306758a815a90ffc6fdb68896da394a3f8c8e6/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "LLM-generated metadata",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/chrisbloom7/to-wit/blob/1f306758a815a90ffc6fdb68896da394a3f8c8e6/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Zero API cost is one setting away",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/chrisbloom7/to-wit/blob/1f306758a815a90ffc6fdb68896da394a3f8c8e6/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "other platforms (including Windows) are untested",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/chrisbloom7/to-wit/blob/1f306758a815a90ffc6fdb68896da394a3f8c8e6/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "GNU GENERAL PUBLIC LICENSE",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/chrisbloom7/to-wit/commits/1f306758a815a90ffc6fdb68896da394a3f8c8e6",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-12-10T21:51:30Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/chrisbloom7/to-wit",
+    "repo": "https://github.com/chrisbloom7/to-wit"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "macOS/Linux CI; Windows untested. LLM indexing enabled by default sends redacted text via Claude CLI and can incur cost. Tool result/file contents excluded; capped messages, skipped short/subagent sessions; not a lossless archive. Skill guidance is not claimed MCP server."
+  },
+  "notes": "macOS/Linux CI; Windows untested. LLM indexing enabled by default sends redacted text via Claude CLI and can incur cost. Tool result/file contents excluded; capped messages, skipped short/subagent sessions; not a lossless archive. Skill guidance is not claimed MCP server. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

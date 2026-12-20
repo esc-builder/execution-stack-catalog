@@ -1,0 +1,83 @@
+{
+  "format_version": "0.4",
+  "id": "chatgpt-archive-tools",
+  "name": "ChatGPT Archive Tools",
+  "kind": "product",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Browse exported ChatGPT chats and convert source ZIP-derived conversations to Markdown, HTML and JSON, with distinct latest and complete modes.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit 6bbaf695aaf1 dated 2026-07-16; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/jamesmoore/chatgpt-archive-tools/blob/6bbaf695aaf17f4ddfc036d4d6c7e3ebee88fc79/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Browse and search your ChatGPT exports in a web UI",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/jamesmoore/chatgpt-archive-tools/blob/6bbaf695aaf17f4ddfc036d4d6c7e3ebee88fc79/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Runs on Docker, Windows, Linux and MacOS",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/jamesmoore/chatgpt-archive-tools/blob/6bbaf695aaf17f4ddfc036d4d6c7e3ebee88fc79/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "There are two export modes",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/jamesmoore/chatgpt-archive-tools/blob/6bbaf695aaf17f4ddfc036d4d6c7e3ebee88fc79/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/jamesmoore/chatgpt-archive-tools/commits/6bbaf695aaf17f4ddfc036d4d6c7e3ebee88fc79",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-07-16T15:21:13Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/jamesmoore/chatgpt-archive-tools",
+    "repo": "https://github.com/jamesmoore/chatgpt-archive-tools"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Complete mode includes hidden alternate branches together and may not be coherent; latest selects one path. Output may overwrite files by name; original ZIP must be preserved. Search is user-facing archive browser; no assistant retrieval service documented."
+  },
+  "notes": "Complete mode includes hidden alternate branches together and may not be coherent; latest selects one path. Output may overwrite files by name; original ZIP must be preserved. Search is user-facing archive browser; no assistant retrieval service documented. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

@@ -1,0 +1,84 @@
+{
+  "format_version": "0.4",
+  "id": "aicrawl",
+  "name": "aicrawl",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag"
+  ],
+  "does": "Local CLI imports ChatGPT and Claude export files and several coding-agent transcripts, retains raw JSON and indexes message and extracted attachment text in SQLite. Also documents optional authenticated web synchronization.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit 27f8a01a662b dated 2026-12-17; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/veteranbv/aicrawl/blob/27f8a01a662b359d777a94a25721e44308d445a7/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "It preserves raw JSON payloads",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/veteranbv/aicrawl/blob/27f8a01a662b359d777a94a25721e44308d445a7/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "indexes searchable message and extracted attachment/file text with FTS5",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/veteranbv/aicrawl/blob/27f8a01a662b359d777a94a25721e44308d445a7/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "syncs recent ChatGPT and Claude web conversations",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/veteranbv/aicrawl/blob/27f8a01a662b359d777a94a25721e44308d445a7/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/veteranbv/aicrawl/commits/27f8a01a662b359d777a94a25721e44308d445a7",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-12-17T04:04:52Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/veteranbv/aicrawl",
+    "repo": "https://github.com/veteranbv/aicrawl"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Offline import route separate from browser synchronization. Browser/CDP route uses authenticated page context; no provider permission or authorization established. No inherent MCP service or general-purpose database management layer. README documents launchd scheduling; native Windows support unverified."
+  },
+  "notes": "Offline import route separate from browser synchronization. Browser/CDP route uses authenticated page context; no provider permission or authorization established. No inherent MCP service or general-purpose database management layer. README documents launchd scheduling; native Windows support unverified. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

@@ -5,7 +5,9 @@
   "kind": "product",
   "layers": [
     "context-delivery",
-    "knowledge-rag"
+    "knowledge-rag",
+    "source-capture",
+    "skills-mcp"
   ],
   "does": "Context service for agents: turns conversations, documents and work records into searchable, traceable knowledge and adds it to an agent's context through hooks, MCP, SDKs or a model gateway. Supports handoffs between agents.",
   "pieces": [
@@ -70,10 +72,24 @@
         "type": "official-repo",
         "marker": "Apache License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/oceanbase/powercontext/blob/master/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "gateway injects context and captures the conversation",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/oceanbase/powercontext/blob/master/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "through HTTP, MCP, Python, or Agent integrations",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "relations": {
     "overlaps": [
       "willder-core",
@@ -82,7 +98,7 @@
       "claude-mem"
     ]
   },
-  "notes": "The maintainers report 32.57% fewer tokens on 24 coding tasks in gateway mode; not independently checked, and a basic install does not reproduce that setup. The gateway sits in the model path and injects context, but it is not tagged as a model router. Search words: context broker. Nothing run.",
+  "notes": "The maintainers report 32.57% fewer tokens on 24 coding tasks in gateway mode; not independently checked, and a basic install does not reproduce that setup. The gateway sits in the model path and injects context, but it is not tagged as a model router. Search words: context broker. Nothing run.\n\nDocumented gateway and local hook capture, scoped to admitted agent input; native MCP service. Generated-memory approval is not generic action authorization.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed.",
   "version": {
     "latest": "1.6.3"
   },
