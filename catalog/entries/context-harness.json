@@ -5,7 +5,9 @@
   "kind": "product",
   "layers": [
     "context-delivery",
-    "knowledge-rag"
+    "knowledge-rag",
+    "source-capture",
+    "skills-mcp"
   ],
   "does": "Local-first archive and context tool for Codex and Claude Code conversations. Stable v0.1.7 documents Markdown archives, memory and sync state; current main also describes OKF indexes and trajectory exports.",
   "pieces": [
@@ -125,10 +127,24 @@
         "type": "official-release",
         "marker": "tag_name",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/yinjialu/context-harness/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "archives conversations from your local AI coding assistants",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/yinjialu/context-harness/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "four Agent-facing skills",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-11-24",
+  "checked": "2026-12-19",
   "links": {
     "official": "https://github.com/yinjialu/context-harness",
     "repo": "https://github.com/yinjialu/context-harness"
@@ -138,7 +154,7 @@
     "Archives and runtime are not separate in the supported installation.",
     "The current root LICENSE ceases to be MIT."
   ],
-  "notes": "Tagged v0.1.7 documents three skills, configurable data home, user/project hook scope and transcript-specific sync. Its package manifest specifies Python 3.11+ and no declared runtime dependencies; README uses uv. Current main separately documents OKF indexes, global instruction-file imports, additional adapter skill and structured trajectory exports. These newer main features are not established for v0.1.7.",
+  "notes": "Tagged v0.1.7 documents three skills, configurable data home, user/project hook scope and transcript-specific sync. Its package manifest specifies Python 3.11+ and no declared runtime dependencies; README uses uv. Current main separately documents OKF indexes, global instruction-file imports, additional adapter skill and structured trajectory exports. These newer main features are not established for v0.1.7.\n\nLocal assistant transcripts are normalized into archives; documented reusable skills are a tool-pack capability. This does not establish hosted conversation capture.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed.",
   "privacy": {
     "self_hostable": true,
     "data_location": "v0.1.7: separate configurable local data home stores conversation Markdown, memory and sync state. Main adds optional structured trajectory export files.",

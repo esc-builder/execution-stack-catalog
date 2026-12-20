@@ -5,7 +5,9 @@
   "kind": "product",
   "layers": [
     "knowledge-rag",
-    "context-delivery"
+    "context-delivery",
+    "source-capture",
+    "skills-mcp"
   ],
   "does": "Self-hosted or cloud search and context layer over 50+ work apps. Checks the asking person's permissions on each tool call, answers with citations, and serves the same context to agents over MCP and SDKs.",
   "pieces": [
@@ -72,17 +74,31 @@
         "type": "official-repo",
         "marker": "every \"ee\" folder",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pipeshub-ai/pipeshub-ai/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Connectors sync each source along with its permissions",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/pipeshub-ai/pipeshub-ai/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MCP tools",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "relations": {
     "overlaps": [
       "anythingllm",
       "powercontext"
     ]
   },
-  "notes": "The README reports first of 39 systems on EnterpriseRAG-Bench, run by Onyx; other results are its own. Search words: context layer. Nothing run.",
+  "notes": "The README reports first of 39 systems on EnterpriseRAG-Bench, run by Onyx; other results are its own. Search words: context layer. Nothing run.\n\nPermission-aware source synchronization, MCP service and tool approval policies documented. Does not establish particular provider permission, account plan or deployed coverage.\nEnterprise tool approval policies are mentioned, but a human yes/effect gate on the ordinary route is not established; approvals layer not added.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed.",
   "version": {
     "latest": "v1.3.0"
   },

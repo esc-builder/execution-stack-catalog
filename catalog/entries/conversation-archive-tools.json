@@ -1,0 +1,85 @@
+{
+  "format_version": "0.4",
+  "id": "conversation-archive-tools",
+  "name": "Conversation Archive Tools",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag",
+    "skills-mcp"
+  ],
+  "does": "Local Python tools normalize exported ChatGPT/Claude and coding-agent session files into independent SQLite FTS indexes, with an optional archive MCP server.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit 71e709e1a440 dated 2026-12-06; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/EthanDM/conversation-archive-tools/blob/71e709e1a440a84223e4cf3712023f9acc4b04a8/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "local Codex and Claude Code sessions into separate SQLite FTS5 databases",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/EthanDM/conversation-archive-tools/blob/71e709e1a440a84223e4cf3712023f9acc4b04a8/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "## Optional archive MCP",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/EthanDM/conversation-archive-tools/blob/71e709e1a440a84223e4cf3712023f9acc4b04a8/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Other providers' databases are refused",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/EthanDM/conversation-archive-tools/blob/71e709e1a440a84223e4cf3712023f9acc4b04a8/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/EthanDM/conversation-archive-tools/commits/71e709e1a440a84223e4cf3712023f9acc4b04a8",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-12-06T14:53:07Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/EthanDM/conversation-archive-tools",
+    "repo": "https://github.com/EthanDM/conversation-archive-tools"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Selected source fields excluded (Claude thinking, payloads, attachment content, account metadata). Search may refresh coding-session indexes unless requested read-only. Provider-specific snapshots and source retention remain separate; macOS paths are documented, native Windows setup not verified."
+  },
+  "notes": "Selected source fields excluded (Claude thinking, payloads, attachment content, account metadata). Search may refresh coding-session indexes unless requested read-only. Provider-specific snapshots and source retention remain separate; macOS paths are documented, native Windows setup not verified. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

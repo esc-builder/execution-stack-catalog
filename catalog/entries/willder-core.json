@@ -5,7 +5,8 @@
   "kind": "product",
   "layers": [
     "context-delivery",
-    "knowledge-rag"
+    "knowledge-rag",
+    "skills-mcp"
   ],
   "does": "Shared context layer for several agents: a short brief at task start with the scope's rules, decisions and recent writes; versioned facts with who wrote them; scoped, expiring agent tokens and an audit log. Connects over MCP.",
   "pieces": [
@@ -73,10 +74,17 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/willderai/willder-core/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "local stdio MCP server",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "relations": {
     "overlaps": [
       "powercontext",
@@ -85,7 +93,7 @@
       "graphiti"
     ]
   },
-  "notes": "Documented limits: access is decided in the application, not by the database; a connected source takes the access of the scope it lands in; conflicting writes are detected and announced, not settled. Search words: context broker, task brief. Nothing run.",
+  "notes": "Documented limits: access is decided in the application, not by the database; a connected source takes the access of the scope it lands in; conflicting writes are detected and announced, not settled. Search words: context broker, task brief. Nothing run.\n\nNative stdio MCP memory interface; token-gated scoped access is not a generic human approval mechanism.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed.",
   "version": {
     "latest": "v0.1.0"
   },

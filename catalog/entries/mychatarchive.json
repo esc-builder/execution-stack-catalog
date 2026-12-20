@@ -1,0 +1,94 @@
+{
+  "format_version": "0.4",
+  "id": "mychatarchive",
+  "name": "MyChatArchive",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag",
+    "context-delivery",
+    "skills-mcp"
+  ],
+  "does": "Imports hosted-provider exports and discovers certain local coding-agent sessions; local semantic embeddings and MCP provide archive search and context bundles.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "mixed",
+    "notes": "License file is AGPL-3.0; README states additional commercial/hosted license requirement; reconcile before relying on redistribution or commercial rights."
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit 9653c6ae535c dated 2026-08-05; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/1ch1n/mychatarchive/blob/9653c6ae535cff3422dc91ac58c6809c7d568d5d/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Import your chat exports from ChatGPT",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/1ch1n/mychatarchive/blob/9653c6ae535cff3422dc91ac58c6809c7d568d5d/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Generate vector embeddings locally",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/1ch1n/mychatarchive/blob/9653c6ae535cff3422dc91ac58c6809c7d568d5d/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Expose everything via an MCP server",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/1ch1n/mychatarchive/blob/9653c6ae535cff3422dc91ac58c6809c7d568d5d/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Full context bundle for a topic",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/1ch1n/mychatarchive/blob/9653c6ae535cff3422dc91ac58c6809c7d568d5d/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/1ch1n/mychatarchive/commits/9653c6ae535cff3422dc91ac58c6809c7d568d5d",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-08-05T03:20:29Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/1ch1n/mychatarchive",
+    "repo": "https://github.com/1ch1n/mychatarchive"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Cloud sync and hosted MCP described as roadmap. README states local AGPL licensing but also says commercial use/hosted service requires a commercial license; clarify conflicting terms before distribution. Local transcripts and embeddings are sensitive; no claim of complete attachment or branch fidelity."
+  },
+  "notes": "Cloud sync and hosted MCP described as roadmap. README states local AGPL licensing but also says commercial use/hosted service requires a commercial license; clarify conflicting terms before distribution. Local transcripts and embeddings are sensitive; no claim of complete attachment or branch fidelity. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

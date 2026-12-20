@@ -1,0 +1,93 @@
+{
+  "format_version": "0.4",
+  "id": "session-archive",
+  "name": "Session Archive",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag",
+    "context-delivery",
+    "skills-mcp"
+  ],
+  "does": "Imports ChatGPT and Claude exports into local searchable snapshots, exposes bounded read-only MCP and extractive handoff packets.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit d8a2614ffe2e dated 2026-09-22; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/CyberArchitecta/session-archive/blob/d8a2614ffe2ed5e19a91b03598e1d6a804749664/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Import ChatGPT and Claude exports into one searchable local archive",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/CyberArchitecta/session-archive/blob/d8a2614ffe2ed5e19a91b03598e1d6a804749664/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Read-only MCP over stdio and Streamable HTTP",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/CyberArchitecta/session-archive/blob/d8a2614ffe2ed5e19a91b03598e1d6a804749664/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "copy/download continuation packets",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/CyberArchitecta/session-archive/blob/d8a2614ffe2ed5e19a91b03598e1d6a804749664/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Alternative branches are excluded with a warning",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/CyberArchitecta/session-archive/blob/d8a2614ffe2ed5e19a91b03598e1d6a804749664/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/CyberArchitecta/session-archive/commits/d8a2614ffe2ed5e19a91b03598e1d6a804749664",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-09-22T11:53:21Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/CyberArchitecta/session-archive",
+    "repo": "https://github.com/CyberArchitecta/session-archive"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Current branch only, Claude thinking/tool blocks excluded, attachment bytes require explicit text import. Not native capture or restoration; OAuth state in memory, on-disk SQLite unencrypted, connectors can read the whole selected archive. Actual hosted workplace connector acceptance not established."
+  },
+  "notes": "Current branch only, Claude thinking/tool blocks excluded, attachment bytes require explicit text import. Not native capture or restoration; OAuth state in memory, on-disk SQLite unencrypted, connectors can read the whole selected archive. Actual hosted workplace connector acceptance not established. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

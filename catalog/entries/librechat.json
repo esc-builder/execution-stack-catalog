@@ -6,7 +6,8 @@
   "layers": [
     "chat-client",
     "skills-mcp",
-    "knowledge-rag"
+    "knowledge-rag",
+    "source-capture"
   ],
   "does": "Self-hosted chat application supporting local and remote model providers, MCP and background responses; some agent features are experimental or beta.",
   "pieces": [
@@ -181,11 +182,25 @@
         "type": "official-repo",
         "marker": "services:",
         "read": "full"
+      },
+      {
+        "url": "https://github.com/LibreChat-AI/LibreChat/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Import Conversations from LibreChat, ChatGPT, Chatbot UI",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/LibreChat-AI/LibreChat/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Export conversations as screenshots, markdown, text, json",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-11-24",
-  "notes": "Proposed catalog facts from selected source text. Hosting assumptions labeled; not an installation or readiness test. version.latest denotes newest visible release tag, not latest stable; v0.8.9 is explicitly a pre-release. Compose file at tag still references some rolling dev/latest images; pin/validate actual deployable release separately.",
+  "checked": "2026-12-19",
+  "notes": "Proposed catalog facts from selected source text. Hosting assumptions labeled; not an installation or readiness test. version.latest denotes newest visible release tag, not latest stable; v0.8.9 is explicitly a pre-release. Compose file at tag still references some rolling dev/latest images; pin/validate actual deployable release separately.\n\nDocumented official conversation import/export capability; no claim of complete source fidelity or hosted live capture.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed.",
   "relations": {
     "overlaps": [
       "open-webui"

@@ -1,0 +1,85 @@
+{
+  "format_version": "0.4",
+  "id": "ai-session-capture",
+  "name": "AI Session Capture",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag",
+    "skills-mcp"
+  ],
+  "does": "Scheduled parser for local coding-agent histories writes redacted Markdown and a SQLite FTS index with optional read-only MCP.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit fe55a1ec993f dated 2026-12-07; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/harcek/ai-session-capture/blob/fe55a1ec993fcd55cac4709a012c86f73119f5c2/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "a local search/MCP index",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/harcek/ai-session-capture/blob/fe55a1ec993fcd55cac4709a012c86f73119f5c2/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MCP server exposes four read-only query",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/harcek/ai-session-capture/blob/fe55a1ec993fcd55cac4709a012c86f73119f5c2/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "redacts",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/harcek/ai-session-capture/blob/fe55a1ec993fcd55cac4709a012c86f73119f5c2/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/harcek/ai-session-capture/commits/fe55a1ec993fcd55cac4709a012c86f73119f5c2",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-12-07T08:37:35Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/harcek/ai-session-capture",
+    "repo": "https://github.com/harcek/ai-session-capture"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Mac and Linux scheduling explicitly documented; Windows route unverified. Redaction drops some sensitive tool payloads, so resulting Markdown is not verbatim evidence; optional rsync can expose data to other hosts. Source locations and backup policy separate."
+  },
+  "notes": "Mac and Linux scheduling explicitly documented; Windows route unverified. Redaction drops some sensitive tool payloads, so resulting Markdown is not verbatim evidence; optional rsync can expose data to other hosts. Source locations and backup policy separate. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

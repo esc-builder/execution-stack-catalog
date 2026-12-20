@@ -5,7 +5,8 @@
   "kind": "product",
   "layers": [
     "context-delivery",
-    "knowledge-rag"
+    "knowledge-rag",
+    "skills-mcp"
   ],
   "does": "Local context layer that reopens a task as one bounded pack: objective, decisions, repository state, risks, proof and next move, with sources and what was left out. Command line first, with HTTP and MCP.",
   "pieces": [
@@ -67,10 +68,17 @@
         "type": "official-repo",
         "marker": "Apache License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/sheawinkler/ContextLattice/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "HTTP and MCP are companion integration surfaces",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-12-17",
+  "checked": "2026-12-19",
   "relations": {
     "overlaps": [
       "willder-core",
@@ -78,7 +86,7 @@
       "context-harness"
     ]
   },
-  "notes": "Search words: context broker, context pack. Nothing run.",
+  "notes": "Search words: context broker, context pack. Nothing run.\n\nNative MCP integration surface available; do not infer raw source acquisition from retrieval.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed.",
   "version": {
     "latest": "v5.2.0"
   },

@@ -1,0 +1,85 @@
+{
+  "format_version": "0.4",
+  "id": "cluede",
+  "name": "cluede",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag",
+    "skills-mcp"
+  ],
+  "does": "Preserves verbatim Claude Code transcript generations and indexes redacted text in SQLite FTS5 with four bounded MCP read tools.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Default-branch commit 4bd344aed54a dated 2026-12-17; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/dwisiswant0/cluede/blob/4bd344aed54af23783b507b35ff62902d266d3f4/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "It archives every transcript verbatim",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/dwisiswant0/cluede/blob/4bd344aed54af23783b507b35ff62902d266d3f4/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "four MCP tools: list, full-text search, read",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/dwisiswant0/cluede/blob/4bd344aed54af23783b507b35ff62902d266d3f4/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "It doesn't build on Windows",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/dwisiswant0/cluede/blob/4bd344aed54af23783b507b35ff62902d266d3f4/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/dwisiswant0/cluede/commits/4bd344aed54af23783b507b35ff62902d266d3f4",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-12-17T06:11:19Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/dwisiswant0/cluede",
+    "repo": "https://github.com/dwisiswant0/cluede"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "macOS/Linux only; no Windows build because sync lock uses flock. Raw archive unredacted and distinct from best-effort redacted index. Source is local Claude Code, not hosted consumer chat; read-only query does not imply all archive management commands are read-only."
+  },
+  "notes": "macOS/Linux only; no Windows build because sync lock uses flock. Raw archive unredacted and distinct from best-effort redacted index. Source is local Claude Code, not hosted consumer chat; read-only query does not imply all archive management commands are read-only. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}

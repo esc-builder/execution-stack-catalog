@@ -5,7 +5,9 @@
   "kind": "product",
   "layers": [
     "knowledge-rag",
-    "context-delivery"
+    "context-delivery",
+    "skills-mcp",
+    "source-capture"
   ],
   "does": "Agent memory system with local worker, observer and optional cloud synchronization.",
   "pieces": [
@@ -128,10 +130,24 @@
         "type": "official-repo",
         "marker": "The next session starts with a short index of what matters",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/thedotmack/claude-mem/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MCP Search Tools",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/thedotmack/claude-mem/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Keep secrets out of automatic capture",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-11-24",
+  "checked": "2026-12-19",
   "version": {
     "latest": "v16.1.2",
     "released": "2026-11-24",
@@ -149,5 +165,5 @@
     "Proposed check (not executed): unexpected outbound data transfer when sync, image inference and telemetry settings are disabled would falsify configured-local assumption.",
     "Proposed check (not executed): confirm observer trial, payment requirement and fallback against vendor terms."
   ],
-  "notes": "2026-12-17 layer check: also tagged context-delivery: a new session starts with a short index of earlier work."
+  "notes": "2026-12-17 layer check: also tagged context-delivery: a new session starts with a short index of earlier work.\n\nNative MCP search and local observation capture. Observations are processed/filtered; not a native full-fidelity raw archive.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed."
 }

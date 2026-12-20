@@ -9,7 +9,8 @@
     "skills-mcp",
     "task-graph",
     "workflow-automation",
-    "computer-control"
+    "computer-control",
+    "knowledge-rag"
   ],
   "does": "Open-source agent that builds its own skills, keeps persistent memory and searchable past conversations, works with many model providers and can reach you through messaging apps.",
   "pieces": [
@@ -158,6 +159,13 @@
         "type": "official-docs",
         "marker": "gives the agent a real web browser",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "FTS5 session search",
+        "read": "full"
       }
     ]
   },
@@ -171,6 +179,6 @@
     "UNRUN: With separate approval, inspect disposable profile paths for separate SQLite state; shared state would falsify named-profile separation.",
     "UNRUN: Inspect approval settings with harmless dummy command; compare documented mode semantics without bypassing safety."
   ],
-  "checked": "2026-11-24",
-  "notes": "2026-12-17 layer check: also tagged task-graph: its board promotes a task when the tasks before it are done. Also tagged workflow-automation: it runs tasks on a schedule. Desktop and browser control layer added 2026-12-18 from its own documentation; other facts were not rechecked then."
+  "checked": "2026-12-19",
+  "notes": "2026-12-17 layer check: also tagged task-graph: its board promotes a task when the tasks before it are done. Also tagged workflow-automation: it runs tasks on a schedule. Desktop and browser control layer added 2026-12-18 from its own documentation; other facts were not rechecked then.\n\nAgent memory retrieval and searchable session history are documented capabilities. Migration is separate from exact native export.\n2026-12-19: layer capabilities rechecked only; other catalog facts not refreshed."
 }

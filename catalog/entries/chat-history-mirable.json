@@ -1,0 +1,84 @@
+{
+  "format_version": "0.4",
+  "id": "chat-history-mirable",
+  "name": "Chat History (Mirable)",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "knowledge-rag"
+  ],
+  "does": "Local viewer and exporter for ChatGPT and Claude official exports, including full-text search and optional remote embedding retrieval.",
+  "pieces": [
+    {
+      "piece": "Local application and archive",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "self_host_cost_note": "Source repository distribution; own compute and optional third-party service costs separate. Account entitlement and spending not assessed."
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Default-branch commit a57dc5829b1f dated 2026-02-23; maturity based on activity, not operational validation."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/mirableio/chat-history/blob/a57dc5829b1fed0d120f82b3e4fb0389f699fb15/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Browse and export your ChatGPT and Claude conversations locally",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/mirableio/chat-history/blob/a57dc5829b1fed0d120f82b3e4fb0389f699fb15/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Full-text search with optional semantic search (OpenAI embeddings + FAISS)",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/mirableio/chat-history/blob/a57dc5829b1fed0d120f82b3e4fb0389f699fb15/README.md",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "Required if semantic search is enabled",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/mirableio/chat-history/blob/a57dc5829b1fed0d120f82b3e4fb0389f699fb15/LICENSE",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://api.github.com/repos/mirableio/chat-history/commits/a57dc5829b1fed0d120f82b3e4fb0389f699fb15",
+        "accessed": "2026-12-19 17:19 Pacific",
+        "type": "official-repo",
+        "marker": "2026-02-23T23:03:34Z",
+        "read": "full"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://github.com/mirableio/chat-history",
+    "repo": "https://github.com/mirableio/chat-history"
+  },
+  "privacy": {
+    "self_hostable": true,
+    "notes": "Semantic embedding route requires OpenAI API key and is disabled by default; no spending or disclosure authorized. Export may exclude thinking or attachments and clean option removes old output. No raw hosted sync, MCP or fidelity guarantee claimed."
+  },
+  "notes": "Semantic embedding route requires OpenAI API key and is disabled by default; no spending or disclosure authorized. Export may exclude thinking or attachments and clean option removes old output. No raw hosted sync, MCP or fidelity guarantee claimed. Nothing run. Layer references are sourced by the README markers; catalog presence does not authorize capture or deployment."
+}
