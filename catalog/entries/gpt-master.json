@@ -1,0 +1,127 @@
+{
+  "format_version": "0.4",
+  "id": "gpt-master",
+  "name": "GPT Master",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "notes",
+    "chat-client",
+    "context-delivery"
+  ],
+  "does": "Chromium extension adds conversation export, folders, annotations, bookmarks, prompt library and Side Chat to ChatGPT. Export captures the visible branch and lists attachments by name rather than preserving original files.",
+  "pieces": [
+    {
+      "piece": "Browser extension and local organization state",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    },
+    {
+      "piece": "Optional vendor sync and AI features",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Not verified",
+    "class": "unknown",
+    "notes": "Store listing confirms free installation; package/source license and redistribution rights not verified."
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Free to install; optional service tiers and actual caps/pricing not checked."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Chrome Web Store v2.63.0, updated December 17, 2026; no runtime test."
+  },
+  "evidence": {
+    "grade": "official-checked",
+    "sources": [
+      {
+        "url": "https://gptmaster.app/chatgpt-export/",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "the branch you left behind is not included",
+        "read": "full"
+      },
+      {
+        "url": "https://gptmaster.app/chatgpt-export/",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "attachments are listed by name",
+        "read": "full"
+      },
+      {
+        "url": "https://gptmaster.app/chatgpt-conversation-notes/",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "only the first occurrence is highlighted",
+        "read": "full"
+      },
+      {
+        "url": "https://gptmaster.app/chatgpt-folders/",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "Your folders are saved in this browser",
+        "read": "full"
+      },
+      {
+        "url": "https://gptmaster.app/privacy-policy/",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "Where Cloud Sync is available, it is on by default",
+        "read": "full"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/chatgpt-bulk-delete-chat/dnamlnpbckbilkmmnbbildmpfkhbnijo",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "Free to install",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/chatgpt-bulk-delete-chat/dnamlnpbckbilkmmnbbildmpfkhbnijo",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "2.63.0",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/chatgpt-bulk-delete-chat/dnamlnpbckbilkmmnbbildmpfkhbnijo",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "Side Chat",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://chromewebstore.google.com/detail/chatgpt-bulk-delete-chat/dnamlnpbckbilkmmnbbildmpfkhbnijo",
+        "accessed": "2026-12-19 17:31 Pacific",
+        "type": "official-docs",
+        "marker": "insert them with one click",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "checked": "2026-12-19",
+  "links": {
+    "official": "https://gptmaster.app/"
+  },
+  "privacy": {
+    "notes": "Vendor discloses authenticated browser access, optional cloud synchronization default-on where available, and optional AI features sending context to service providers. Actual permissions, data retention operation and provider authorization not established. No installation or authenticated access."
+  },
+  "version": {
+    "latest": "2.63.0",
+    "released": "2026-12-17",
+    "source": "https://chromewebstore.google.com/detail/chatgpt-bulk-delete-chat/dnamlnpbckbilkmmnbbildmpfkhbnijo"
+  },
+  "notes": "Reference only. Reuse design patterns of anchored notes and linked projections; do not treat vendor extension as canonical source or permission to capture. Notes may attach to first occurrence of repeated text; export omits abandoned branches and original attachment files. Keyword search not evidence of assistant retrieval; no task-graph, recovery, approval or credential-management claim."
+}
