@@ -4,7 +4,8 @@
   "name": "sqlite-vec",
   "kind": "library",
   "layers": [
-    "knowledge-rag"
+    "knowledge-rag",
+    "storage-db"
   ],
   "does": "SQLite extension for vector similarity search; supports float, int8 and binary vectors plus metadata, auxiliary and partition-key columns. Supports native SQLite deployments and WASM.",
   "pieces": [
@@ -133,11 +134,18 @@
         "type": "official-repo",
         "marker": "MIT/Apache-2.0",
         "read": "full"
+      },
+      {
+        "url": "https://github.com/asg017/sqlite-vec",
+        "accessed": "2026-12-19 22:35 Pacific",
+        "type": "official-repo",
+        "marker": "Store and query float, int8, and binary vectors",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Upstream README identifies sqlite-vec as pre-v1 and warns of breaking changes. Verify the exact package release, compatibility, query limits, licence and database migration behavior before use. Latest stable v0.1.9 differs from inspected default-branch alpha v0.1.10-alpha.4; pin selected distribution. Raw README documents non-vector metadata, auxiliary and partition-key columns, and browser WASM support. SQLite is required at runtime; no catalog entry/layer prerequisite ID asserted because an embedded SQLite dependency is not necessarily a separate deployable catalog component.",
-  "checked": "2026-11-24",
+  "notes": "Upstream README identifies sqlite-vec as pre-v1 and warns of breaking changes. Verify the exact package release, compatibility, query limits, licence and database migration behavior before use. Latest stable v0.1.9 differs from inspected default-branch alpha v0.1.10-alpha.4; pin selected distribution. Raw README documents non-vector metadata, auxiliary and partition-key columns, and browser WASM support. SQLite is required at runtime; no catalog entry/layer prerequisite ID asserted because an embedded SQLite dependency is not necessarily a separate deployable catalog component. Stores vector values in SQLite virtual tables, not a standalone database. SQLite remains runtime dependency.",
+  "checked": "2026-12-19",
   "falsifiers": [
     "Proposed check (not executed): confirm that the chosen package supports target SQLite build and vector types; compare schema and migration compatibility with the exact release."
   ],

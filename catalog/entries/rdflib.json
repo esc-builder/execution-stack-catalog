@@ -5,16 +5,17 @@
   "kind": "library",
   "layers": [
     "task-graph",
-    "knowledge-rag"
+    "knowledge-rag",
+    "storage-db"
   ],
-  "does": "Python library for RDF graphs: parsing and serialising RDF formats, an in-memory store and SPARQL queries.",
+  "does": "Python library for RDF graphs: parsing and serialising RDF formats, in-memory and optional on-disk stores and SPARQL queries.",
   "pieces": [
     {
       "piece": "Library",
       "modes": [
         {
           "mode": "own-computer",
-          "notes": "Python; also runs in Colab."
+          "notes": "Python; also runs in Colab. Optional BerkeleyDB store requires the Python berkeleydb package."
         },
         {
           "mode": "vps"
@@ -58,9 +59,16 @@
         "type": "official-release",
         "marker": "7.6.0",
         "read": "full"
+      },
+      {
+        "url": "https://rdflib.readthedocs.io/en/stable/persistence/",
+        "accessed": "2026-12-19 22:35 Pacific",
+        "type": "official-docs",
+        "marker": "Stores currently shipped with core RDFLib",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Evaluated as a graph-library comparator. Earlier research keeps it as a semantic comparator; running in Python Workers is not established.",
-  "checked": "2026-12-06"
+  "notes": "Evaluated as a graph-library comparator. Earlier research keeps it as a semantic comparator; running in Python Workers is not established. Core RDFLib supplies store adapters including a BerkeleyDB store for on-disk persistence with the optional berkeleydb package; default memory store is not persistent. This is embedded RDF storage, not a standalone database service.",
+  "checked": "2026-12-19"
 }

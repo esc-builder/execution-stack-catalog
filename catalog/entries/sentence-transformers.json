@@ -4,7 +4,8 @@
   "name": "Sentence Transformers",
   "kind": "library",
   "layers": [
-    "knowledge-rag"
+    "knowledge-rag",
+    "model-access"
   ],
   "does": "Python library for using and training embedding, cross-encoder reranking, sparse encoder and multi-vector retrieval models; supported models may handle text and other modalities. Model weights and licences are separate.",
   "pieces": [
@@ -115,10 +116,17 @@
         "type": "official-docs",
         "marker": "local_files_only",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://sbert.net/",
+        "accessed": "2026-12-19 22:35 Pacific",
+        "type": "official-docs",
+        "marker": "Python module for using and training state-of-the-art embedding and reranker models",
+        "read": "excerpt-only"
       }
     ]
   },
-  "checked": "2026-11-24",
+  "checked": "2026-12-19",
   "version": {
     "latest": "v6.3.0",
     "released": "2026-11-11",
@@ -137,5 +145,6 @@
     "notes": "Local inference is a deployment option, not a privacy guarantee. Documentation examples load model identifiers and can accept remote media URLs; verify model acquisition, dependencies, input sources and network behavior for a chosen local setup. API reference documents CPU and accelerator device selection; selected model/dependencies and network behavior still need verification. Constructor accepts a local model path; otherwise it tries Hub retrieval. local_files_only defaults false and can prevent model downloads; trust_remote_code defaults false, enabling it permits code from the model repository to execute locally. Pin model revision; these settings are not a whole-stack offline guarantee.",
     "self_hostable": true,
     "data_location": "For locally executed inference, selected host processes model inputs; model acquisition, remote inputs, dependencies, logs and network behavior are separate and not verified."
-  }
+  },
+  "notes": "Library executes inference with compatible embedding and reranking models; models and licenses are separate."
 }

@@ -4,7 +4,8 @@
   "name": "Qwen3-Reranker-0.6B",
   "kind": "product",
   "layers": [
-    "knowledge-rag"
+    "knowledge-rag",
+    "model-access"
   ],
   "does": "Open-weight 0.6B reranking model from the Qwen3 Embedding family: rescores the top hits from a first-stage search so the most relevant come first.",
   "pieces": [
@@ -64,6 +65,13 @@
         "type": "official-docs",
         "marker": "Evaluation results for reranking models",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B",
+        "accessed": "2026-12-19 22:35 Pacific",
+        "type": "official-docs",
+        "marker": "Model Type: Text Reranking",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -73,6 +81,6 @@
   "falsifiers": [
     "A hosted Workers AI copy exists (would change the cost and limits fields)."
   ],
-  "notes": "Vendor-run benchmark on the top 100 hits from Qwen3-Embedding-0.6B: MTEB English v2 retrieval subset 65.80, against 57.03 for BGE-reranker-v2-m3 in the same table.",
-  "checked": "2026-12-06"
+  "notes": "Vendor-run benchmark on the top 100 hits from Qwen3-Embedding-0.6B: MTEB English v2 retrieval subset 65.80, against 57.03 for BGE-reranker-v2-m3 in the same table. Open model weights for inference on text reranking; not an embedding generator.",
+  "checked": "2026-12-19"
 }
