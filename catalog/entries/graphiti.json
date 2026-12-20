@@ -4,9 +4,10 @@
   "name": "Graphiti",
   "kind": "library",
   "layers": [
-    "knowledge-rag"
+    "knowledge-rag",
+    "skills-mcp"
   ],
-  "does": "Python framework for temporal context graphs with source-linked episodes, time-aware facts and hybrid semantic, lexical and graph retrieval. An application supplies storage and model dependencies.",
+  "does": "Python framework for temporal context graphs with source-linked episodes, time-aware facts and hybrid semantic, lexical and graph retrieval. An application supplies storage and model dependencies. Optional experimental reference MCP and REST servers.",
   "pieces": [
     {
       "piece": "Graphiti library",
@@ -34,6 +35,19 @@
         {
           "mode": "paid-hosted",
           "notes": "Compatible managed database such as Neptune; separate terms."
+        }
+      ]
+    },
+    {
+      "piece": "Optional reference MCP server (experimental, no authentication or authorization)",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Reference development only; do not expose to an untrusted network."
+        },
+        {
+          "mode": "vps",
+          "notes": "Reference only; requires a protected environment and application-provided controls."
         }
       ]
     }
@@ -128,10 +142,17 @@
         "type": "official-repo",
         "marker": "Version 2.0, January 2004",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/getzep/graphiti/tree/main/mcp_server",
+        "accessed": "2026-12-19 22:35 Pacific",
+        "type": "official-repo",
+        "marker": "This is an experimental Model Context Protocol (MCP) server implementation for Graphiti.",
+        "read": "excerpt-only"
       }
     ]
   },
-  "checked": "2026-11-24",
+  "checked": "2026-12-19",
   "custom_work_left": {
     "level": "glue",
     "what": "Configure graph database and model/embedding dependencies; their hosting, licenses and usage charges are separate."
@@ -141,7 +162,7 @@
     "Proposed check: a supposedly local deployment sends episode content to an unintended external endpoint or emits unexpected telemetry.",
     "Proposed check: the chosen graph backend and model combination fails documented ingestion or retrieval."
   ],
-  "notes": "Core v0.32.1 supersedes 0.32.0; release notes document Kuzu removal, Relate embedded driver and group-scoped UUID checks. PyPI lists graphiti-core 0.32.1; MCP and dependency versions remain separate.",
+  "notes": "Core v0.32.1 supersedes 0.32.0; release notes document Kuzu removal, Relate embedded driver and group-scoped UUID checks. PyPI lists graphiti-core 0.32.1; MCP and dependency versions remain separate. Reference MCP server, experimental; no authentication, authorization or prompt-injection protection. Not production deployment; do not expose to untrusted networks.",
   "privacy": {
     "self_hostable": true,
     "data_location": "Graph records reside in the selected graph backend; LLM and embedding data path depends on configured providers.",

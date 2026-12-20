@@ -4,7 +4,8 @@
   "name": "Cloudflare Vectorize",
   "kind": "service",
   "layers": [
-    "knowledge-rag"
+    "knowledge-rag",
+    "storage-db"
   ],
   "does": "Vector index for search by meaning, used from Workers (often with Workers AI embeddings).",
   "pieces": [
@@ -219,6 +220,13 @@
         "type": "official-docs",
         "marker": "Retrieves the specified vectors by their ID, including values and metadata.",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://developers.cloudflare.com/vectorize/",
+        "accessed": "2026-12-19 22:35 Pacific",
+        "type": "official-docs",
+        "marker": "Vectorize is a globally distributed vector database",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -231,9 +239,10 @@
     "Free dimension limits change.",
     "Proposed check (not executed): reconcile official plan pages and establish specific Free account entitlement; inability to create an index would invalidate availability for that account."
   ],
-  "checked": "2026-11-24",
+  "checked": "2026-12-19",
   "version": {
     "latest": "Vectorize v2 storage subsystem (managed generation; no pinned current service release established)",
     "source": "https://developers.cloudflare.com/vectorize/platform/changelog/"
-  }
+  },
+  "notes": "Stores vector values and optional metadata; does not replace canonical source storage. No change to checked entitlement."
 }

@@ -5,7 +5,8 @@
   "kind": "product",
   "layers": [
     "task-graph",
-    "knowledge-rag"
+    "knowledge-rag",
+    "storage-db"
   ],
   "does": "Java framework for RDF and linked data: SPARQL engine, SHACL, rule-based inference, TDB2 triple store and the Fuseki SPARQL server.",
   "pieces": [
@@ -58,9 +59,16 @@
         "type": "official-release",
         "marker": "Released 03 May 2026",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://jena.apache.org/documentation/tdb2/",
+        "accessed": "2026-12-19 22:35 Pacific",
+        "type": "official-docs",
+        "marker": "TDB2 can be used as a high performance RDF store on a single machine.",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Earlier research: JVM, so not native to Cloudflare Workers; a separate service would be needed.",
-  "checked": "2026-12-06"
+  "notes": "Earlier research: JVM, so not native to Cloudflare Workers; a separate service would be needed. TDB2 performs RDF storage and query on one machine; can be used with Fuseki. No claim of native Worker runtime.",
+  "checked": "2026-12-19"
 }

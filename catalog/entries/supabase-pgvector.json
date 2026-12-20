@@ -4,7 +4,8 @@
   "name": "Supabase with pgvector",
   "kind": "service",
   "layers": [
-    "knowledge-rag"
+    "knowledge-rag",
+    "storage-db"
   ],
   "does": "Hosted Supabase Postgres integration using the vector extension (pgvector) to store embeddings and perform similarity queries; enables vector indexes and filtered searches.",
   "pieces": [
@@ -94,11 +95,18 @@
         "type": "official-repo",
         "marker": "Portions Copyright (c) 1996-2026, PostgreSQL Global Development Group",
         "read": "full"
+      },
+      {
+        "url": "https://supabase.com/docs/guides/ai/vector-columns",
+        "accessed": "2026-12-19 22:35 Pacific",
+        "type": "official-docs",
+        "marker": "then store it in the database",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Hosted integration only; separate ESC pgvector entry covers upstream extension. Version varies by project/Postgres deployment and was not verified; extension licence and hosted account entitlement remain distinct. For pgvector >=0.7.0, documented index limits are vector 2,000, halfvec 4,000 and bit 64,000 dimensions. HNSW and IVFFlat are approximate indexes; check project extension version and distance operator before selecting schema. These are index limits, not maximum storage dimensions.",
-  "checked": "2026-11-24",
+  "notes": "Hosted integration only; separate ESC pgvector entry covers upstream extension. Version varies by project/Postgres deployment and was not verified; extension licence and hosted account entitlement remain distinct. For pgvector >=0.7.0, documented index limits are vector 2,000, halfvec 4,000 and bit 64,000 dimensions. HNSW and IVFFlat are approximate indexes; check project extension version and distance operator before selecting schema. These are index limits, not maximum storage dimensions. Hosted Postgres stores vectors in database table columns; the entry is the hosted database integration, not just the extension.",
+  "checked": "2026-12-19",
   "custom_work_left": {
     "level": "config",
     "what": "Enable vector extension; choose embedding generation and compatible dimensions; configure indexes, filters, access controls and database backup/restore."
