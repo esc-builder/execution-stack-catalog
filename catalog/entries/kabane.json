@@ -60,6 +60,13 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/davidpp/kabane/blob/HEAD/README.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "what blocks it and what it blocks",
+        "read": "excerpt-only"
       }
     ]
   },

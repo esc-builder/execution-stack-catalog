@@ -52,6 +52,13 @@
         "type": "official-repo",
         "marker": "issue tracker and wiki with everything exposed over MCP",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/TAJD/projektor/blob/HEAD/apps/docs/src/content/docs/compare/beads.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "`blocks`, `relates_to`, `duplicates` links",
+        "read": "excerpt-only"
       }
     ]
   },

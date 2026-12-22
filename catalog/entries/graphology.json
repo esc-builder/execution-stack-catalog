@@ -96,6 +96,6 @@
     "A Workers build or run fails for the pinned version.",
     "A newer core release appears (would change maturity)."
   ],
-  "notes": "npm registry 2026-12-06: core depends on 'events'; standard-library packages add graphology-utils, graphology-indices and mnemonist; core unpacked size 2,729,833 bytes. Earlier source review of tag 0.26.0: global node and edge registers are Map-backed; strict addNode and keyed edge methods reject duplicates; separate merge methods upsert; adjacency tables are plain objects.",
+  "notes": "npm registry 2026-12-06: core depends on 'events'; standard-library packages add graphology-utils, graphology-indices and mnemonist; core unpacked size 2,729,833 bytes. Earlier source review of tag 0.26.0: global node and edge registers are Map-backed; strict addNode and keyed edge methods reject duplicates; separate merge methods upsert; adjacency tables are plain objects. 2026-12-22 layer check: a code library for graphs in general; it holds no tasks. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
   "checked": "2026-12-06"
 }

@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "foreman-steamfield",
+  "name": "Foreman (steamfield)",
+  "kind": "product",
+  "layers": [
+    "coding-agent"
+  ],
+  "does": "Lets Claude Code hand coding tasks to Codex or Antigravity in separate work folders, then review the result.",
+  "pieces": [
+    {
+      "piece": "Foreman (steamfield)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/steamfield/foreman",
+    "repo": "https://github.com/steamfield/foreman"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-18. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/steamfield/foreman",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "foreman lets Claude Code delegate coding tasks to OpenAI's Codex or to agy",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/steamfield/foreman/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Needs a sign-in for the coding agent it starts. Not the same as Foreman by ThruWire.",
+  "checked": "2026-12-22"
+}

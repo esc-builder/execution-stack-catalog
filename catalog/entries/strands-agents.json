@@ -36,8 +36,8 @@
     "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
   },
   "version": {
-    "latest": "harness-cli/v0.7.1",
-    "released": "2026-12-16",
+    "latest": "python/v1.70.0",
+    "released": "2026-12-15",
     "source": "https://github.com/strands-agents/harness-sdk/releases"
   },
   "evidence": {
@@ -59,6 +59,6 @@
       }
     ]
   },
-  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "notes": "Facts from the project's own pages. Not installed or tested. The repository releases several packages; the version here is the Python SDK.",
   "checked": "2026-12-22"
 }

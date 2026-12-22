@@ -77,6 +77,13 @@
         "type": "official-docs",
         "marker": "Loops run on a schedule or in response to supported events",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://linear.app/docs/issue-relations",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-docs",
+        "marker": "Mark issues as blocked by other issues with",
+        "read": "excerpt-only"
       }
     ]
   },

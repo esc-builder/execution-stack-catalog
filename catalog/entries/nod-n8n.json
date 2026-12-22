@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "nod-n8n",
+  "name": "Nod (n8n)",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "approvals"
+  ],
+  "does": "Personal agent with its own computer that does web tasks and asks before it acts for you.",
+  "pieces": [
+    {
+      "piece": "Nod (n8n)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/n8n-io/nod",
+    "repo": "https://github.com/n8n-io/nod"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "nod-v0.11.2",
+    "released": "2026-12-21",
+    "source": "https://github.com/n8n-io/nod/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/n8n-io/nod",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "It runs on your machine with the model you choose",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/n8n-io/nod",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "asks before it acts for you",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/n8n-io/nod/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Its page calls the Windows and Linux versions previews. Not the same as the Nod approval service, listed as nod-approvals.",
+  "checked": "2026-12-22"
+}

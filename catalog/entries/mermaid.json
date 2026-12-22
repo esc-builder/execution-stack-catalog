@@ -46,6 +46,6 @@
       }
     ]
   },
-  "notes": "README describes repository and package restructuring for version 13; actual released package and compatibility require separate verification.",
+  "notes": "README describes repository and package restructuring for version 13; actual released package and compatibility require separate verification. 2026-12-22 layer check: the pages read show no link that says one task blocks another. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
   "checked": "2026-12-12"
 }

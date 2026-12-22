@@ -37,7 +37,7 @@
   },
   "maturity": {
     "project_status": "active",
-    "basis": "Toolkit fixes documented in Docker Desktop 4.100.0 (2026-11-19); 4.100.1 release notes dated 2026-11-23. Toolkit feature beta per overview; separate standalone Toolkit version not established."
+    "basis": "Toolkit fixes documented in Docker Desktop 4.100.0 (2026-11-19); 4.100.1 release notes dated 2026-11-23. Toolkit feature beta per overview; separate standalone Toolkit version not established. The gateway repository it links to is archived (read 2026-12-22); the Toolkit still ships with Docker Desktop."
   },
   "links": {
     "official": "https://github.com/docker/mcp-gateway/blob/main/README.md",

@@ -124,6 +124,13 @@
         "type": "official-repo",
         "marker": "Push to GitHub with `bd dolt push`",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/gastownhall/beads/blob/HEAD/README.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "List tasks with no open blockers",
+        "read": "excerpt-only"
       }
     ]
   },

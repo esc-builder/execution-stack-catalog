@@ -30,7 +30,7 @@
     "model": "unknown"
   },
   "maturity": {
-    "project_status": "dormant",
+    "project_status": "archived",
     "basis": "GitHub metadata confirms archived=true, default branch ai-dev and last push 2026-11-12; latest stable v2.4.22 published 2025-12-19. Downstream fork separate."
   },
   "evidence": {

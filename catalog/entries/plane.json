@@ -89,6 +89,13 @@
         "type": "official-release",
         "marker": "\"tag_name\":\"v1.5.0\"",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.plane.so/work-items/work-item-details",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-docs",
+        "marker": "This work item can't start until the other one finishes.",
+        "read": "excerpt-only"
       }
     ]
   },

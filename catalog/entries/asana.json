@@ -89,6 +89,13 @@
         "type": "official-docs",
         "marker": "global data residency options",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://help.asana.com/s/article/task-dependencies",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-docs",
+        "marker": "you can mark a task as blocking another task, or blocked by another task",
+        "read": "excerpt-only"
       }
     ]
   },

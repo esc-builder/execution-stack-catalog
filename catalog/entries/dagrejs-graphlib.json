@@ -130,6 +130,6 @@
     "A Workers build or run fails for the pinned version.",
     "The package adds runtime dependencies."
   ],
-  "notes": "npm registry 2026-12-06: no declared runtime dependencies; unpacked size 485,597 bytes. Earlier source review of tag v4.0.7: ESM and CJS builds with TypeScript declarations; setNode/setEdge overwrite existing entries and create missing endpoints; edge identity is source, target and optional name; internal tables are plain objects. The unscoped 'graphlib' npm package (2.1.8, 2019) is the old line.",
+  "notes": "npm registry 2026-12-06: no declared runtime dependencies; unpacked size 485,597 bytes. Earlier source review of tag v4.0.7: ESM and CJS builds with TypeScript declarations; setNode/setEdge overwrite existing entries and create missing endpoints; edge identity is source, target and optional name; internal tables are plain objects. The unscoped 'graphlib' npm package (2.1.8, 2019) is the old line. 2026-12-22 layer check: a code library for graphs in general; it holds no tasks. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
   "checked": "2026-12-06"
 }

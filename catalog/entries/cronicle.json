@@ -1,5 +1,5 @@
 {
-  "format_version": "0.1",
+  "format_version": "0.4",
   "id": "cronicle",
   "name": "Cronicle v1",
   "kind": "product",
@@ -33,7 +33,7 @@
   },
   "maturity": {
     "project_status": "active",
-    "basis": "Last push to the repository 2026-12-03. This is not a reliability or security test."
+    "basis": "Last push to the repository 2026-12-03, so active by date. The maker ends version 1 on 31 December 2026. This is not a reliability or security test."
   },
   "version": {
     "latest": "v0.9.149",
@@ -60,5 +60,10 @@
     ]
   },
   "notes": "Facts from the project's own pages. Not installed or tested. The project says version 1 reaches end of life on 31 December 2026 and names xyOps as the successor.",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "lifecycle": {
+    "status": "shut-down",
+    "successor": "xyOps",
+    "date": "2026-12-31"
+  }
 }

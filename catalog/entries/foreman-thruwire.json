@@ -22,7 +22,8 @@
     "class": "osi-open-source"
   },
   "cost": {
-    "model": "free"
+    "model": "mixed",
+    "self_host_cost_note": "The program is free. Real runs need a paid key for a decision model and an account for the coding agent it watches."
   },
   "links": {
     "official": "https://thruwire.ai",
@@ -53,9 +54,16 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/thruwire/foreman/blob/HEAD/README.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "configure its credentials",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "notes": "Facts from the project's own pages. Not installed or tested. Not the same as Foreman by steamfield, which has its own entry.",
   "checked": "2026-12-22"
 }

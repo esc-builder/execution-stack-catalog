@@ -57,6 +57,13 @@
         "type": "official-repo",
         "marker": "Apache License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/isokron-ai/sea-lite/blob/HEAD/README.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "will not hand out a ticket whose predecessors are still open",
+        "read": "excerpt-only"
       }
     ]
   },

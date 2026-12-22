@@ -1,0 +1,59 @@
+{
+  "format_version": "0.1",
+  "id": "libsql",
+  "name": "libSQL",
+  "kind": "product",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Fork of SQLite with a server mode and copies that stay in step.",
+  "pieces": [
+    {
+      "piece": "libSQL",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/tursodatabase/libsql",
+    "repo": "https://github.com/tursodatabase/libsql"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-16. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/tursodatabase/libsql",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "libSQL is an open source, open contribution fork of SQLite",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/tursodatabase/libsql/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Its page says Turso Database is a different, newer project from the same team. The hosted service is listed as turso.",
+  "checked": "2026-12-22"
+}

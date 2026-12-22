@@ -58,6 +58,6 @@
       }
     ]
   },
-  "notes": "PyPI 2026-12-06: requires Python 3.12 or newer (excluding 3.14.1). Earlier research names it an independent structural check, not an evidence engine; running it inside Python Workers (Pyodide) is not established.",
+  "notes": "PyPI 2026-12-06: requires Python 3.12 or newer (excluding 3.14.1). Earlier research names it an independent structural check, not an evidence engine; running it inside Python Workers (Pyodide) is not established. 2026-12-22 layer check: a code library for graphs in general; it holds no tasks. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
   "checked": "2026-12-06"
 }

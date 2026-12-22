@@ -4,8 +4,7 @@
   "name": "Google Sheets",
   "kind": "product",
   "layers": [
-    "storage-db",
-    "task-graph"
+    "storage-db"
   ],
   "does": "Hosted spreadsheet data with a read/write API, per-minute quotas and atomic request application.",
   "pieces": [
@@ -137,7 +136,7 @@
     ]
   },
   "checked": "2026-12-09",
-  "notes": "Atomic request application is not compare-and-swap or a cross-client claim lock. Workspace subscription, region and actual future quota billing not verified.\n\nRead/write each 300/min/project and 60/min/user/project; 2 MB recommended payload, 180-second timeout. Atomic requests are not a compare-and-swap guarantee. Batch atomicity and per-minute quotas do not constitute a compare-and-swap guarantee. Account-specific pricing and quotas not tested.\n\nWorkspace terms page says updated terms apply on next renewal; account-specific contract and API above-quota billing not independently established. Export availability is not lossless recovery of formulas, permissions, revisions or metadata.\n\n2026-12-04 factual update: Published Workspace AI tools terms and quota rollout distinguish external AI access through MCP/CLI from internal agentic use. The announced external access rollout date is 2027-02-01; applicability, identity/scopes, provider terms, internal-use distinction and actual account entitlements require separate review. No connector change or adoption inferred.\n\n2026-12-09 factual update: Official Workspace milestones distinguish 2027-02-01 covered external-agent official MCP/gwscli requirement from 2027-04-01 billing and quota enforcement. Internal use and eligibility require classification. Scaled Gmail, Calendar and Drive MCP charging does not establish a Sheets tariff.",
+  "notes": "Atomic request application is not compare-and-swap or a cross-client claim lock. Workspace subscription, region and actual future quota billing not verified.\n\nRead/write each 300/min/project and 60/min/user/project; 2 MB recommended payload, 180-second timeout. Atomic requests are not a compare-and-swap guarantee. Batch atomicity and per-minute quotas do not constitute a compare-and-swap guarantee. Account-specific pricing and quotas not tested.\n\nWorkspace terms page says updated terms apply on next renewal; account-specific contract and API above-quota billing not independently established. Export availability is not lossless recovery of formulas, permissions, revisions or metadata.\n\n2026-12-04 factual update: Published Workspace AI tools terms and quota rollout distinguish external AI access through MCP/CLI from internal agentic use. The announced external access rollout date is 2027-02-01; applicability, identity/scopes, provider terms, internal-use distinction and actual account entitlements require separate review. No connector change or adoption inferred.\n\n2026-12-09 factual update: Official Workspace milestones distinguish 2027-02-01 covered external-agent official MCP/gwscli requirement from 2027-04-01 billing and quota enforcement. Internal use and eligibility require classification. Scaled Gmail, Calendar and Drive MCP charging does not establish a Sheets tariff. 2026-12-22 layer check: no longer tagged task-graph, because the pages read show no link that says one task blocks another.",
   "custom_work_left": {
     "level": "significant",
     "what": "Task graph, unique claims, approval gates and audit behavior require a separate design."

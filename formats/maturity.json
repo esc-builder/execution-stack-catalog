@@ -13,7 +13,9 @@
   "project_status": [
     {"id": "active", "means": "Releases or commits in the last 6 months."},
     {"id": "quiet", "means": "No release or commit in 6 to 18 months."},
-    {"id": "dormant", "means": "Nothing for over 18 months, or archived."},
+    {"id": "dormant", "means": "No release or commit for over 18 months."},
+    {"id": "archived", "means": "The maker made the public repository read-only. The product may still ship another way; the basis says so when known."},
+    {"id": "gone", "means": "The listed address no longer opened when checked. It may be removed, renamed or private."},
     {"id": "unknown", "means": "Not checked."}
   ]
 }

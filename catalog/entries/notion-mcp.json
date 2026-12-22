@@ -33,7 +33,7 @@
   },
   "maturity": {
     "project_status": "active",
-    "basis": "Last push to the repository 2026-12-18. This is not a reliability or security test."
+    "basis": "Last push to the repository 2026-12-18, so active by date. The maker says this self-run server is no longer maintained and points to its hosted server. This is not a reliability or security test."
   },
   "version": {
     "latest": "v2.1.0",

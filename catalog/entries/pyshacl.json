@@ -57,6 +57,6 @@
       }
     ]
   },
-  "notes": "Requires Python 3.9 or newer (PyPI). Earlier research: an independent validation comparator, not an evidence evaluator.",
+  "notes": "Requires Python 3.9 or newer (PyPI). Earlier research: an independent validation comparator, not an evidence evaluator. 2026-12-22 layer check: the pages read show no link that says one task blocks another. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
   "checked": "2026-12-06"
 }

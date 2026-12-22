@@ -4,8 +4,7 @@
   "name": "json-logic-js",
   "kind": "library",
   "layers": [
-    "approvals",
-    "task-graph"
+    "approvals"
   ],
   "does": "Small JavaScript interpreter for JsonLogic: conditions written as JSON (and, or, not, comparisons) evaluated against data.",
   "pieces": [
@@ -61,6 +60,6 @@
       }
     ]
   },
-  "notes": "Boolean logic only; the Hub research notes it is not enough on its own for four-valued evidence rules.",
+  "notes": "Boolean logic only; the Hub research notes it is not enough on its own for four-valued evidence rules. 2026-12-22 layer check: no longer tagged task-graph, because the pages read show no link that says one task blocks another.",
   "checked": "2026-12-06"
 }

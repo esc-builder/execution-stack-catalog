@@ -133,6 +133,13 @@
         "type": "official-repo",
         "marker": "The Baserow Enterprise Edition license",
         "read": "full"
+      },
+      {
+        "url": "https://baserow.io/user-docs/date-dependency",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-docs",
+        "marker": "automatically adjust the dates in its dependent rows",
+        "read": "excerpt-only"
       }
     ]
   },

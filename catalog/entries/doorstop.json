@@ -4,7 +4,6 @@
   "name": "Doorstop",
   "kind": "product",
   "layers": [
-    "task-graph",
     "context-delivery"
   ],
   "does": "Requirements management and traceability CLI: YAML items form documents and a parent-child document tree; validates links and publishes documents in multiple formats.",
@@ -84,7 +83,7 @@
     ]
   },
   "checked": "2026-11-24",
-  "notes": "Traceability validation is not an enforced execution or approval gate.",
+  "notes": "Traceability validation is not an enforced execution or approval gate. 2026-12-22 layer check: no longer tagged task-graph, because the pages read show no link that says one task blocks another. It links requirements, not work items.",
   "falsifiers": [
     "Proposed check: a broken parent/child traceability link passes the documented integrity check.",
     "Proposed check: YAML items cannot be maintained and published from a local version-controlled directory."
