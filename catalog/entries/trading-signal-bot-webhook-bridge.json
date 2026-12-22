@@ -1,0 +1,86 @@
+{
+  "format_version": "0.3",
+  "id": "trading-signal-bot-webhook-bridge",
+  "name": "TradingSignalBot webhook bridge",
+  "kind": "product",
+  "layers": [
+    "trading-signal-record",
+    "workflow-automation",
+    "trading-broker-gateway"
+  ],
+  "does": "Self-hosted alert receiver routes messages to notification services; optional MetaTrader 5 expert advisor pulls order queue.",
+  "pieces": [
+    {
+      "piece": "Forwarding bridge",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "free-serverless",
+          "notes": "Worker variant forwarding only, not MT5 queue"
+        }
+      ]
+    },
+    {
+      "piece": "Optional MT5 Expert Advisor",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD 8ade4408389e47e8af2f279c6143fb1214aa51ec, reported commit date 2026-11-03; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/TradingSignalBot/tradingview-webhook-bridge",
+    "repo": "https://github.com/TradingSignalBot/tradingview-webhook-bridge"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/TradingSignalBot/tradingview-webhook-bridge/blob/8ade4408389e47e8af2f279c6143fb1214aa51ec/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Forward TradingView alerts to **Telegram**, **Discord**, **Slack** and **MetaTrader 5**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/TradingSignalBot/tradingview-webhook-bridge/blob/8ade4408389e47e8af2f279c6143fb1214aa51ec/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "dedupe by alert id",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/TradingSignalBot/tradingview-webhook-bridge/blob/8ade4408389e47e8af2f279c6143fb1214aa51ec/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Worker variant has no MT5 queue. Broker actions are separate capability, not authorized use. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22",
+  "acts_on_accounts": true
+}
