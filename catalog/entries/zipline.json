@@ -9,7 +9,8 @@
   "name": "Zipline Reloaded",
   "kind": "library",
   "layers": [
-    "trading-backtest"
+    "trading-backtest",
+    "trading-market-data"
   ],
   "does": "Event-driven equity backtester (former Quantopian engine) with Pipeline factors and exchange calendars.",
   "pieces": [
@@ -47,16 +48,30 @@
     "official": "https://github.com/stefan-jansen/zipline-reloaded"
   },
   "evidence": {
-    "grade": "prior-report",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/stefan-jansen/zipline-reloaded",
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/stefan-jansen/zipline-reloaded/blob/bdf356fa8af4673a87fa9544d5e2040d826b78d8/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "You can then run this algorithm using the Zipline CLI.",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/stefan-jansen/zipline-reloaded/blob/bdf356fa8af4673a87fa9544d5e2040d826b78d8/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "This will download asset pricing data",
+        "read": "full"
       }
     ]
   },
-  "notes": "Mature equity research workflow. Trade-off: Backtest only. Version: 3.2.1 (Oct 2026) Broker: none Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
-  "checked": "2026-12-05"
+  "notes": "Mature equity research workflow. Trade-off: Backtest only. Version: 3.2.1 (Oct 2026) Broker: none Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n2026-12-22: Historical bundle ingestion documented; old Quandl example not assumed to work currently; separately supplied local data possible.",
+  "checked": "2026-12-22"
 }
