@@ -4,7 +4,10 @@
   "name": "ccxt",
   "kind": "library",
   "layers": [
-    "trading-market-data"
+    "trading-market-data",
+    "trading-broker-gateway",
+    "skills-mcp",
+    "approvals"
   ],
   "does": "Unified REST and websocket exchange API.",
   "pieces": [
@@ -54,16 +57,37 @@
     "official": "https://github.com/ccxt/ccxt"
   },
   "evidence": {
-    "grade": "prior-report",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/ccxt/ccxt",
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ccxt/ccxt/blob/5999a2d8fc20467e8306ad8e5f60eab7960619dc/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "library is used to connect and trade with cryptocurrency exchanges worldwide",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/ccxt/ccxt/blob/5999a2d8fc20467e8306ad8e5f60eab7960619dc/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "CCXT ships an official",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/ccxt/ccxt/blob/5999a2d8fc20467e8306ad8e5f60eab7960619dc/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "confirmation flows, notional caps and an audit journal",
+        "read": "full"
       }
     ]
   },
-  "notes": "Any crypto venue through one interface. Trade-off: Exchanges still behave differently. Version: 4.5.90 (Oct 2026) Broker: built-in Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
-  "checked": "2026-12-05"
+  "notes": "Any crypto venue through one interface. Trade-off: Exchanges still behave differently. Version: 4.5.90 (Oct 2026) Broker: built-in Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n2026-12-22: Optional repository MCP stdio adapter supports opt-in trading, withdrawals/raw endpoints with confirmation flows and caps; actual account permissions and runtime are separate. Preserve existing library piece identity.",
+  "checked": "2026-12-22"
 }
