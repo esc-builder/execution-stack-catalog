@@ -1,0 +1,86 @@
+{
+  "format_version": "0.4",
+  "id": "edge-scanner",
+  "name": "Edge Scanner",
+  "kind": "product",
+  "layers": [
+    "trading-interface",
+    "trading-charting",
+    "trading-market-data",
+    "trading-rules",
+    "trading-analytics",
+    "trading-signal-record"
+  ],
+  "does": "Local US-equity intraday scanner streams 1-minute bars, evaluates configurable setups, explains blocked alerts, and records alerts in a browser dashboard.",
+  "pieces": [
+    {
+      "piece": "Scanner and dashboard",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "Repository describes MIT licensing."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Project reports no paid tier; market-data accounts and entitlements separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Repository read; no independent runtime qualification."
+  },
+  "links": {
+    "official": "https://github.com/simonro/edge-scanner",
+    "repo": "https://github.com/simonro/edge-scanner"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/simonro/edge-scanner",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "checks the setups you define on every bar",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/simonro/edge-scanner",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "exactly which filter stopped an alert",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/simonro/edge-scanner",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "Free and MIT licensed",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/simonro/edge-scanner",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "the bar caches, and the alert archives",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/simonro/edge-scanner",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "It never places an order.",
+        "read": "full"
+      }
+    ]
+  },
+  "acts_on_accounts": false,
+  "notes": "Scanner evaluates user-defined setups and displays chart/dashboard, cached bar data and alert records; not a broker gateway. Replay screenshots are not independent tests. Provider terms and runtime checks outstanding.",
+  "checked": "2026-12-22"
+}
