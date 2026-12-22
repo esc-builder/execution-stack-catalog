@@ -9,7 +9,9 @@
   "name": "VectorBT",
   "kind": "library",
   "layers": [
-    "trading-backtest"
+    "trading-backtest",
+    "trading-market-data",
+    "trading-analytics"
   ],
   "does": "Vectorised backtester that tests thousands of parameter combinations at once.",
   "pieces": [
@@ -48,16 +50,37 @@
     "official": "https://github.com/polakowo/vectorbt"
   },
   "evidence": {
-    "grade": "prior-report",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/polakowo/vectorbt",
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/polakowo/vectorbt/blob/f06a39cd9e8a119c0c9b87be76cff8e969158a3a/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Rich indicator ecosystem",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/polakowo/vectorbt/blob/f06a39cd9e8a119c0c9b87be76cff8e969158a3a/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Built-in data access",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/polakowo/vectorbt/blob/f06a39cd9e8a119c0c9b87be76cff8e969158a3a/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Fetch market data, preprocess it",
+        "read": "full"
       }
     ]
   },
-  "notes": "Very fast idea screening. Trade-off: Less realistic for complex order logic. Version: 1.2.0 (Oct 2026) Broker: none Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
-  "checked": "2026-12-05"
+  "notes": "Very fast idea screening. Trade-off: Less realistic for complex order logic. Version: 1.2.0 (Oct 2026) Broker: none Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n2026-12-22: Built-in data acquisition and indicator research; license/version restrictions retained; no live broker inference.",
+  "checked": "2026-12-22"
 }
