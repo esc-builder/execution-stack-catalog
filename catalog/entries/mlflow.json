@@ -4,7 +4,8 @@
   "name": "MLflow",
   "kind": "product",
   "layers": [
-    "storage-db"
+    "storage-db",
+    "evaluation"
   ],
   "does": "Experiment tracking server.",
   "pieces": [
@@ -45,9 +46,16 @@
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/mlflow/mlflow",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-repo",
+        "marker": "Run systematic evaluations, track quality metrics over time",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Keeps a record of every run, including failed ones. Trade-off: Another server; a SQLite run log may be enough. Version: 3.17.2 Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
+  "notes": "Keeps a record of every run, including failed ones. Trade-off: Another server; a SQLite run log may be enough. Version: 3.17.2 Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n\n2026-12-22 layer check: also tagged evaluation. It evaluates models and agents as well as recording runs.",
   "checked": "2026-12-05"
 }

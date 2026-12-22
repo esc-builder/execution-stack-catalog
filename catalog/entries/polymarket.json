@@ -51,6 +51,6 @@
       }
     ]
   },
-  "notes": "Prediction-market data and trading. Trade-off: Needs a crypto wallet; access depends on country. Version: 0.34.6 (Feb 2026) Broker: built-in Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
+  "notes": "Prediction-market data and trading. Trade-off: Needs a crypto wallet; access depends on country. Version: 0.34.6 (Feb 2026) Broker: built-in Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n\n2026-12-22 status check: the py-clob-client repository is archived.",
   "checked": "2026-12-05"
 }

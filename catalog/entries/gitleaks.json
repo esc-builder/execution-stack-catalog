@@ -4,7 +4,8 @@
   "name": "gitleaks",
   "kind": "product",
   "layers": [
-    "credentials"
+    "credentials",
+    "security-scan"
   ],
   "does": "Scans Git repos and commits for leaked secrets; can run as a pre-commit or pre-push hook.",
   "pieces": [
@@ -136,6 +137,13 @@
         "type": "official-release",
         "marker": "v8.30.1",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/gitleaks/gitleaks",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-repo",
+        "marker": "Gitleaks is a tool for detecting secrets",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -147,5 +155,5 @@
     "Repo shows no commits in 18 months (dormant)."
   ],
   "checked": "2026-12-11",
-  "notes": "Upstream states feature complete, future releases security patches only; maintainer shifts focus to Betterleaks. This is not a dormant/archived finding. Scanner reports can contain matched sensitive values; not a vault. Maintainer states future releases are security patches only and points to Betterleaks. Betterleaks is a lead, not a qualified candidate in this package.\n\nScanner is not credential custody. Redaction option is documented for logs and stdout; do not infer all output/report sinks are sanitized or retained safely. Report handling and disposal policy remain deployment-specific; omit holds_data on CLI, rather than asserting false."
+  "notes": "Upstream states feature complete, future releases security patches only; maintainer shifts focus to Betterleaks. This is not a dormant/archived finding. Scanner reports can contain matched sensitive values; not a vault. Maintainer states future releases are security patches only and points to Betterleaks. Betterleaks is a lead, not a qualified candidate in this package.\n\nScanner is not credential custody. Redaction option is documented for logs and stdout; do not infer all output/report sinks are sanitized or retained safely. Report handling and disposal policy remain deployment-specific; omit holds_data on CLI, rather than asserting false.\n\n2026-12-22 layer check: also tagged security-scan. It finds leaked keys in code."
 }

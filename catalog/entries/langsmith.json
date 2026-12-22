@@ -5,7 +5,8 @@
   "kind": "service",
   "layers": [
     "monitoring",
-    "workflow-automation"
+    "workflow-automation",
+    "evaluation"
   ],
   "does": "Observability, evaluation and prompt engineering platform; self-hosted Enterprise add-on supports optional capabilities.",
   "pieces": [
@@ -288,11 +289,18 @@
         "type": "official-docs",
         "marker": "Regions and cloud providers",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.langchain.com/langsmith/evaluation",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "it scores your agent’s outputs against datasets and criteria",
+        "read": "excerpt-only"
       }
     ]
   },
   "checked": "2026-11-24",
-  "notes": "Enterprise self-host license. Primary PG, Redis/Valkey, CH or SmithDB (dedicated PG>=18 metastore and bucket); general blob mandatory v0.18, RustFS bundled or external. CH support ends v0.19. Default Insights/Chat add separate PG/Redis and model access. Billing beacon required online; offline license separate. Bulk Parquet project/date export plan gated: new signups after Aug 3 2026 Enterprise only; earlier Plus through Feb 1 2027; 72h timeout. Exact contract and hybrid custody unverified. Official DR guide for ClickHouse deployment requires coordinated durable PG/ClickHouse/blob recovery plus Helm values, secrets/TLS/identity configuration; platform Redis is ephemeral/reprovisioned, unlike durable JuiceFS sandbox Redis metadata. SmithDB stores durable data in metastore/object store; queued writes await acknowledgement in Redis and long outages can exceed retries. Stage dual ingestion, historical backfill and query validation; existing ClickHouse retirement is separate. DR/SmithDB older optional blob language conflicts with v0.18 changelog; v0.18+ mandatory blob rule retained.",
+  "notes": "Enterprise self-host license. Primary PG, Redis/Valkey, CH or SmithDB (dedicated PG>=18 metastore and bucket); general blob mandatory v0.18, RustFS bundled or external. CH support ends v0.19. Default Insights/Chat add separate PG/Redis and model access. Billing beacon required online; offline license separate. Bulk Parquet project/date export plan gated: new signups after Aug 3 2026 Enterprise only; earlier Plus through Feb 1 2027; 72h timeout. Exact contract and hybrid custody unverified. Official DR guide for ClickHouse deployment requires coordinated durable PG/ClickHouse/blob recovery plus Helm values, secrets/TLS/identity configuration; platform Redis is ephemeral/reprovisioned, unlike durable JuiceFS sandbox Redis metadata. SmithDB stores durable data in metastore/object store; queued writes await acknowledgement in Redis and long outages can exceed retries. Stage dual ingestion, historical backfill and query validation; existing ClickHouse retirement is separate. DR/SmithDB older optional blob language conflicts with v0.18 changelog; v0.18+ mandatory blob rule retained.\n\n2026-12-22 layer check: also tagged evaluation. It scores agent output against test sets.",
   "falsifiers": [
     "Enterprise contract, storage architecture or telemetry changes.",
     "Synthetic backup/restore or egress contradicts documentation."

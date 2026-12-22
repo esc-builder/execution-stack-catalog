@@ -1,5 +1,11 @@
 # Changelog
 
+## Catalog: status corrections, and two layers for testing and scanning
+
+- New optional layers `evaluation` (testing prompts, agents and models) and `security-scan` (leaked keys, known holes, risky add-ons), each with a guide step. PROPOSED, not approved. Both guide steps are untested.
+- `langfuse`, `langsmith`, `arize-phoenix` and `mlflow` also get `evaluation`; `gitleaks` also gets `security-scan`; `arcade` also gets `credentials`. Each has an official page.
+- Every GitHub address in the catalog was checked on 2026-12-22. `docker-mcp-gateway` and `openadapt-flow` are now marked dormant because their repositories are archived; `docker-mcp-toolkit` and `polymarket` note the same about theirs. `maax6-media-stack` and `cloudquant-backtrader-mcp` are marked dormant because their repositories are no longer public. Six links now point to the new address of a moved repository.
+
 ## Catalog: more tool gateways, and Docker Pass
 
 - Five new fact-only entries: `kong-ai-gateway`, `azure-ai-gateway`, `azure-api-management`, `stacklok-connector-gateway` and `docker-pass`. None is installed, tested or recommended.

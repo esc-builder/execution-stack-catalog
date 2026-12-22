@@ -58,7 +58,7 @@
     "option_history": false
   },
   "links": {
-    "official": "https://github.com/OpenBB-finance/OpenBB"
+    "official": "https://github.com/openbq-org/OpenBB"
   },
   "evidence": {
     "grade": "prior-report",
@@ -71,6 +71,6 @@
       }
     ]
   },
-  "notes": "Best open data hub. Trade-off: Coverage depends on your provider API keys. Version: 5.0.0 (Sep 2026) Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
+  "notes": "Best open data hub. Trade-off: Coverage depends on your provider API keys. Version: 5.0.0 (Sep 2026) Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n\n2026-12-22 link check: the repository moved from OpenBB-finance/OpenBB to openbq-org/OpenBB; GitHub forwards the old address.",
   "checked": "2026-12-05"
 }

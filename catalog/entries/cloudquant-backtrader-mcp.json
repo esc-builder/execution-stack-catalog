@@ -28,8 +28,8 @@
     "limits": "Total hosting, service and data costs not established."
   },
   "maturity": {
-    "project_status": "unknown",
-    "basis": "Operational maturity and release history not independently verified."
+    "project_status": "dormant",
+    "basis": "GitHub reports no public repository at the listed address (read 2026-12-22)."
   },
   "links": {
     "official": "https://github.com/cloudQuant/backtrader-mcp",
@@ -47,7 +47,7 @@
       }
     ]
   },
-  "notes": "README claims no broker, live orders, credentials or arbitrary Python tool. Those boundaries have not been independently tested.",
+  "notes": "README claims no broker, live orders, credentials or arbitrary Python tool. Those boundaries have not been independently tested.\n\n2026-12-22 link check: the repository is no longer public at this address. It may have been removed, renamed or made private. The record is kept for history.",
   "checked": "2026-12-12",
   "runtime": {
     "python": ">=3.10"

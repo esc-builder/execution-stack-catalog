@@ -109,16 +109,23 @@
         "type": "official-release",
         "marker": "4.100.1",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://api.github.com/repos/docker/mcp-gateway",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-repo",
+        "marker": "\"archived\": true",
+        "read": "excerpt-only"
       }
     ]
   },
-  "checked": "2026-11-24",
+  "checked": "2026-12-22",
   "relations": {
     "connects_to": [
       "docker-mcp-gateway"
     ]
   },
-  "notes": "Beta toolkit; separate invite-only governance product is not included.\nProfiles can mix local/remote servers; Toolkit beta; AI Governance separate invite-only offering. Desktop licence eligibility differs from MIT Gateway and image licences.\nDocker Desktop release notes show 4.100.1 (2026-11-23) at top of the excerpt and Toolkit-related fix in 4.100.0 (2026-11-19). The Toolkit UI docs apply to Desktop 4.62 and later. These are host version references, not a standalone Toolkit version or proof of installed version. OAuth revocation UI documented; no revocation test.\nProfile/configuration and OAuth storage/export/recovery are not confirmed; do not set holds_data false. Verify actual local/remote tool path and policy for dynamically added tools. No blanket claim that image isolation enforces effect-specific approval.",
+  "notes": "Beta toolkit; separate invite-only governance product is not included.\nProfiles can mix local/remote servers; Toolkit beta; AI Governance separate invite-only offering. Desktop licence eligibility differs from MIT Gateway and image licences.\nDocker Desktop release notes show 4.100.1 (2026-11-23) at top of the excerpt and Toolkit-related fix in 4.100.0 (2026-11-19). The Toolkit UI docs apply to Desktop 4.62 and later. These are host version references, not a standalone Toolkit version or proof of installed version. OAuth revocation UI documented; no revocation test.\nProfile/configuration and OAuth storage/export/recovery are not confirmed; do not set holds_data false. Verify actual local/remote tool path and policy for dynamically added tools. No blanket claim that image isolation enforces effect-specific approval.\n\n2026-12-22 status check: the open-source repository behind the Toolkit is archived. Docker Desktop still ships the Toolkit and its documentation is live, so the product stays listed as active.",
   "custom_work_left": {
     "level": "config",
     "what": "Enable Toolkit on eligible Desktop; select profile, servers, client connections and OAuth. Verify mounts, dynamic MCP additions, upstream costs and credential recovery."

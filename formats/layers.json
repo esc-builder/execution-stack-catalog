@@ -186,6 +186,20 @@
       "added": "2026-12-18 (PROPOSED, not approved)"
     },
     {
+      "id": "evaluation",
+      "name": "Testing prompts, agents and models",
+      "does": "Tools that run an assistant or model against test cases and score the results, so a change can be compared with what came before.",
+      "optional": true,
+      "added": "2026-12-22 (PROPOSED, not approved)"
+    },
+    {
+      "id": "security-scan",
+      "name": "Security scanners",
+      "does": "Tools that look for leaked keys, known holes in packages and images, and risky agent add-ons. Checking incoming downloads is the file-check layer.",
+      "optional": true,
+      "added": "2026-12-22 (PROPOSED, not approved)"
+    },
+    {
       "id": "trading",
       "name": "Trading research and decision support",
       "does": "Parts of a personal trading desk: charts, rules, signal records, journals, options analytics, backtests. Facts only; no part here is trading advice.",

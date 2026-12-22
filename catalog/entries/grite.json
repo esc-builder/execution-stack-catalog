@@ -32,7 +32,7 @@
   },
   "links": {
     "official": "https://grite.neullabs.com/faq/",
-    "repo": "https://github.com/neul-labs/grite"
+    "repo": "https://github.com/tokenshore/grite"
   },
   "evidence": {
     "grade": "official-excerpt",
@@ -103,7 +103,7 @@
     ]
   },
   "checked": "2026-11-24",
-  "notes": "Deterministic merge is not proof of exclusive claims or owner approval. Concurrent and recovery behavior untested. Official FAQ documents Git 2.38+ as only runtime dependency; daemon optional. No hard catalog prerequisite ID added because the mapping is not established.",
+  "notes": "Deterministic merge is not proof of exclusive claims or owner approval. Concurrent and recovery behavior untested. Official FAQ documents Git 2.38+ as only runtime dependency; daemon optional. No hard catalog prerequisite ID added because the mapping is not established.\n\n2026-12-22 link check: the repository moved from neul-labs/grite to tokenshore/grite; GitHub forwards the old address.",
   "falsifiers": [
     "Proposed check: two valid concurrent event logs merge to different task states.",
     "Proposed check: a clone/backup that omits refs/grite/wal cannot recover issues.",
