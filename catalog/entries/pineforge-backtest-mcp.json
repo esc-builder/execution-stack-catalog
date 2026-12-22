@@ -1,0 +1,82 @@
+{
+  "format_version": "0.4",
+  "id": "pineforge-backtest-mcp",
+  "name": "PineForge Backtest MCP",
+  "kind": "product",
+  "layers": [
+    "skills-mcp",
+    "trading-backtest",
+    "trading-market-data"
+  ],
+  "does": "Local stdio MCP server transpiling Pine v6 and running backtests against supplied OHLCV CSVs or public Binance bars; supports grid runs and trade-by-trade parity comparison.",
+  "pieces": [
+    {
+      "piece": "MCP server container or npm package",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Documented Docker image or npm package using Docker."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT (MCP server); PineForge Source License 1.2 (codegen); Apache-2.0 (engine)",
+    "class": "mixed",
+    "notes": "Personal trading/noncommercial codegen terms differ from engine and server; commercial use requires separate review."
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Self hosting and data provider terms/costs vary."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Upstream repository read; actual execution and parity not independently checked."
+  },
+  "links": {
+    "official": "https://github.com/pineforge-4pass/pineforge-backtest-mcp",
+    "repo": "https://github.com/pineforge-4pass/pineforge-backtest-mcp"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/pineforge-4pass/pineforge-backtest-mcp",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "Self-contained stdio MCP server",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pineforge-4pass/pineforge-backtest-mcp",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "fetch_binance_ohlcv",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pineforge-4pass/pineforge-backtest-mcp",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "Public, MIT License",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pineforge-4pass/pineforge-engine",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "PineForge Engine is licensed under",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/pineforge-4pass/pineforge-codegen-oss/blob/main/LICENSE",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "PineForge Source License 1.2",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "MCP layer is a separate package; market-data layer is documented public Binance candle fetching. Some tools write or replace caller-selected files or initiate outbound requests. No actual execution, parity, data entitlement or account access verified.",
+  "checked": "2026-12-22"
+}
