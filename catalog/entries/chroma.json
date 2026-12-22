@@ -21,16 +21,6 @@
         }
       ],
       "holds_data": true
-    },
-    {
-      "piece": "Chroma Cloud",
-      "modes": [
-        {
-          "mode": "paid-hosted",
-          "notes": "Starter $0/month plus usage and free credits; not unlimited free hosting."
-        }
-      ],
-      "holds_data": true
     }
   ],
   "license": {
@@ -39,10 +29,7 @@
     "notes": "Apache-2.0 main license read in full; 1.5.9 tag LICENSE heading confirmed; cloud terms and full tagged license terms not re-read."
   },
   "cost": {
-    "model": "mixed",
-    "free_tier": "Local open-source code has no license fee. Cloud Starter $0/month plus $5 free credits, then usage; 10 databases and 10 members.",
-    "paid_from": "Starter usage: $2.50/GiB written, $0.33/GiB/month stored, $0.0075/TiB queried, $0.09/GiB returned; Team $250/month plus usage, $100 credits. Currency not explicitly shown in extracted page.",
-    "limits": "Credit card accepted for Starter and Team; mandatory card at signup not verified. Service pauses at usage limits; credit rollover exceptions apply.",
+    "model": "free",
     "self_host_cost_note": "Infrastructure, operations, embedding providers and backup costs separate."
   },
   "provider": {
@@ -158,6 +145,13 @@
         "type": "official-docs",
         "marker": "With pagination",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://www.trychroma.com/cloud-wind-down",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "Chroma Cloud will no longer serve read requests",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -169,6 +163,6 @@
     "Proposed check: verify selected component license obligations, actual model/hosting requirements and free-credit/card terms.",
     "Proposed check: compare original documents, embeddings and metadata after export/restore; missing records or unexpected egress would falsify portability or local-only assumptions."
   ],
-  "notes": "No matching filename among 216 pinned catalog entries; alias and cross-pack dedup not exhaustive. No product test. Candidate identity confirmed by official repository and docs;",
-  "checked": "2026-11-24"
+  "notes": "No matching filename among 216 pinned catalog entries; alias and cross-pack dedup not exhaustive. No product test. Candidate identity confirmed by official repository and docs; 2026-12-22: the hosted Chroma Cloud was removed from this entry. The maker stopped writes on 2026-12-07 and reads on 2026-12-22. The open-source database continues under Apache-2.0.",
+  "checked": "2026-12-22"
 }

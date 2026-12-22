@@ -1,0 +1,68 @@
+{
+  "format_version": "0.1",
+  "id": "affine",
+  "name": "AFFiNE",
+  "kind": "product",
+  "layers": [
+    "notes"
+  ],
+  "does": "Documents, whiteboards and databases in one workspace, in the cloud or on your own server.",
+  "pieces": [
+    {
+      "piece": "AFFiNE",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT; separate licence for the server folders",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://affine.pro",
+    "repo": "https://github.com/toeverything/AFFiNE"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.27.4",
+    "released": "2026-08-18",
+    "source": "https://github.com/toeverything/AFFiNE/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/toeverything/AFFiNE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Docs and whiteboard are now fully merged",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/toeverything/AFFiNE/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Portions of this software are licensed as follows",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

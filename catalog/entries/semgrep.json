@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "semgrep",
+  "name": "Semgrep Community Edition",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "Searches code for risky patterns with rules that look like the code itself.",
+  "pieces": [
+    {
+      "piece": "Semgrep Community Edition",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "LGPL-2.1",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://semgrep.dev",
+    "repo": "https://github.com/semgrep/semgrep"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.190.0",
+    "released": "2026-12-17",
+    "source": "https://github.com/semgrep/semgrep/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/semgrep/semgrep",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Semgrep rules look like the code you already write",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/semgrep/semgrep/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "GNU LESSER GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

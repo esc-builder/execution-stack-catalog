@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "blaxel",
+  "name": "Blaxel",
+  "kind": "provider",
+  "layers": [
+    "sandbox"
+  ],
+  "does": "Hosted sandboxes for agents that sleep when idle and wake quickly.",
+  "pieces": [
+    {
+      "piece": "Blaxel",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Blaxel service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://blaxel.ai/",
+    "docs": "https://docs.blaxel.ai/Overview"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.blaxel.ai/Overview",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "infinite, secure sandboxes on automatic standby",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

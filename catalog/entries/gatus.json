@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "gatus",
+  "name": "Gatus",
+  "kind": "product",
+  "layers": [
+    "monitoring"
+  ],
+  "does": "Checks that services are up from rules in a file, with alerts and a status page.",
+  "pieces": [
+    {
+      "piece": "Gatus",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://gatus.io",
+    "repo": "https://github.com/TwiN/gatus"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-19. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v5.38.0",
+    "released": "2026-10-28",
+    "source": "https://github.com/TwiN/gatus/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/TwiN/gatus",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "checks can be paired with alerting via Slack, Teams, PagerDuty, Discord, Twilio and",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/TwiN/gatus/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## Catalog: tools named without a link, and Chroma Cloud
+
+- 44 new fact-only entries for tools that earlier notes named without a web address: self-hosted apps, speech tools, hosted sandboxes, scanners and more. Same rule as before: a phrase from the maker's page for each layer. None is installed, tested or recommended.
+- `chroma` no longer offers Chroma Cloud. The maker closed the hosted service; reads stop on 2026-12-22. The open-source database is unchanged.
+- The task tools added this week were checked again for a link that says one task blocks another. `jotty` and `5dive` lose that layer. `donetick`, `super-productivity`, `weft` and `orbit-noveum` keep it with a warning. `taskwarrior`, `kanboard` and `ccpm` have a source for it. Older entries with this layer were not rechecked.
+
 ## Catalog: tools found in earlier research
 
 - 241 new fact-only entries for tools that earlier research named but the catalog lacked: chat apps, coding agents, agent frameworks, notes, memory, MCP gateways and servers, self-hosting platforms, backup, sandboxes, desktop control, evaluation, scanners and hosted services.

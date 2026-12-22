@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "nextchat",
+  "name": "NextChat",
+  "kind": "product",
+  "layers": [
+    "chat-client"
+  ],
+  "does": "Light chat app for many hosted models, on your own server or as a desktop app.",
+  "pieces": [
+    {
+      "piece": "NextChat",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://nextchat.club",
+    "repo": "https://github.com/ChatGPTNextWeb/NextChat"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-10-20. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.16.1",
+    "released": "2025-07-29",
+    "source": "https://github.com/ChatGPTNextWeb/NextChat/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/ChatGPTNextWeb/NextChat",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Light and Fast AI Assistant,with Claude, DeepSeek, GPT4 & Gemini Pro support",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ChatGPTNextWeb/NextChat/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

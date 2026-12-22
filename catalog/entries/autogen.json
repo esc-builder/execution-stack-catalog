@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "autogen",
+  "name": "AutoGen",
+  "kind": "library",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Microsoft's framework for several agents working together. The project is archived.",
+  "pieces": [
+    {
+      "piece": "AutoGen",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "CC-BY-4.0 (documentation); MIT (code)",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://microsoft.github.io/autogen/",
+    "repo": "https://github.com/microsoft/autogen"
+  },
+  "maturity": {
+    "project_status": "dormant",
+    "basis": "Last push to the repository 2026-11-12; the repository is archived. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "python-v0.7.5",
+    "released": "2025-09-30",
+    "source": "https://github.com/microsoft/autogen/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/autogen",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "AutoGen is a framework for creating multi-agent AI applications",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/microsoft/autogen/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Attribution 4.0 International",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Microsoft says the project is archived and points to Microsoft Agent Framework. AG2 is a separate continuation by others.",
+  "checked": "2026-12-22"
+}

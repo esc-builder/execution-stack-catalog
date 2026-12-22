@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "smokescreen",
+  "name": "Smokescreen",
+  "kind": "product",
+  "layers": [
+    "sandbox"
+  ],
+  "does": "Outbound proxy that lets programs reach only the addresses you allow.",
+  "pieces": [
+    {
+      "piece": "Smokescreen",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/stripe/smokescreen",
+    "repo": "https://github.com/stripe/smokescreen"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-16. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.0.1",
+    "released": "2026-11-25",
+    "source": "https://github.com/stripe/smokescreen/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/stripe/smokescreen",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "It uses a pre-configured hostname ACL to only allow requests addressed to certain",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/stripe/smokescreen/blob/HEAD/LICENSE.txt",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. It limits where a program can connect. It does not isolate the program itself.",
+  "checked": "2026-12-22"
+}

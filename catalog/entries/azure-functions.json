@@ -1,0 +1,53 @@
+{
+  "format_version": "0.1",
+  "id": "azure-functions",
+  "name": "Azure Functions",
+  "kind": "provider",
+  "layers": [
+    "serverless"
+  ],
+  "does": "Microsoft's service for running code when an event happens, without managing a server.",
+  "pieces": [
+    {
+      "piece": "Azure Functions",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        },
+        {
+          "mode": "free-serverless"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Microsoft Azure service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://azure.microsoft.com/products/functions",
+    "docs": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "Azure Functions is a serverless solution",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

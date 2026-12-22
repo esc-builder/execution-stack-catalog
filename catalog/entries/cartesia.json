@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "cartesia",
+  "name": "Cartesia",
+  "kind": "provider",
+  "layers": [
+    "voice"
+  ],
+  "does": "Hosted speech models: live text to speech, transcription and voice agents.",
+  "pieces": [
+    {
+      "piece": "Cartesia",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Cartesia service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://cartesia.ai/",
+    "docs": "https://docs.cartesia.ai/get-started/overview"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.cartesia.ai/get-started/overview",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "Transcribe in real time with Ink 2, with turn detection built in",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

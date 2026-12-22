@@ -56,6 +56,13 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/automazeio/ccpm",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-repo",
+        "marker": "Each task gets a file with acceptance criteria, effort estimate, depends_on",
+        "read": "excerpt-only"
       }
     ]
   },

@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "zizmor",
+  "name": "zizmor",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "Finds security mistakes in GitHub Actions workflow files.",
+  "pieces": [
+    {
+      "piece": "zizmor",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/zizmorcore/zizmor",
+    "repo": "https://github.com/zizmorcore/zizmor"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.33.1",
+    "released": "2026-11-22",
+    "source": "https://github.com/zizmorcore/zizmor/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/zizmorcore/zizmor",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "can find and fix security issues in common CI/CD setups, including GitHub Actions",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/zizmorcore/zizmor/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "The MIT License (MIT)",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

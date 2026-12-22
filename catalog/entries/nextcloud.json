@@ -1,0 +1,68 @@
+{
+  "format_version": "0.1",
+  "id": "nextcloud",
+  "name": "Nextcloud",
+  "kind": "product",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Self-hosted files, calendar, contacts and more, with apps that sync them.",
+  "pieces": [
+    {
+      "piece": "Nextcloud",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://nextcloud.com",
+    "repo": "https://github.com/nextcloud/server"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v35.0.4",
+    "released": "2026-12-10",
+    "source": "https://github.com/nextcloud/server/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/nextcloud/server",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "🔄 Sync your Data You keep your files, contacts, calendars, and more synchronized",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/nextcloud/server/blob/HEAD/COPYING",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

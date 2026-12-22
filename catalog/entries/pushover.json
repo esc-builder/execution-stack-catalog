@@ -1,0 +1,49 @@
+{
+  "format_version": "0.1",
+  "id": "pushover",
+  "name": "Pushover",
+  "kind": "service",
+  "layers": [
+    "monitoring"
+  ],
+  "does": "Sends notifications from scripts and monitors to your phone or computer.",
+  "pieces": [
+    {
+      "piece": "Pushover",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Pushover service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "one-time",
+    "limits": "One purchase for each kind of device, no subscription for individuals; amount not captured."
+  },
+  "links": {
+    "official": "https://pushover.net/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://pushover.net/",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "receive unlimited push notifications on all of your devices",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

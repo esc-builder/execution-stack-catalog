@@ -1,0 +1,49 @@
+{
+  "format_version": "0.1",
+  "id": "sprites-fly",
+  "name": "Sprites (Fly.io)",
+  "kind": "provider",
+  "layers": [
+    "sandbox"
+  ],
+  "does": "Hosted Linux computers for agents that can be copied, saved and restored.",
+  "pieces": [
+    {
+      "piece": "Sprites (Fly.io)",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Fly.io service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://sprites.dev/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://sprites.dev/",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "Sprites are full Linux computers designed for agents",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

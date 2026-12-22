@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "openssf-scorecard",
+  "name": "OpenSSF Scorecard",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "Scores how well an open-source project follows security practice.",
+  "pieces": [
+    {
+      "piece": "OpenSSF Scorecard",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://scorecard.dev",
+    "repo": "https://github.com/ossf/scorecard"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-18. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v5.7.0",
+    "released": "2026-11-19",
+    "source": "https://github.com/ossf/scorecard/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/ossf/scorecard",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "We created Scorecard to help open source maintainers improve their security",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ossf/scorecard/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. A score is not proof that a project is safe.",
+  "checked": "2026-12-22"
+}

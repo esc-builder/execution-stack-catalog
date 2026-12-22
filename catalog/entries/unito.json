@@ -1,0 +1,49 @@
+{
+  "format_version": "0.1",
+  "id": "unito",
+  "name": "Unito",
+  "kind": "service",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Hosted two-way sync between work tools, set up without code.",
+  "pieces": [
+    {
+      "piece": "Unito",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Unito service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://unito.io/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://unito.io/",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "No-code integration connects the tools you already use",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}
