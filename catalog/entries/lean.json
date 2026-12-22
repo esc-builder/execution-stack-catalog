@@ -9,7 +9,10 @@
   "name": "QuantConnect LEAN",
   "kind": "product",
   "layers": [
-    "trading-backtest"
+    "trading-backtest",
+    "trading-broker-gateway",
+    "trading-market-data",
+    "trading-analytics"
   ],
   "does": "Institutional-grade engine (C# core, Python algorithms) run locally through the lean CLI and Docker.",
   "pieces": [
@@ -50,16 +53,37 @@
     "official": "https://github.com/QuantConnect/Lean"
   },
   "evidence": {
-    "grade": "prior-report",
+    "grade": "official-checked",
     "sources": [
       {
         "url": "https://github.com/QuantConnect/Lean",
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://www.quantconnect.com/docs/v2/lean-cli/live-trading/brokerages",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-docs",
+        "marker": "Brokerages supply a connection to the exchanges",
+        "read": "full"
+      },
+      {
+        "url": "https://www.quantconnect.com/docs/v2/lean-cli/live-trading/brokerages",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-docs",
+        "marker": "You can use multiple data providers in live trading algorithms.",
+        "read": "full"
+      },
+      {
+        "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/indicators/key-concepts",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-docs",
+        "marker": "LEAN provides more than 100 pre-built technical indicators",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Same code for backtest and live; multi-asset. Trade-off: Heavy C#/Docker stack. Version: CLI 1.0.230 (Oct 2026) Broker: plugin Can place orders. Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
-  "checked": "2026-12-05"
+  "notes": "Same code for backtest and live; multi-asset. Trade-off: Heavy C#/Docker stack. Version: CLI 1.0.230 (Oct 2026) Broker: plugin Can place orders. Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n2026-12-22: Official LEAN documentation confirms data providers, brokerages and technical indicators; no runtime or entitlement assurance.",
+  "checked": "2026-12-22"
 }
