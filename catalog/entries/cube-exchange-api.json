@@ -1,0 +1,61 @@
+{
+  "format_version": "0.3",
+  "id": "cube-exchange-api",
+  "name": "Cube Exchange API",
+  "kind": "service",
+  "layers": [
+    "trading-market-data",
+    "trading-broker-gateway"
+  ],
+  "does": "Vendor API describes market-data snapshots and order entry via REST and WebSocket, plus FIX and UDP interfaces.",
+  "pieces": [
+    {
+      "piece": "Cube Exchange API",
+      "modes": [
+        {
+          "mode": "vendor-app",
+          "notes": "Hosted vendor API"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Service terms; documentation license unverified",
+    "class": "service-terms",
+    "notes": "Vendor service; account and data rights separate."
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Current prices, provider fees and entitlements not qualified."
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Upstream HEAD f9679275603a516a0b294d595aa008044a1cf7e2, reported commit date 2026-03-27; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/cubexch/gitbook",
+    "repo": "https://github.com/cubexch/gitbook"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/cubexch/gitbook/blob/f9679275603a516a0b294d595aa008044a1cf7e2/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "For market data snapshots and order entry.",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/cubexch/gitbook/blob/f9679275603a516a0b294d595aa008044a1cf7e2/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "For realtime market data and trading.",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Vendor service documentation; fees, region and account eligibility not established. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22",
+  "acts_on_accounts": true
+}
