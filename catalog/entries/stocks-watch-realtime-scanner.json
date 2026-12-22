@@ -1,0 +1,70 @@
+{
+  "format_version": "0.3",
+  "id": "stocks-watch-realtime-scanner",
+  "name": "Stocks Watch realtime scanner",
+  "kind": "product",
+  "layers": [
+    "trading-market-data",
+    "trading-analytics",
+    "trading-rules",
+    "trading-interface",
+    "trading-signal-record"
+  ],
+  "does": "Node-based equities pattern scanner uses Polygon/Massive live and historical data, configurable filters, browser panel and outcome tracking.",
+  "pieces": [
+    {
+      "piece": "Stocks Watch realtime scanner",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Local Node development server"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Unknown",
+    "class": "unknown",
+    "notes": "License not verified at pinned revision; no reuse rights inferred."
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Current prices, provider fees and entitlements not qualified."
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Upstream HEAD 8706641ab28fb01f24a2d0c6a6cb5a83e09a7456, reported commit date 2025-12-21; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/edkim/realtime-scanner",
+    "repo": "https://github.com/edkim/realtime-scanner"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/edkim/realtime-scanner/blob/8706641ab28fb01f24a2d0c6a6cb5a83e09a7456/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Detects various technical patterns in real-time",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/edkim/realtime-scanner/blob/8706641ab28fb01f24a2d0c6a6cb5a83e09a7456/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Signal outcome tracking for performance evaluation",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/edkim/realtime-scanner/blob/8706641ab28fb01f24a2d0c6a6cb5a83e09a7456/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Full-featured control panel",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Package metadata declares MIT; pinned license file missing. Provider data costs separate. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
