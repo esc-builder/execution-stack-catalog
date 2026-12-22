@@ -1,0 +1,61 @@
+{
+  "format_version": "0.3",
+  "id": "binance-spot-api",
+  "name": "Binance Spot API",
+  "kind": "service",
+  "layers": [
+    "trading-market-data",
+    "trading-broker-gateway"
+  ],
+  "does": "Vendor spot exchange API documents market data streams, authenticated orders and testnet/demo modes.",
+  "pieces": [
+    {
+      "piece": "Binance Spot API",
+      "modes": [
+        {
+          "mode": "vendor-app",
+          "notes": "Hosted vendor API; no local server component"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Service terms; documentation license unverified",
+    "class": "service-terms",
+    "notes": "Vendor service; account and data rights separate."
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Current prices, provider fees and entitlements not qualified."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD 2ec5e9ca69bc71f5826e0bf69b052832a0ee766b, reported commit date 2026-12-22; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/binance/binance-spot-api-docs",
+    "repo": "https://github.com/binance/binance-spot-api-docs"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/binance/binance-spot-api-docs/blob/2ec5e9ca69bc71f5826e0bf69b052832a0ee766b/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Spot Market Data WebSocket streams",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/binance/binance-spot-api-docs/blob/2ec5e9ca69bc71f5826e0bf69b052832a0ee766b/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "SPOT Testnet",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Documents the service, not a standalone executable; account, fees, location and access not established. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22",
+  "acts_on_accounts": true
+}
