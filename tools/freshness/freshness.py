@@ -37,8 +37,8 @@ def collect(root):
     return entries, repos, pages
 
 
-def check_projects(repos, work):
-    """hecat's project facts step. Returns {repo: facts}; a repo hecat could not find has the value None."""
+def project_facts(repos, work, group):
+    """hecat's project facts step, asking GitHub about `group` projects at a time. Returns {repo: facts}; a repo hecat could not find has the value None."""
     folder = work / 'projects/software'
     folder.mkdir(parents=True)
     for k in repos:
@@ -46,7 +46,7 @@ def check_projects(repos, work):
         (folder / f'{name}.yml').write_text(f'name: {json.dumps(name)}\nsource_code_url: {json.dumps("https://github.com/" + k)}\n')
     (work / 'projects.yml').write_text(
         'steps:\n  - name: project facts\n    module: processors/software_metadata\n'
-        '    module_options:\n      source_directory: projects\n')
+        f'    module_options:\n      source_directory: projects\n      batch_size_github: {group}\n      sleep_time: {5 if group > 1 else 1}\n')
     run = subprocess.run(['hecat', '--config', 'projects.yml'], cwd=work, capture_output=True, text=True, timeout=1800)
     lost = {l.split('github.com/')[1].strip().lower() for l in run.stdout.splitlines() if l.startswith('repository not found in search results: ')}
     yaml, facts = ruamel.yaml.YAML(typ='safe'), {}
@@ -59,6 +59,18 @@ def check_projects(repos, work):
     return facts, run.stderr
 
 
+def check_projects(repos, work):
+    """One project that GitHub refuses to show makes hecat drop its whole group, so ask again for the rest one by one.
+    A few organizations refuse requests from GitHub's shared machines; which ones differs from run to run."""
+    facts, log = project_facts(repos, work / 'groups', 25)
+    left = [k for k in repos if k not in facts]
+    if left:
+        again, more = project_facts(left, work / 'single', 1)
+        facts.update(again)
+        log += more
+    return facts, log
+
+
 def where_now(repo):
     """hecat says 'not found' for moved and gone projects alike. The web address tells them apart."""
     try:
@@ -68,6 +80,8 @@ def where_now(repo):
     m = REPO.match(r.url)
     if r.status_code == 200 and m and f'{m[1]}/{m[2]}'.lower() != repo:
         return f'moved to {m[1]}/{m[2]}'
+    if r.status_code == 200:
+        return 'opens'
     return 'gone (404)' if r.status_code == 404 else 'could not tell whether it moved or is gone'
 
 
@@ -119,7 +133,14 @@ def main():
     start = time.time()
     entries, repos, pages = collect(root)
     facts, log = check_projects(repos, work)
-    unread = sorted(set(repos) - set(facts))
+    refused = []
+    for k in sorted(set(repos) - set(facts)):
+        state = where_now(k)
+        if state == 'opens':
+            refused.append(k)
+        elif 'could not tell' not in state:
+            facts[k] = None
+    unread = sorted(set(repos) - set(facts) - set(refused))
     archived, lost, behind, comparable = [], [], [], 0
     for k, ids in sorted(repos.items()):
         x = facts.get(k, {})
@@ -140,18 +161,19 @@ def main():
     second = check_pages(bad)
     dead = [(i, u, reason(second[u])) for u in sorted(bad) if DEAD.search(second[u]) for i in sorted(pages[u])]
     unclear = sum(v not in ('HTTP 200', 'HTTP 206') for v in first.values()) - len({u for _, u, _ in dead})
-    finished = not unread and len(first) == len(pages)
+    finished = not unread and len(refused) <= 20 and len(first) == len(pages)
 
     def table(title, rows, none):
         out = [f'## {title}: {len(rows)}', '']
         return out + (['| Entry | Address | What we saw |', '|---|---|---|'] + [f'| {a} | {b} | {c} |' for a, b, c in rows] if rows else [none]) + ['']
     lines = ['# Catalog freshness report', '', time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime()) + '. Report only: no entry was changed.', '']
     if not finished:
-        lines += [f'**This check did not finish.** {len(unread)} projects and {len(pages) - len(first)} pages have no answer.', '']
+        lines += [f'**This check did not finish.** {len(unread) + len(refused)} projects and {len(pages) - len(first)} pages have no answer.', '']
     lines += table('Projects now archived', archived, 'None.') + table('Projects not found', lost, 'None.') + table('Pages that no longer open', dead, 'None.')
     lines += ['## For information', '',
               f'- {len(behind)} of {comparable} versions that can be compared differ from the latest release. A builder looks versions up live, so these are not listed as faults.',
               f'- {unclear} pages could not be judged: they refuse robots, answer slowly or break off.',
+              f'- {len(refused)} projects open in a browser but refuse to give their facts to this run' + (': ' + ', '.join(refused) if refused else '') + '.',
               f'- Checked: {len(entries)} entries, {len(facts)} GitHub projects, {len(first)} other pages, in {round((time.time() - start) / 60)} minutes.',
               '- Not seen by this check: prices, closing notices, and pages that open but now say something else.', '']
     report.write_text('\n'.join(lines), encoding='utf-8')
