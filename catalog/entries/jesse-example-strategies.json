@@ -1,0 +1,69 @@
+{
+  "format_version": "0.3",
+  "id": "jesse-example-strategies",
+  "name": "Jesse example strategies",
+  "kind": "template",
+  "layers": [
+    "trading-rules"
+  ],
+  "does": "Example strategy code to copy into a Jesse trading project for backtesting and learning.",
+  "pieces": [
+    {
+      "piece": "Jesse example strategies",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Runs inside an existing Jesse installation"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "dormant",
+    "basis": "Upstream HEAD 7c91e0a37bf62165790120d730442e4f6eb00364, reported commit date 2024-03-21; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/jesse-ai/example-strategies",
+    "repo": "https://github.com/jesse-ai/example-strategies"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/jesse-ai/example-strategies/blob/7c91e0a37bf62165790120d730442e4f6eb00364/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "host examples of different types of strategies",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/jesse-ai/example-strategies/blob/7c91e0a37bf62165790120d730442e4f6eb00364/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Just copy the folder into your Jesse project's `strategies` directory",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/jesse-ai/example-strategies/blob/7c91e0a37bf62165790120d730442e4f6eb00364/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "No standalone backtest engine or profitable strategy claim. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22",
+  "requires": [
+    "jesse"
+  ]
+}
