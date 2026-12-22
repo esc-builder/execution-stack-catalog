@@ -1,5 +1,9 @@
 # Changelog
 
+## Catalog: seven links that no longer opened
+
+- `amica`, `flowise`, `guardrails-ai`, `ui-tars-desktop` and `vibekit` now link to the repository, because the maker's own site did not open on 2026-12-22. `vibekit` also links its documentation, which still opens. `cleanuparr` links the new address of its documentation page. `iex-cloud`, a closed service, keeps its old link as a record and says that it no longer opens.
+
 ## Viewer: plain words for how well an entry was checked
 
 - Each catalog card now says Checked, Short look or Lead instead of the internal evidence grade, and a new filter narrows the list to one of them. The page explains each word and says that none of the tools was tried. The words come from the grade each entry already stores; no entry, format or exported file changed.

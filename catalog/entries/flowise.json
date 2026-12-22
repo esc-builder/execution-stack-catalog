@@ -28,7 +28,7 @@
     "model": "free"
   },
   "links": {
-    "official": "https://flowiseai.com",
+    "official": "https://github.com/FlowiseAI/Flowise",
     "repo": "https://github.com/FlowiseAI/Flowise"
   },
   "maturity": {
@@ -59,6 +59,6 @@
       }
     ]
   },
-  "notes": "Facts from the project's own pages. Not installed or tested. The project page says it has been archived.",
+  "notes": "Facts from the project's own pages. Not installed or tested. The project page says it has been archived. The maker's site flowiseai.com did not open on 2026-12-22, so the link goes to the repository.",
   "checked": "2026-12-22"
 }
