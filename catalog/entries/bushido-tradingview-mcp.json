@@ -1,0 +1,87 @@
+{
+  "format_version": "0.3",
+  "id": "bushido-tradingview-mcp",
+  "name": "Bushido TradingView MCP",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "skills-mcp",
+    "trading-charting",
+    "trading-market-data",
+    "trading-analytics",
+    "trading-rules",
+    "trading-backtest",
+    "workflow-automation"
+  ],
+  "does": "Node MCP adapter for TradingView Desktop, chart data, Pine, market scans, trade-plan analytics and native strategy reports.",
+  "pieces": [
+    {
+      "piece": "Bushido TradingView MCP",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Local Node stdio server; Desktop debug session; separate Bookmap add-on documented"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD 2e1b5eb76c996be929cf493672846787184cffd0, reported commit date 2026-12-22; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/tedorigawa001/TradingView-MCP",
+    "repo": "https://github.com/tedorigawa001/TradingView-MCP"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/tedorigawa001/TradingView-MCP/blob/2e1b5eb76c996be929cf493672846787184cffd0/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "TradingView Desktop is an Electron application.",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/tedorigawa001/TradingView-MCP/blob/2e1b5eb76c996be929cf493672846787184cffd0/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "100+ MCP tools",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/tedorigawa001/TradingView-MCP/blob/2e1b5eb76c996be929cf493672846787184cffd0/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "TradingView public APIs (quotes and scanner)",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/tedorigawa001/TradingView-MCP/blob/2e1b5eb76c996be929cf493672846787184cffd0/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "scheduled-collection",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/tedorigawa001/TradingView-MCP/blob/2e1b5eb76c996be929cf493672846787184cffd0/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "No real order action. Backtest/report via TradingView, not independent engine; undocumented interface and entitlements need review. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
