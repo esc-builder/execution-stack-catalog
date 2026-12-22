@@ -45,9 +45,23 @@
         "accessed": "2026-10-27 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://infisical.com/docs/documentation/platform/agent-vault/how-it-works",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-docs",
+        "marker": "attaches the credentials to the agent’s requests",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/infisical/agent-vault",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "no longer the recommended way to run Agent Vault",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Several services or people sharing secrets with an audit trail. Trade-off: Heavy: needs Postgres, Redis and a server; fast release cadence. Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
+  "notes": "Several services or people sharing secrets with an audit trail. Trade-off: Heavy: needs Postgres, Redis and a server; fast release cadence. Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC. 2026-12-22: Infisical now has Agent Vault, a proxy that adds the key to an agent's request so the agent does not hold it. The separate open-source Agent Vault repository says it is no longer the recommended way to run it. Which plans include Agent Vault was not established. The rest of this entry was not rechecked.",
   "checked": "2026-12-05"
 }

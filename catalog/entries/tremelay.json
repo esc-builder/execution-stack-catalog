@@ -1,0 +1,71 @@
+{
+  "format_version": "0.1",
+  "id": "tremelay",
+  "name": "Tremelay",
+  "kind": "product",
+  "layers": [
+    "credentials",
+    "skills-mcp"
+  ],
+  "does": "Local broker with an encrypted vault. Each agent gets its own identity and narrow, expiring grants, such as reading one address with one key, and asks the broker to do the call.",
+  "pieces": [
+    {
+      "piece": "Tremelay",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "One program for Linux, macOS and Windows."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source",
+    "notes": "As shown on the repository page; dependencies were not checked."
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "No charge stated for the software. The services it reaches have their own prices."
+  },
+  "links": {
+    "official": "https://github.com/CharitonMedia/Tremelay"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Repository created 2026-10-04; 7 releases and 1 star when read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/CharitonMedia/Tremelay",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "The broker possesses secrets. Agents possess capabilities.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/CharitonMedia/Tremelay",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "A user-only Unix socket or Windows named pipe",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/CharitonMedia/Tremelay",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "Agents connect over MCP",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: agents reach it over MCP. Approvals left out: grants are set ahead, and the page read names no question to a person at the moment of the call. For one user on one machine. SSH signing works on Linux and macOS only. Nothing here was installed or tested. The safety claims are the maker's own.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "One encrypted SQLite vault file and a local audit log.",
+    "self_hostable": true
+  }
+}

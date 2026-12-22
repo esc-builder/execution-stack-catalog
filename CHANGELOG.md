@@ -1,5 +1,11 @@
 # Changelog
 
+## Catalog: credential brokers for agents
+
+- Five new fact-only entries for tools that keep an API key away from the agent that uses it: `aegis-credential-proxy`, `agentcordon`, `keys-on-the-wire`, `tremelay` and `agent-iap`. All are young. None is installed, tested or recommended.
+- `cloudflare-mcp-portals` and `composio` also get the `credentials` layer, each with an official page. The portals entry now says that a portal needs an active domain on Cloudflare.
+- `infisical` notes its Agent Vault feature and the status of the older open-source repository.
+
 ## Catalog: desktop and browser control
 
 - New optional layer `computer-control` for tools that let an assistant see and operate apps on a computer or pages in a browser, with its guide step.

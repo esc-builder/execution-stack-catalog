@@ -1,0 +1,79 @@
+{
+  "format_version": "0.1",
+  "id": "agent-iap",
+  "name": "agent-iap",
+  "kind": "product",
+  "layers": [
+    "credentials",
+    "skills-mcp",
+    "approvals"
+  ],
+  "does": "Proxy that lets an agent call an API or an MCP server without holding its key. Rules per key allow, refuse or ask a person, and every call is written down.",
+  "pieces": [
+    {
+      "piece": "agent-iap",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "One program or a container image."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "As shown on the repository page; dependencies were not checked."
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "No charge stated for the software. The services it reaches have their own prices."
+  },
+  "links": {
+    "official": "https://github.com/vpetersson/agent-iap"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Repository created 2026-09-09; 1 release and 7 stars when read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/vpetersson/agent-iap",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "An identity-aware proxy for LLM agents.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/vpetersson/agent-iap",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "Give an agent access to an API or an MCP server without ever giving it the credential.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/vpetersson/agent-iap",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "a human prompt where a rule dictates `ask`",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/vpetersson/agent-iap",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "It is not a secrets manager",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: it sits in front of MCP servers as well as APIs. approvals: a rule can make it ask a person before the call. It reads keys from 1Password, the environment or a file and is not a vault itself. Nothing here was installed or tested. The safety claims are the maker's own.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "Keys are read inside the proxy from the user's own store; the audit log is local.",
+    "self_hostable": true
+  }
+}
