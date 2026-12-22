@@ -1,0 +1,62 @@
+{
+  "format_version": "0.1",
+  "id": "context-harness-parallax",
+  "name": "Context Harness (Parallax Labs)",
+  "kind": "product",
+  "layers": [
+    "knowledge-rag",
+    "context-delivery"
+  ],
+  "does": "Indexes your files and repositories on your own computer and hands the right parts to an assistant.",
+  "pieces": [
+    {
+      "piece": "Context Harness (Parallax Labs)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/parallax-labs/context-harness",
+    "repo": "https://github.com/parallax-labs/context-harness"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-11-30. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.9.0",
+    "released": "2026-10-14",
+    "source": "https://github.com/parallax-labs/context-harness/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/parallax-labs/context-harness",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "ingests files, Git repositories, S3, and custom sources into an inspectable local SQLite index",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/parallax-labs/context-harness/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Small project. Two unrelated projects share the name.",
+  "checked": "2026-12-22"
+}

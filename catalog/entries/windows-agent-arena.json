@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "windows-agent-arena",
+  "name": "Windows Agent Arena",
+  "kind": "library",
+  "layers": [
+    "evaluation"
+  ],
+  "does": "Test bench that lets desktop agents do real Windows tasks and scores them.",
+  "pieces": [
+    {
+      "piece": "Windows Agent Arena",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/microsoft/WindowsAgentArena",
+    "repo": "https://github.com/microsoft/WindowsAgentArena"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-10-26. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.0.4",
+    "released": "2024-09-28",
+    "source": "https://github.com/microsoft/WindowsAgentArena/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/WindowsAgentArena",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "platform for testing and benchmarking multi-modal, desktop AI agents",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/microsoft/WindowsAgentArena/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Large test runs use a paid Azure cloud account.",
+  "checked": "2026-12-22"
+}
