@@ -1,5 +1,9 @@
 # Changelog
 
+## Viewer: plain words for how well an entry was checked
+
+- Each catalog card now says Checked, Short look or Lead instead of the internal evidence grade, and a new filter narrows the list to one of them. The page explains each word and says that none of the tools was tried. The words come from the grade each entry already stores; no entry, format or exported file changed.
+
 ## Catalog: two layers approved
 
 - The layers `evaluation` and `security-scan`, added on 2026-12-22 as proposals, are approved and stay. Their guide steps are still untested.
