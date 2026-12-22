@@ -34,3 +34,7 @@ Tested in headless Chromium at 390 and 1280 px wide with the full 593-entry cata
 The two planning-only templates added later (`openclaw-self-hosted`, `research-evidence-store`) passed the same load, cancel, export and format checks in headless Chromium. That tests the viewer, not the stacks: neither has been built.
 
 The planning-only template `self-run-trading-research` was checked the same way at 390 and 1280 px wide from the local server: it loads, its export keeps the chosen entries and passes the format check, a cancelled load changes nothing, and the other four templates still load and export. The stack itself has not been built.
+
+## Trust words and filter
+
+Tested in headless Chromium at 390 and 1280 px wide from the local server with the full 1,037-entry catalog. Every card shows one word: 95 Checked, 781 Short look, 161 Lead, the same as a count of the grades in the entry files. Each filter choice lists exactly the matching entries. With a fixed clock and random seed, the exported files and saved drafts of all five templates were byte-identical to the previous viewer, all five exports pass `checks/esc_check.py`, and drafts saved in the previous viewer open. A grade the page does not know shows as Lead. No console errors; no sideways scrolling. Not tested: real phones, screen readers and browsers other than Chromium.
