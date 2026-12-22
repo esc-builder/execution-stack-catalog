@@ -1,5 +1,9 @@
 # Changelog
 
+## Catalog: two layers approved
+
+- The layers `evaluation` and `security-scan`, added on 2026-12-22 as proposals, are approved and stay. Their guide steps are still untested.
+
 ## Catalog: corrections to the task layer, status words and mixed-up tools
 
 - The task layer (`task-graph`) is for tools where one task can block another. All 65 entries with it were checked again. 29 more now cite the maker's page for it. 15 lost the tag because the pages read show no such link: `weft`, `trello`, `google-sheets`, `dolt`, `cloudflare-d1`, `json-logic-js`, `strictdoc`, `doorstop`, `trellis`, `multica`, `nimbalyst`, `plane-mcp`, `squawkbox`, `rdflib` and `apache-jena`.
