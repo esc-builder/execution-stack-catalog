@@ -4,7 +4,11 @@
   "name": "LuxAlgo Trade Journal",
   "kind": "product",
   "layers": [
-    "trading-journal"
+    "trading-journal",
+    "trading-analytics",
+    "trading-broker-gateway",
+    "trading-interface",
+    "trading-market-data"
   ],
   "does": "Self-hosted trading journal with read-only broker sync, CSV statement import with a column mapper, analytics, trade replay and optional AI reviews using the user's own model key.",
   "pieces": [
@@ -26,7 +30,7 @@
   "license": {
     "name": "MIT",
     "class": "osi-open-source",
-    "notes": "Stated in the README; licence file not read in full."
+    "notes": "Pinned repository license read; external data and provider terms separate."
   },
   "cost": {
     "model": "free",
@@ -41,7 +45,7 @@
     "repo": "https://github.com/LuxAlgo/trade-journal"
   },
   "evidence": {
-    "grade": "official-excerpt",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/LuxAlgo/trade-journal",
@@ -56,9 +60,37 @@
         "type": "official-repo",
         "marker": "Trade Journal",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/LuxAlgo/trade-journal/blob/31b99fd9470cb63829fa29c474d2744f9fc05c74/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "## Market data and replay",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/LuxAlgo/trade-journal/blob/31b99fd9470cb63829fa29c474d2744f9fc05c74/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Broker sync, deep analytics, a P&L calendar, trade replay",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/LuxAlgo/trade-journal/blob/31b99fd9470cb63829fa29c474d2744f9fc05c74/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "No provider is enabled or selected by default.",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/LuxAlgo/trade-journal/blob/31b99fd9470cb63829fa29c474d2744f9fc05c74/LICENSE",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-12-12",
-  "notes": "The repository describes journal-core and journal-importers workspace packages; published package equivalence is not verified. JSON backup/export is not a general JSON restore importer. Optional AI and provider calls are separate from local journaling."
+  "checked": "2026-12-22",
+  "notes": "The repository describes journal-core and journal-importers workspace packages; published package equivalence is not verified. JSON backup/export is not a general JSON restore importer. Optional AI and provider calls are separate from local journaling.\n2026-12-22 pinned upstream documentation: Read-only broker sync; optional market-data input, not provider; replay not independent backtest; no real-file IBKR verification here. No new runtime test."
 }

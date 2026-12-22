@@ -1,0 +1,107 @@
+{
+  "format_version": "0.3",
+  "id": "tradetally",
+  "name": "TradeTally",
+  "kind": "product",
+  "layers": [
+    "trading-journal",
+    "trading-analytics",
+    "trading-market-data",
+    "trading-interface",
+    "skills-mcp"
+  ],
+  "does": "Trading journal imports trades and analyzes performance, provides chart/market-data views and offers read-only authenticated MCP access to the user's journal.",
+  "pieces": [
+    {
+      "piece": "TradeTally web application",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Node/PostgreSQL or Docker"
+        },
+        {
+          "mode": "vps",
+          "notes": "Self-host Docker"
+        },
+        {
+          "mode": "paid-hosted",
+          "notes": "Vendor-hosted option; price unverified"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source",
+    "notes": "Pinned repository license read; data rights separate."
+  },
+  "cost": {
+    "model": "mixed",
+    "limits": "Self-host described as free with Pro features; full quotes and sector data need Finnhub Basic. Hosted price unverified."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Pinned README and MCP docs; runtime untested."
+  },
+  "links": {
+    "official": "https://tradetally.io",
+    "repo": "https://github.com/GeneBO98/tradetally"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/GeneBO98/tradetally/blob/da913322c7d29f912a48268578b3659643db099f/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "### Trading Journal & Analysis",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/GeneBO98/tradetally/blob/da913322c7d29f912a48268578b3659643db099f/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**Real-time Market Data**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/GeneBO98/tradetally/blob/da913322c7d29f912a48268578b3659643db099f/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**Trade Visualization**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/GeneBO98/tradetally/blob/da913322c7d29f912a48268578b3659643db099f/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**Behavioral Analytics**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/GeneBO98/tradetally/blob/da913322c7d29f912a48268578b3659643db099f/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "a [Finnhub.io Basic plan]",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/GeneBO98/tradetally/blob/da913322c7d29f912a48268578b3659643db099f/LICENSE",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Version 2.0",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/GeneBO98/tradetally/blob/da913322c7d29f912a48268578b3659643db099f/docs/integrations/mcp-server.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Read-only: there are no write tools",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Import files from documented brokers is not direct account integration. MCP is read-only journal access, not execution. Some optional external model and health data integrations require configuration. No runtime qualification.",
+  "checked": "2026-12-22"
+}

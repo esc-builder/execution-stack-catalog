@@ -19,9 +19,9 @@
     }
   ],
   "license": {
-    "name": "Not established",
-    "class": "unknown",
-    "notes": "Exact license not established by the reviewed source excerpt."
+    "name": "GPL-3.0",
+    "class": "osi-open-source",
+    "notes": "Pinned GNU GPL version 3 license read; file import rights separate."
   },
   "cost": {
     "model": "unknown",
@@ -36,7 +36,7 @@
     "repo": "https://github.com/Eleven-Trading/TradeNote"
   },
   "evidence": {
-    "grade": "official-excerpt",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/Eleven-Trading/TradeNote/blob/56eb096631f95c1cdf5d9ef416e7d0115c56465e/README.md",
@@ -44,9 +44,23 @@
         "type": "official-repo",
         "marker": "Installation",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Eleven-Trading/TradeNote/blob/56eb096631f95c1cdf5d9ef416e7d0115c56465e/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "## Importing Trades",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/Eleven-Trading/TradeNote/blob/56eb096631f95c1cdf5d9ef416e7d0115c56465e/LICENSE",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "GNU GENERAL PUBLIC LICENSE",
+        "read": "full"
       }
     ]
   },
-  "notes": "Import formats, license scope, backups and operational behavior require independent verification.",
-  "checked": "2026-12-12"
+  "notes": "Import formats, license scope, backups and operational behavior require independent verification.\n2026-12-22 pinned upstream documentation: GPL v3 license file read at pinned commit. CSV/file imports do not establish broker connectivity. No new runtime test.",
+  "checked": "2026-12-22"
 }
