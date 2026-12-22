@@ -5,7 +5,17 @@
   "kind": "product",
   "layers": [
     "trading-broker-gateway",
-    "trading-rules"
+    "trading-rules",
+    "trading-market-data",
+    "workflow-automation",
+    "skills-mcp",
+    "trading-backtest",
+    "trading-options-analytics",
+    "trading-analytics",
+    "trading-interface",
+    "trading-charting",
+    "trading-signal-record",
+    "trading-research-agents"
   ],
   "does": "Self-hosted algorithmic trading platform with broker adapters, strategy interfaces and order execution.",
   "pieces": [
@@ -21,7 +31,7 @@
   "license": {
     "name": "AGPL-3.0",
     "class": "osi-open-source",
-    "notes": "Repository license declaration; full license not independently audited."
+    "notes": "Pinned repository license read; external data and provider terms separate."
   },
   "cost": {
     "model": "unknown",
@@ -36,7 +46,7 @@
     "repo": "https://github.com/marketcalls/openalgo"
   },
   "evidence": {
-    "grade": "official-excerpt",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/marketcalls/openalgo",
@@ -44,10 +54,66 @@
         "type": "official-repo",
         "marker": "OpenAlgo",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/marketcalls/openalgo/blob/710d938e4b2cbf716fcd16bf9a992b370c6f7559/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**Flow: No-Code Strategy Builder**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/marketcalls/openalgo/blob/710d938e4b2cbf716fcd16bf9a992b370c6f7559/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**Portfolio Backtester**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/marketcalls/openalgo/blob/710d938e4b2cbf716fcd16bf9a992b370c6f7559/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "### AI-Powered Trading (MCP Server)",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/marketcalls/openalgo/blob/710d938e4b2cbf716fcd16bf9a992b370c6f7559/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**Options & Portfolio Suite**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/marketcalls/openalgo/blob/710d938e4b2cbf716fcd16bf9a992b370c6f7559/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**Market Data**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/marketcalls/openalgo/blob/710d938e4b2cbf716fcd16bf9a992b370c6f7559/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**OpenAlgo Charts**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/marketcalls/openalgo/blob/710d938e4b2cbf716fcd16bf9a992b370c6f7559/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "**Webhook triggers**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/marketcalls/openalgo/blob/710d938e4b2cbf716fcd16bf9a992b370c6f7559/License.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "full"
       }
     ]
   },
-  "notes": "Broker coverage and shared-session behavior are documented; regional eligibility, data rights and operational behavior not independently verified.",
-  "checked": "2026-12-12",
+  "notes": "Broker coverage and shared-session behavior are documented; regional eligibility, data rights and operational behavior not independently verified.\n2026-12-22 pinned upstream documentation: Current README documents portfolio backtester separately from Analyzer broker simulator; MCP, flow builder, options/portfolio tools, charts and webhook trigger. Primarily India-focused adapters; no IBKR promise. No new runtime test.",
+  "checked": "2026-12-22",
   "acts_on_accounts": true
 }
