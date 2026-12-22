@@ -6,7 +6,8 @@
   "layers": [
     "trading-charting",
     "trading-market-data",
-    "skills-mcp"
+    "skills-mcp",
+    "trading-backtest"
   ],
   "does": "Official remote MCP server linking a user's TradingView account to AI clients: watchlists, quotes, screener, news, filings, calendar, simple price alerts and Pine script creation, runs and backtests.",
   "pieces": [
@@ -53,9 +54,16 @@
         "type": "official-docs",
         "marker": "create_alert",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://www.tradingview.com/blog/en/tradingview-mcp-pine-script-and-daily-limits-62532/",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "run_pine_backtest returns the full strategy report",
+        "read": "full"
       }
     ]
   },
-  "checked": "2026-12-12",
-  "notes": "Documented simple price alerts only; indicator, multi-condition and webhook alerts are unavailable through this tool. Script operations may be asynchronous. Personal-use and data-entitlement restrictions apply; automated trading or automated decisions, bulk data storage and redistribution are not permitted under the documented terms. No live account or tool execution tested."
+  "checked": "2026-12-22",
+  "notes": "Documented simple price alerts only; indicator, multi-condition and webhook alerts are unavailable through this tool. Script operations may be asynchronous. Personal-use and data-entitlement restrictions apply; automated trading or automated decisions, bulk data storage and redistribution are not permitted under the documented terms. No live account or tool execution tested.\nNovember 16 official update documents run_pine_backtest full strategy reports; backtesting is native vendor service, not a portable local engine. Use remains subject to terms, plan and limits; not a grant for automated trading or bulk storage."
 }

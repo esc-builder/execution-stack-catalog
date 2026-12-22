@@ -6,7 +6,7 @@
   "layers": [
     "trading-backtest"
   ],
-  "does": "C++ backtest engine with a C ABI that runs Pine Script v6 strategies (via a separate transpiler) and aims to match TradingView's strategy tester trade for trade; the user supplies price bars; includes an MCP server.",
+  "does": "C++ backtest engine with a C ABI that runs Pine Script v6 strategies (via a separate transpiler) and aims to match TradingView's strategy tester trade for trade; the user supplies price bars; separate MCP server available.",
   "pieces": [
     {
       "piece": "Engine library",
@@ -25,7 +25,7 @@
   },
   "cost": {
     "model": "free",
-    "limits": "A hosted MCP option exists; its terms not checked."
+    "limits": "Engine source under Apache-2.0; separate code generation, hosting and data may have different terms and costs."
   },
   "maturity": {
     "project_status": "unknown",
@@ -51,11 +51,32 @@
         "type": "official-repo",
         "marker": "PineForge Engine",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pineforge-4pass/pineforge-engine",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "PineForge is an open source C++17 engine",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/pineforge-4pass/pineforge-backtest-mcp",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "Self-contained stdio MCP server",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pineforge-4pass/pineforge-codegen-oss/blob/main/LICENSE",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "PineForge Source License 1.2",
+        "read": "excerpt-only"
       }
     ]
   },
-  "checked": "2026-12-12",
-  "notes": "Current README documents version 1.16.0 and ABI 7, requiring a rebuild for the new release; matching separate code generation is needed. Engine licensing does not establish code-generator licensing. Parity and deterministic behavior are vendor claims, not independent tests.",
+  "checked": "2026-12-22",
+  "notes": "Current README documents version 1.16.0 and ABI 7, requiring a rebuild for the new release; matching separate code generation is needed. Engine licensing does not establish code-generator licensing. Parity and deterministic behavior are vendor claims, not independent tests.\nMCP server is a separate project, not engine feature; separate codegen uses PineForge Source License 1.2.",
   "version": {
     "latest": "1.16.0",
     "source": "https://github.com/pineforge-4pass/pineforge-engine"

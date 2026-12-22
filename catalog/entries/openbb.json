@@ -4,16 +4,17 @@
   "name": "OpenBB",
   "kind": "library",
   "layers": [
-    "trading-market-data"
+    "trading-market-data",
+    "skills-mcp"
   ],
-  "does": "One Python API over many data providers (equities, options, macro, fundamentals, news). Also an MCP server for agents.",
+  "does": "Python API over data providers; optional openbb-mcp-server exposes installed OpenBB REST routes as MCP tools.",
   "pieces": [
     {
       "piece": "OpenBB",
       "modes": [
         {
           "mode": "own-computer",
-          "notes": "Install: pip (no official image)"
+          "notes": "Install: pip (no official image). Optional openbb-mcp-server package exposes installed REST routes via local Streamable HTTP; provider packages determine exposed routes."
         }
       ]
     }
@@ -21,7 +22,7 @@
   "license": {
     "name": "Apache-2.0",
     "class": "osi-open-source",
-    "notes": "From the Trading Stack registry; licence file not re-read in ESC."
+    "notes": "ODP V5 and published V5 packages Apache-2.0; V4 and earlier retain AGPL-3.0-only. Provider terms separate."
   },
   "cost": {
     "model": "free",
@@ -61,16 +62,30 @@
     "official": "https://github.com/openbq-org/OpenBB"
   },
   "evidence": {
-    "grade": "prior-report",
+    "grade": "official-excerpt",
     "sources": [
       {
         "url": "https://github.com/OpenBB-finance/OpenBB",
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.openbb.co/odp/python/quickstart/mcp",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "turns the routes of the OpenBB REST API into MCP tools",
+        "read": "full"
+      },
+      {
+        "url": "https://docs.openbb.co/odp/python/faqs/license",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "Apache License, Version 2.0",
+        "read": "full"
       }
     ]
   },
-  "notes": "Best open data hub. Trade-off: Coverage depends on your provider API keys. Version: 5.0.0 (Sep 2026) Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n\n2026-12-22 link check: the repository moved from OpenBB-finance/OpenBB to openbq-org/OpenBB; GitHub forwards the old address.",
-  "checked": "2026-12-05"
+  "notes": "Best open data hub. Trade-off: Coverage depends on your provider API keys. Version: 5.0.0 (Sep 2026) Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n\n2026-12-22 link check: the repository moved from OpenBB-finance/OpenBB to openbq-org/OpenBB; GitHub forwards the old address.\n2026-12-22: official V5 documentation confirms skills-mcp layer (optional MCP package). Provider access not verified.",
+  "checked": "2026-12-22"
 }
