@@ -35,11 +35,6 @@
     "project_status": "active",
     "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
   },
-  "version": {
-    "latest": "v0.20261221.0",
-    "released": "2026-12-21",
-    "source": "https://github.com/stacklok/toolhive-catalog/releases"
-  },
   "evidence": {
     "grade": "official-excerpt",
     "sources": [
