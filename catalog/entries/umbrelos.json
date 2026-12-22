@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "umbrelos",
+  "name": "umbrelOS",
+  "kind": "product",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Home server system with an app store of self-hosted apps.",
+  "pieces": [
+    {
+      "piece": "umbrelOS",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "PolyForm Noncommercial 1.0.0",
+    "class": "source-available"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://umbrel.com",
+    "repo": "https://github.com/getumbrel/umbrel"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-18. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "2.1.1",
+    "released": "2026-12-18",
+    "source": "https://github.com/getumbrel/umbrel/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/getumbrel/umbrel",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "A beautiful home server OS for self-hosting",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/getumbrel/umbrel/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "the PolyForm Noncommercial License 1.0.0. Please refer to our",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

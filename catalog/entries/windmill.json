@@ -1,0 +1,76 @@
+{
+  "format_version": "0.1",
+  "id": "windmill",
+  "name": "Windmill",
+  "kind": "product",
+  "layers": [
+    "workflow-automation",
+    "approvals"
+  ],
+  "does": "Turns scripts into workflows, schedules and small internal apps, on your own server or the maker's cloud.",
+  "pieces": [
+    {
+      "piece": "Windmill",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0, Apache-2.0 and a proprietary enterprise licence",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://windmill.dev",
+    "repo": "https://github.com/windmill-labs/windmill"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.918.0",
+    "released": "2026-12-21",
+    "source": "https://github.com/windmill-labs/windmill/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/windmill-labs/windmill",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Windmill - Code-first platform for workflows, apps and AI agents",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/windmill-labs/windmill",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "with its own logs, and waiting for an approval releases the worker",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/windmill-labs/windmill/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "the AGPLv3 License (see file",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

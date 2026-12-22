@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "edge-gex-lab",
+  "name": "Edge GEX Lab",
+  "kind": "product",
+  "layers": [
+    "trading-options-analytics"
+  ],
+  "does": "Local live map of modelled option gamma exposure for index and stock options.",
+  "pieces": [
+    {
+      "piece": "Edge GEX Lab",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/simonro/Edge-GEX-Lab",
+    "repo": "https://github.com/simonro/Edge-GEX-Lab"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.7.2",
+    "released": "2026-12-22",
+    "source": "https://github.com/simonro/Edge-GEX-Lab/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/simonro/Edge-GEX-Lab",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "A local live map of modeled option gamma exposure (GEX) by strike for",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/simonro/Edge-GEX-Lab/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:26 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

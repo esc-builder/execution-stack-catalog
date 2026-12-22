@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "node-red",
+  "name": "Node-RED",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Browser editor for wiring events, devices and services together with little code.",
+  "pieces": [
+    {
+      "piece": "Node-RED",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/node-red/node-red",
+    "repo": "https://github.com/node-red/node-red"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-18. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "5.0.12",
+    "released": "2026-12-18",
+    "source": "https://github.com/node-red/node-red/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/node-red/node-red",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Low-code programming for event-driven applications",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/node-red/node-red/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

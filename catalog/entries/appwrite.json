@@ -1,0 +1,76 @@
+{
+  "format_version": "0.1",
+  "id": "appwrite",
+  "name": "Appwrite",
+  "kind": "product",
+  "layers": [
+    "storage-db",
+    "serverless"
+  ],
+  "does": "Self-hostable backend with accounts, databases, file storage and functions.",
+  "pieces": [
+    {
+      "piece": "Appwrite",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "BSD-3-Clause",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://appwrite.io",
+    "repo": "https://github.com/appwrite/appwrite"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "2.8.1",
+    "released": "2026-12-18",
+    "source": "https://github.com/appwrite/appwrite/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/appwrite/appwrite",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Give your agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/appwrite/appwrite",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "agents Auth, Databases, Storage, Functions, Messaging, Realtime, and Hosting, all in one",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/appwrite/appwrite/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Redistribution and use in source and binary forms",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

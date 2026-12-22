@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "kopia",
+  "name": "Kopia",
+  "kind": "product",
+  "layers": [
+    "backup"
+  ],
+  "does": "Encrypted, incremental backups for Windows, macOS and Linux, with a command line and an app.",
+  "pieces": [
+    {
+      "piece": "Kopia",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://kopia.io",
+    "repo": "https://github.com/kopia/kopia"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.23.1",
+    "released": "2026-06-16",
+    "source": "https://github.com/kopia/kopia/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/kopia/kopia",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Kopia is a fast and secure open-source backup/restore tool",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/kopia/kopia/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

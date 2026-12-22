@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "guardrails-ai",
+  "name": "Guardrails AI",
+  "kind": "library",
+  "layers": [
+    "approvals"
+  ],
+  "does": "Python library that checks what goes into and comes out of a model against chosen validators.",
+  "pieces": [
+    {
+      "piece": "Guardrails AI",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://www.guardrailsai.com/docs",
+    "repo": "https://github.com/guardrails-ai/guardrails"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-15. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.11.0",
+    "released": "2026-08-14",
+    "source": "https://github.com/guardrails-ai/guardrails/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/guardrails-ai/guardrails",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Guardrails is a Python framework that helps build reliable AI applications",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/guardrails-ai/guardrails/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## Catalog: tools found in earlier research
+
+- 241 new fact-only entries for tools that earlier research named but the catalog lacked: chat apps, coding agents, agent frameworks, notes, memory, MCP gateways and servers, self-hosting platforms, backup, sandboxes, desktop control, evaluation, scanners and hosted services.
+- Each one has a phrase from the maker's own page for every layer it is tagged with. A layer with no such phrase was left out. Licences were read from the licence file, except two that say so.
+- Project activity comes from the date of the last change, and archived projects say so. Prices were not checked unless the entry gives one. None is installed, tested or recommended.
+
 ## Catalog: status corrections, and two layers for testing and scanning
 
 - New optional layers `evaluation` (testing prompts, agents and models) and `security-scan` (leaked keys, known holes, risky add-ons), each with a guide step. PROPOSED, not approved. Both guide steps are untested.

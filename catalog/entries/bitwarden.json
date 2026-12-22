@@ -1,0 +1,65 @@
+{
+  "format_version": "0.1",
+  "id": "bitwarden",
+  "name": "Bitwarden",
+  "kind": "product",
+  "layers": [
+    "credentials"
+  ],
+  "does": "Password manager, hosted by Bitwarden or on your own server.",
+  "pieces": [
+    {
+      "piece": "Bitwarden",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0; Bitwarden License for marked folders",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://bitwarden.com",
+    "repo": "https://github.com/bitwarden/server"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2026.11.4",
+    "released": "2026-12-15",
+    "source": "https://github.com/bitwarden/server/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/bitwarden/server",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "The Bitwarden Server project contains the APIs, database, and other core infrastructure items",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/bitwarden/server/blob/HEAD/LICENSE.txt",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Affero General Public License (AGPL) v3.0 (ii) the",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

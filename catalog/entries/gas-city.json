@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "gas-city",
+  "name": "Gas City",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "task-graph"
+  ],
+  "does": "Runs teams of coding agents on your repositories: splits work into tasks, runs them in parallel and checks each step.",
+  "pieces": [
+    {
+      "piece": "Gas City",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/gastownhall/gascity",
+    "repo": "https://github.com/gastownhall/gascity"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.5.3",
+    "released": "2026-12-16",
+    "source": "https://github.com/gastownhall/gascity/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/gastownhall/gascity",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "agents on them in parallel, gates each step on review, and tracks everything",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/gastownhall/gascity",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "it breaks the work into tasks, runs",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/gastownhall/gascity/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

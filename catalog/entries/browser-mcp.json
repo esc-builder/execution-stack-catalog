@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "browser-mcp",
+  "name": "Browser MCP",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "skills-mcp"
+  ],
+  "does": "MCP server and extension that let an assistant use your own Chrome.",
+  "pieces": [
+    {
+      "piece": "Browser MCP",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://browsermcp.io",
+    "repo": "https://github.com/BrowserMCP/mcp"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-16. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/BrowserMCP/mcp",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "use your own Chrome: your signed-in sites, your profile, in tabs of their own",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/BrowserMCP/mcp",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Browser MCP lets AI apps (Claude Code, Cursor, VS Code, Codex, Claude",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/BrowserMCP/mcp/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:26 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

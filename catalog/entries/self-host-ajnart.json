@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "self-host-ajnart",
+  "name": "self-host and DCM",
+  "kind": "template",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Program that installs and runs self-hosted apps at home, with plain commands an agent can use.",
+  "pieces": [
+    {
+      "piece": "self-host and DCM",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://self-host.fyi",
+    "repo": "https://github.com/ajnart/self-host"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.4.0",
+    "released": "2026-11-15",
+    "source": "https://github.com/ajnart/self-host/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/ajnart/self-host",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Self-hosted Apps for you and your AI agent",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ajnart/self-host/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

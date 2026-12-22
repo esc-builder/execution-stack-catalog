@@ -1,0 +1,68 @@
+{
+  "format_version": "0.1",
+  "id": "agenta",
+  "name": "Agenta",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Workspace for building agents and automations by chatting and sharing them with a team.",
+  "pieces": [
+    {
+      "piece": "Agenta",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT outside the ee folder",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://github.com/Agenta-AI/agenta",
+    "repo": "https://github.com/Agenta-AI/agenta"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.133.8",
+    "released": "2026-12-21",
+    "source": "https://github.com/Agenta-AI/agenta/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Agenta-AI/agenta",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "You build agents by chatting, so anyone on the team can build them",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Agenta-AI/agenta/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "any \"ee/\" directory of this repository, if",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Earlier versions were known for prompt management and evaluation. The current page describes a shared workspace for agents, so the evaluation layer is left out.",
+  "checked": "2026-12-22"
+}

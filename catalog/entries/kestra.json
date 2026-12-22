@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "kestra",
+  "name": "Kestra",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Workflow orchestrator where each flow is a YAML file, started by a schedule or an event.",
+  "pieces": [
+    {
+      "piece": "Kestra",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/kestra-io/kestra",
+    "repo": "https://github.com/kestra-io/kestra"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.1.2",
+    "released": "2026-12-22",
+    "source": "https://github.com/kestra-io/kestra/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/kestra-io/kestra",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Event-Driven & Scheduled Workflows",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/kestra-io/kestra/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

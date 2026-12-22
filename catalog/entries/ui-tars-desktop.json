@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "ui-tars-desktop",
+  "name": "UI-TARS Desktop and Agent TARS",
+  "kind": "product",
+  "layers": [
+    "computer-control"
+  ],
+  "does": "Desktop app and agent that operate a computer or browser with a vision model. The repository is archived.",
+  "pieces": [
+    {
+      "piece": "UI-TARS Desktop and Agent TARS",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://agent-tars.com",
+    "repo": "https://github.com/bytedance/UI-TARS-desktop"
+  },
+  "maturity": {
+    "project_status": "dormant",
+    "basis": "Last push to the repository 2026-10-09; the repository is archived. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.3.1",
+    "released": "2026-10-08",
+    "source": "https://github.com/bytedance/UI-TARS-desktop/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/bytedance/UI-TARS-desktop",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "brings the power of GUI Agent and Vision into your terminal, computer, browser",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/bytedance/UI-TARS-desktop/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "codesandbox-sdk",
+  "name": "CodeSandbox SDK",
+  "kind": "service",
+  "layers": [
+    "sandbox"
+  ],
+  "does": "Creates and runs isolated development machines from code.",
+  "pieces": [
+    {
+      "piece": "CodeSandbox SDK",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "CodeSandbox service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://codesandbox.io/",
+    "docs": "https://codesandbox.io/docs/sdk"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://codesandbox.io/docs/sdk",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "rapidly create and run secure code environments at scale",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

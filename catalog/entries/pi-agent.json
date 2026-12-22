@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "pi-agent",
+  "name": "Pi",
+  "kind": "product",
+  "layers": [
+    "coding-agent",
+    "agent-workspace"
+  ],
+  "does": "Small, extensible terminal coding agent and toolkit that you adapt with extensions, skills and prompt templates.",
+  "pieces": [
+    {
+      "piece": "Pi",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/earendil-works/pi",
+    "repo": "https://github.com/earendil-works/pi"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.11.0",
+    "released": "2026-12-21",
+    "source": "https://github.com/earendil-works/pi/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/earendil-works/pi",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Customize Pi with extensions, skills, prompt templates, and themes",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "is a minimal, extensible agent harness that you can make your own",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/earendil-works/pi/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

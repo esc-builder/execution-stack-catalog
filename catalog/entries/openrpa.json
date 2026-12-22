@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "openrpa",
+  "name": "OpenRPA",
+  "kind": "product",
+  "layers": [
+    "computer-control"
+  ],
+  "does": "Windows program for building and running screen robots.",
+  "pieces": [
+    {
+      "piece": "OpenRPA",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MPL-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://app.openiap.io",
+    "repo": "https://github.com/open-rpa/openrpa"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-15. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "1.4.57.13",
+    "released": "2025-06-03",
+    "source": "https://github.com/open-rpa/openrpa/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/open-rpa/openrpa",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Open Source Robotic Process Automation Software",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/open-rpa/openrpa/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Mozilla Public License Version 2.0",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

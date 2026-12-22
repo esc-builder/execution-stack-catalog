@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "pinokio",
+  "name": "Pinokio",
+  "kind": "product",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Launcher that installs and runs open-source AI projects from scripts.",
+  "pieces": [
+    {
+      "piece": "Pinokio",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://pinokio.co",
+    "repo": "https://github.com/pinokiocomputer/pinokio"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-11-25. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v8.4.1",
+    "released": "2026-11-24",
+    "source": "https://github.com/pinokiocomputer/pinokio/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/pinokiocomputer/pinokio",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Pinokio is a 1-click launcher for any open-source project",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pinokiocomputer/pinokio/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted, free of charge, to",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

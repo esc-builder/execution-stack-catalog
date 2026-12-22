@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "blinko",
+  "name": "Blinko",
+  "kind": "product",
+  "layers": [
+    "notes",
+    "knowledge-rag"
+  ],
+  "does": "Self-hosted card notes with AI search over them.",
+  "pieces": [
+    {
+      "piece": "Blinko",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://blinko.space",
+    "repo": "https://github.com/blinkospace/blinko"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-08. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "1.8.9",
+    "released": "2026-11-05",
+    "source": "https://github.com/blinkospace/blinko/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/blinkospace/blinko",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "All your notes and data are stored securely in your self-hosted environment, ensuring",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/blinkospace/blinko",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "：With Blinko's advanced AI-powered RAG (Retrieval-Augmented Generation), you can quickly search and",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/blinkospace/blinko/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

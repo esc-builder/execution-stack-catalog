@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "windows-mcp-server-deploymenttheory",
+  "name": "windows-mcp-server (Deployment Theory)",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "skills-mcp"
+  ],
+  "does": "MCP server that works Windows apps through the accessibility tree and also reaches PowerShell and files.",
+  "pieces": [
+    {
+      "piece": "windows-mcp-server (Deployment Theory)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/deploymenttheory/windows-mcp-server",
+    "repo": "https://github.com/deploymenttheory/windows-mcp-server"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.4.0",
+    "released": "2026-08-13",
+    "source": "https://github.com/deploymenttheory/windows-mcp-server/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/deploymenttheory/windows-mcp-server",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "MCP server that gates every agent action on live device posture",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/deploymenttheory/windows-mcp-server",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "MCP server that gates every agent action on live device posture and",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/deploymenttheory/windows-mcp-server/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

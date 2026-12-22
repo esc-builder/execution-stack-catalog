@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "kiro",
+  "name": "Kiro",
+  "kind": "product",
+  "layers": [
+    "coding-agent"
+  ],
+  "does": "Coding agent with an editor, command line, web and phone versions that plans features as written specs first.",
+  "pieces": [
+    {
+      "piece": "Kiro",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Kiro service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://kiro.dev/",
+    "docs": "https://kiro.dev/docs/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://kiro.dev/docs/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "AI-powered development environment that helps you build software from prototype to production",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. It connects to MCP servers and reads steering files; it does not provide those layers to other tools.",
+  "checked": "2026-12-22"
+}

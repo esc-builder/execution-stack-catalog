@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "flatnotes",
+  "name": "flatnotes",
+  "kind": "product",
+  "layers": [
+    "notes"
+  ],
+  "does": "Self-hosted notes page that keeps everything as Markdown files in one folder.",
+  "pieces": [
+    {
+      "piece": "flatnotes",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/dullage/flatnotes",
+    "repo": "https://github.com/dullage/flatnotes"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-08-29. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v5.5.5",
+    "released": "2026-08-29",
+    "source": "https://github.com/dullage/flatnotes/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/dullage/flatnotes",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "self-hosted, database-less note-taking web app that utilises a flat folder of markdown files",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/dullage/flatnotes/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

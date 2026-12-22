@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "ecc",
+  "name": "ECC",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Large set of skills, hooks and rules for Claude Code, Codex and other coding agents.",
+  "pieces": [
+    {
+      "piece": "ECC",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://ecc.tools",
+    "repo": "https://github.com/affaan-m/ECC"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.2.3",
+    "released": "2026-10-01",
+    "source": "https://github.com/affaan-m/ECC/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/affaan-m/ECC",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "to 72 agents, 329 skills, and 99 legacy command shims, plus hooks, rules",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/affaan-m/ECC/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

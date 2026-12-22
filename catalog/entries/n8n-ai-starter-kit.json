@@ -1,0 +1,67 @@
+{
+  "format_version": "0.1",
+  "id": "n8n-ai-starter-kit",
+  "name": "n8n Self-hosted AI Starter Kit",
+  "kind": "template",
+  "layers": [
+    "hosting",
+    "workflow-automation"
+  ],
+  "does": "Docker Compose template from n8n with n8n, Ollama, Qdrant and PostgreSQL.",
+  "pieces": [
+    {
+      "piece": "n8n Self-hosted AI Starter Kit",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+    "repo": "https://github.com/n8n-io/self-hosted-ai-starter-kit"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-05. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Running n8n using Docker Compose",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "quickly get started with building self-hosted AI workflows",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/n8n-io/self-hosted-ai-starter-kit/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

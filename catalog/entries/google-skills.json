@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "google-skills",
+  "name": "Google Agent Skills",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Google's own skill pack for its products, including Google Cloud.",
+  "pieces": [
+    {
+      "piece": "Google Agent Skills",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/google/skills",
+    "repo": "https://github.com/google/skills"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/google/skills",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "This repository contains Agent Skills for Google products and technologies, including Google Cloud",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/google/skills/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

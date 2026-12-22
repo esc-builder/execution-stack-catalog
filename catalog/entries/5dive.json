@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "5dive",
+  "name": "5dive",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "task-graph"
+  ],
+  "does": "Runs command-line agents as lasting services on your own Linux server with a shared task list, each under its own Linux user.",
+  "pieces": [
+    {
+      "piece": "5dive",
+      "modes": [
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://5dive.ai",
+    "repo": "https://github.com/5dive-ai/5dive"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.171.3",
+    "released": "2026-12-22",
+    "source": "https://github.com/5dive-ai/5dive/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/5dive-ai/5dive",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Run a company of AI agents on a server you own",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/5dive-ai/5dive",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Agents share tasks, delegate work and check each other's results",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/5dive-ai/5dive/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

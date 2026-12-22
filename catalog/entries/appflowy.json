@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "appflowy",
+  "name": "AppFlowy",
+  "kind": "product",
+  "layers": [
+    "notes"
+  ],
+  "does": "Open-source workspace for documents and projects, similar to Notion.",
+  "pieces": [
+    {
+      "piece": "AppFlowy",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://appflowy.com",
+    "repo": "https://github.com/AppFlowy-IO/AppFlowy"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-11. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "0.15.3",
+    "released": "2026-12-11",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/AppFlowy-IO/AppFlowy",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "⭐️ The Open Source Alternative To Notion ⭐️",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/AppFlowy-IO/AppFlowy/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

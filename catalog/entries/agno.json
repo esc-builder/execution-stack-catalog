@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "agno",
+  "name": "Agno",
+  "kind": "library",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Platform and Python framework for agents and agent teams that watch sources such as GitHub and Slack and act on goals.",
+  "pieces": [
+    {
+      "piece": "Agno",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://docs.agno.com",
+    "repo": "https://github.com/agno-agi/agno"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v3.3.5",
+    "released": "2026-12-18",
+    "source": "https://github.com/agno-agi/agno/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/agno-agi/agno",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Agno SDK | Build agents, teams and workflows in Python",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/agno-agi/agno/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

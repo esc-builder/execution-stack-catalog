@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "piner",
+  "name": "Piner",
+  "kind": "library",
+  "layers": [
+    "trading-backtest"
+  ],
+  "does": "Runs Pine Script v6 indicators and strategies in a browser or Node, without TradingView.",
+  "pieces": [
+    {
+      "piece": "Piner",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/heyphat/piner",
+    "repo": "https://github.com/heyphat/piner"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-08-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.13.0",
+    "released": "2026-08-22",
+    "source": "https://github.com/heyphat/piner/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/heyphat/piner",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "author Pine in the browser and see indicators, strategies, and drawings render",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/heyphat/piner/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

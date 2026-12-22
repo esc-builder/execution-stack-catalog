@@ -1,0 +1,65 @@
+{
+  "format_version": "0.1",
+  "id": "lm-studio",
+  "name": "LM Studio",
+  "kind": "product",
+  "layers": [
+    "model-access",
+    "chat-client"
+  ],
+  "does": "Desktop app that downloads and runs open models locally, with a chat window and a local API other apps can call.",
+  "pieces": [
+    {
+      "piece": "LM Studio",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "LM Studio app terms",
+    "class": "proprietary-free"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Free at home and at work under the maker's terms."
+  },
+  "links": {
+    "official": "https://lmstudio.ai/",
+    "docs": "https://lmstudio.ai/docs/app"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://lmstudio.ai/docs/app",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Serve local models on OpenAI-like endpoints, locally and on the network",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://lmstudio.ai/docs/app",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Use a simple and flexible chat interface",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://lmstudio.ai/blog/free-for-work",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "LM Studio is free to use both at home and at work",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. It can use MCP servers but does not provide them, so the skills-mcp layer is left out.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "mcphub",
+  "name": "MCPHub",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Self-hosted gateway that groups MCP servers behind stable addresses, with sign-in, access per user and logs.",
+  "pieces": [
+    {
+      "piece": "MCPHub",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://mcphub.app",
+    "repo": "https://github.com/samanhappy/mcphub"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.4.1",
+    "released": "2026-12-21",
+    "source": "https://github.com/samanhappy/mcphub/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/samanhappy/mcphub",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "self-hosted MCP gateway and control plane for connecting, controlling, and operating MCP servers",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/samanhappy/mcphub/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

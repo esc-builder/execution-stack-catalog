@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "agentscope",
+  "name": "AgentScope",
+  "kind": "library",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Framework for building and running agents with tools, memory and multi-agent work.",
+  "pieces": [
+    {
+      "piece": "AgentScope",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://docs.agentscope.io/",
+    "repo": "https://github.com/agentscope-ai/agentscope"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.0.13",
+    "released": "2026-12-08",
+    "source": "https://github.com/agentscope-ai/agentscope/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/agentscope-ai/agentscope",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "run multi-step tasks as standard operating procedures, in both the framework and agent",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/agentscope-ai/agentscope/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

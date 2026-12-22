@@ -1,0 +1,73 @@
+{
+  "format_version": "0.1",
+  "id": "autogpt",
+  "name": "AutoGPT Platform",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "workflow-automation"
+  ],
+  "does": "Platform for building and running agents and workflows, hosted or on your own server.",
+  "pieces": [
+    {
+      "piece": "AutoGPT Platform",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "PolyForm Shield 1.0.0 (platform folder); MIT (rest)",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://agpt.co",
+    "repo": "https://github.com/Significant-Gravitas/AutoGPT"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "autogpt-platform-beta-v0.12.6",
+    "released": "2026-12-21",
+    "source": "https://github.com/Significant-Gravitas/AutoGPT/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Significant-Gravitas/AutoGPT",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Bring in specialists for content, sales, research, and recurring work",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Significant-Gravitas/AutoGPT",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Workflows when you need more control",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Significant-Gravitas/AutoGPT/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "the Polyform Shield License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

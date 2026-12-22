@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "longmemory",
+  "name": "LongMemory (formerly OpenMemory)",
+  "kind": "product",
+  "layers": [
+    "knowledge-rag",
+    "skills-mcp"
+  ],
+  "does": "Self-hosted memory store for LLM apps with time-aware facts.",
+  "pieces": [
+    {
+      "piece": "LongMemory (formerly OpenMemory)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://cavira.app/projects/longmemory",
+    "repo": "https://github.com/CaviraOSS/LongMemory"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "V2.1.5",
+    "released": "2026-12-22",
+    "source": "https://github.com/CaviraOSS/LongMemory/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/CaviraOSS/LongMemory",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "LongMemory is a cognitive memory engine for LLM applications and autonomous agents",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/CaviraOSS/LongMemory",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "One TypeScript engine across npm, CLI, HTTP, MCP, dashboard, and VS Code",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/CaviraOSS/LongMemory/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Renamed from OpenMemory.",
+  "checked": "2026-12-22"
+}

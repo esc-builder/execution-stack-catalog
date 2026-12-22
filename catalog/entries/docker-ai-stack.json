@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "docker-ai-stack",
+  "name": "Self-Hosted AI Stack",
+  "kind": "template",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Docker Compose stack for local models, document chat, transcription, speech and MCP tools.",
+  "pieces": [
+    {
+      "piece": "Self-Hosted AI Stack",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://selfhostedaistack.com",
+    "repo": "https://github.com/hwdsl2/self-hosted-ai-stack"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-13. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2026.11.1",
+    "released": "2026-11-16",
+    "source": "https://github.com/hwdsl2/self-hosted-ai-stack/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/hwdsl2/self-hosted-ai-stack",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "local AI models, chat with your documents, transcribe audio, and connect MCP tools",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/hwdsl2/self-hosted-ai-stack/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

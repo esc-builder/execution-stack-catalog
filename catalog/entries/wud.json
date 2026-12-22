@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "wud",
+  "name": "What's Up Docker",
+  "kind": "product",
+  "layers": [
+    "monitoring"
+  ],
+  "does": "Watches containers for newer images and notifies or updates.",
+  "pieces": [
+    {
+      "piece": "What's Up Docker",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://getwud.app/",
+    "repo": "https://github.com/getwud/wud"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "9.11.0",
+    "released": "2026-12-19",
+    "source": "https://github.com/getwud/wud/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/getwud/wud",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "It continuously scans your container environments, detects image updates across public and private",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/getwud/wud/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

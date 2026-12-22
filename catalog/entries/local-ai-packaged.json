@@ -1,0 +1,59 @@
+{
+  "format_version": "0.1",
+  "id": "local-ai-packaged",
+  "name": "Self-hosted AI Package",
+  "kind": "template",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Docker Compose template with Ollama, Open WebUI, n8n, Supabase and related tools.",
+  "pieces": [
+    {
+      "piece": "Self-hosted AI Package",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/coleam00/local-ai-packaged",
+    "repo": "https://github.com/coleam00/local-ai-packaged"
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Last push to the repository 2026-05-25. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/coleam00/local-ai-packaged",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Self-hosted AI Package is an open, docker compose template that",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/coleam00/local-ai-packaged/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

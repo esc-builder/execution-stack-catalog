@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "puppetmaster",
+  "name": "Puppetmaster",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Runs engineering work as lasting jobs with separate workers and stores each result in SQLite.",
+  "pieces": [
+    {
+      "piece": "Puppetmaster",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/professorpalmer/Puppetmaster",
+    "repo": "https://github.com/professorpalmer/Puppetmaster"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.57.0",
+    "released": "2026-12-22",
+    "source": "https://github.com/professorpalmer/Puppetmaster/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/professorpalmer/Puppetmaster",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Puppetmaster runs engineering work as durable jobs",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/professorpalmer/Puppetmaster/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

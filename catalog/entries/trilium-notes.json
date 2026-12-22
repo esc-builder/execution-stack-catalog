@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "trilium-notes",
+  "name": "Trilium Notes",
+  "kind": "product",
+  "layers": [
+    "notes"
+  ],
+  "does": "Tree-structured personal knowledge base, on one computer or synced through your own server.",
+  "pieces": [
+    {
+      "piece": "Trilium Notes",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://triliumnotes.org",
+    "repo": "https://github.com/TriliumNext/Trilium"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.108.1",
+    "released": "2026-12-11",
+    "source": "https://github.com/TriliumNext/Trilium/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/TriliumNext/Trilium",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "open-source, cross-platform hierarchical note taking application with focus on building large personal knowledge",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/TriliumNext/Trilium/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

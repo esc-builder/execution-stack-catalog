@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "atomic-agent",
+  "name": "Atomic Agent",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "computer-control"
+  ],
+  "does": "Local-first agent that runs on models on your own machine, drives a browser, edits files and remembers across sessions.",
+  "pieces": [
+    {
+      "piece": "Atomic Agent",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://atomicagent.io",
+    "repo": "https://github.com/AtomicBot-ai/atomic-agent"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-18. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.12.0",
+    "released": "2026-12-08",
+    "source": "https://github.com/AtomicBot-ai/atomic-agent/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/AtomicBot-ai/atomic-agent",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Drives your browser, edits files, runs approved commands, and remembers context across sessions",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/AtomicBot-ai/atomic-agent",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Drives your browser, edits files, runs approved commands, and remembers context across",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/AtomicBot-ai/atomic-agent/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:28 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

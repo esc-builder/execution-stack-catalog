@@ -1,0 +1,65 @@
+{
+  "format_version": "0.1",
+  "id": "computesdk",
+  "name": "ComputeSDK",
+  "kind": "library",
+  "layers": [
+    "sandbox"
+  ],
+  "does": "One interface for starting sandboxes at different providers.",
+  "pieces": [
+    {
+      "piece": "ComputeSDK",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://www.computesdk.com",
+    "repo": "https://github.com/computesdk/computesdk"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "computesdk@4.2.0",
+    "released": "2026-12-18",
+    "source": "https://github.com/computesdk/computesdk/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/computesdk/computesdk",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Run agent code and GitHub workflows across sandbox providers",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/computesdk/computesdk/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

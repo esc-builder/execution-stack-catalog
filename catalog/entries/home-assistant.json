@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "home-assistant",
+  "name": "Home Assistant",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Home automation server that runs locally.",
+  "pieces": [
+    {
+      "piece": "Home Assistant",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://www.home-assistant.io",
+    "repo": "https://github.com/home-assistant/core"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "2026.12.3",
+    "released": "2026-12-19",
+    "source": "https://github.com/home-assistant/core/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/home-assistant/core",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Open source home automation that puts local control and privacy first",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/home-assistant/core/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

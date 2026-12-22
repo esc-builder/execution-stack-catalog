@@ -1,0 +1,76 @@
+{
+  "format_version": "0.1",
+  "id": "elasticsearch",
+  "name": "Elasticsearch",
+  "kind": "product",
+  "layers": [
+    "storage-db",
+    "knowledge-rag"
+  ],
+  "does": "Search engine for text and vectors, self-managed or hosted.",
+  "pieces": [
+    {
+      "piece": "Elasticsearch",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0, SSPL-1.0 or Elastic License 2.0",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://www.elastic.co/products/elasticsearch",
+    "repo": "https://github.com/elastic/elasticsearch"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v9.6.0",
+    "released": "2026-12-07",
+    "source": "https://github.com/elastic/elasticsearch/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/elastic/elasticsearch",
+        "accessed": "2026-12-22 09:26 Pacific",
+        "type": "official-repo",
+        "marker": "distributed search and analytics engine, scalable data store and vector database",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/elastic/elasticsearch",
+        "accessed": "2026-12-22 09:26 Pacific",
+        "type": "official-repo",
+        "marker": "scalable data store and vector database optimized for speed and relevance on",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/elastic/elasticsearch/blob/HEAD/LICENSE.txt",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "the \"Elastic License 2.0\", or (ii) an \"Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

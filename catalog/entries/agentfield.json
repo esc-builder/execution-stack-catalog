@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "agentfield",
+  "name": "AgentField",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "approvals"
+  ],
+  "does": "Control plane that runs agents written in Python, Go or TypeScript as services with queues, retries, memory and identity.",
+  "pieces": [
+    {
+      "piece": "AgentField",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/Agent-Field/agentfield",
+    "repo": "https://github.com/Agent-Field/agentfield"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.1.147",
+    "released": "2026-11-27",
+    "source": "https://github.com/Agent-Field/agentfield/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Agent-Field/agentfield",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "an API that any service can call, with queues, retries, memory, an identity",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Agent-Field/agentfield",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "app.pause() suspends for human approval",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Agent-Field/agentfield/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

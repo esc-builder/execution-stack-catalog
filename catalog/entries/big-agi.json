@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "big-agi",
+  "name": "big-AGI",
+  "kind": "product",
+  "layers": [
+    "chat-client"
+  ],
+  "does": "Self-hostable chat workspace that uses your own model keys and can run several models side by side on one question.",
+  "pieces": [
+    {
+      "piece": "big-AGI",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://big-agi.com",
+    "repo": "https://github.com/enricoros/big-AGI"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.1.4",
+    "released": "2026-12-14",
+    "source": "https://github.com/enricoros/big-AGI/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/enricoros/big-AGI",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Big-AGI is the multi-model AI workspace for experts",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/enricoros/big-AGI/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

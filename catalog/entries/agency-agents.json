@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "agency-agents",
+  "name": "The Agency",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Collection of ready-written specialist agent roles.",
+  "pieces": [
+    {
+      "piece": "The Agency",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/msitarzewski/agency-agents",
+    "repo": "https://github.com/msitarzewski/agency-agents"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/msitarzewski/agency-agents",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "AI Specialists Ready to Transform Your Workflow",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/msitarzewski/agency-agents/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "opentabs",
+  "name": "OpenTabs",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "skills-mcp"
+  ],
+  "does": "Lets an assistant call web apps' own interfaces through your signed-in browser.",
+  "pieces": [
+    {
+      "piece": "OpenTabs",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://opentabs.dev",
+    "repo": "https://github.com/opentabs-dev/opentabs"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-05. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/opentabs-dev/opentabs",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Your AI calls real web APIs through your browser session — no screenshots",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/opentabs-dev/opentabs",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Works with any MCP client",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/opentabs-dev/opentabs/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

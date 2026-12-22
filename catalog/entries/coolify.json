@@ -1,0 +1,65 @@
+{
+  "format_version": "0.1",
+  "id": "coolify",
+  "name": "Coolify",
+  "kind": "product",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Self-hosted platform that deploys apps, databases and hundreds of ready-made services on your own servers.",
+  "pieces": [
+    {
+      "piece": "Coolify",
+      "modes": [
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://coolify.io",
+    "repo": "https://github.com/coollabsio/coolify"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v4.7.13",
+    "released": "2026-12-19",
+    "source": "https://github.com/coollabsio/coolify/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/coollabsio/coolify",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "self-hostable platform for deploying any application, database, or service on your own servers",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/coollabsio/coolify/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

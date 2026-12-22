@@ -1,0 +1,76 @@
+{
+  "format_version": "0.1",
+  "id": "browserless",
+  "name": "Browserless",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "skills-mcp"
+  ],
+  "does": "Headless browsers in a container, driven by Playwright, Puppeteer or an HTTP API.",
+  "pieces": [
+    {
+      "piece": "Browserless",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "SSPL-1.0 or a commercial licence",
+    "class": "source-available"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://browserless.io",
+    "repo": "https://github.com/browserless/browserless"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.67.0",
+    "released": "2026-12-22",
+    "source": "https://github.com/browserless/browserless/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/browserless/browserless",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Real browsers for AI agents and automation, in our cloud or yours",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/browserless/browserless",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "MCP Server for connecting AI assistants (Claude Desktop, Cursor, VS Code, Windsurf)",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/browserless/browserless/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MongoDB Server-Side Public License OR the browserless commercial license",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

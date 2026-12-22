@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "digitalplat-freedomain",
+  "name": "DigitalPlat FreeDomain",
+  "kind": "service",
+  "layers": [
+    "domains"
+  ],
+  "does": "Free domain names from a non-profit project; you connect your own DNS provider.",
+  "pieces": [
+    {
+      "piece": "DigitalPlat FreeDomain",
+      "modes": [
+        {
+          "mode": "free-service"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://dashboard.digitalplat.org",
+    "repo": "https://github.com/DigitalPlatDev/FreeDomain"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-08-12. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/DigitalPlatDev/FreeDomain",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Register a domain, connect your preferred DNS provider through custom nameservers, and use",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/DigitalPlatDev/FreeDomain/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

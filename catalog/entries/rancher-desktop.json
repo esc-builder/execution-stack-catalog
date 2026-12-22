@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "rancher-desktop",
+  "name": "Rancher Desktop",
+  "kind": "product",
+  "layers": [
+    "container-runtime"
+  ],
+  "does": "Desktop app that brings containers and Kubernetes to Windows, macOS and Linux.",
+  "pieces": [
+    {
+      "piece": "Rancher Desktop",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://rancherdesktop.io",
+    "repo": "https://github.com/rancher-sandbox/rancher-desktop"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.25.0",
+    "released": "2026-11-05",
+    "source": "https://github.com/rancher-sandbox/rancher-desktop/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/rancher-sandbox/rancher-desktop",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "brings Kubernetes and container management to the desktop",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/rancher-sandbox/rancher-desktop/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

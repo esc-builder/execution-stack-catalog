@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "gbrain",
+  "name": "GBrain",
+  "kind": "product",
+  "layers": [
+    "knowledge-rag",
+    "skills-mcp"
+  ],
+  "does": "Shared memory with sources for agents, kept as plain Markdown files and reached over MCP or the command line.",
+  "pieces": [
+    {
+      "piece": "GBrain",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/garrytan/gbrain",
+    "repo": "https://github.com/garrytan/gbrain"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.60.879.0",
+    "released": "2026-12-21",
+    "source": "https://github.com/garrytan/gbrain/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/garrytan/gbrain",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "GBrain gives your AI agents shared, cited memory over plain Markdown",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/garrytan/gbrain",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "retrieve it in Codex, Cursor, or ChatGPT over MCP or the CLI",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/garrytan/gbrain/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

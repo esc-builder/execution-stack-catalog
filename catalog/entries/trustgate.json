@@ -1,0 +1,80 @@
+{
+  "format_version": "0.1",
+  "id": "trustgate",
+  "name": "TrustGate",
+  "kind": "product",
+  "layers": [
+    "model-access",
+    "model-routing",
+    "skills-mcp"
+  ],
+  "does": "Self-hosted gateway for LLM and agent traffic with routing, checks and caching.",
+  "pieces": [
+    {
+      "piece": "TrustGate",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://docs.neuraltrust.ai",
+    "repo": "https://github.com/NeuralTrust/TrustGate"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.10.1",
+    "released": "2026-12-21",
+    "source": "https://github.com/NeuralTrust/TrustGate/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "TrustGate is an open-source agent gateway",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Fallback chains, smart routing and load balancing",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/NeuralTrust/TrustGate",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "applications, AI agents, LLM providers and MCP servers",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/NeuralTrust/TrustGate/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

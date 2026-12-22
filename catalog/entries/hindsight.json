@@ -1,0 +1,76 @@
+{
+  "format_version": "0.1",
+  "id": "hindsight",
+  "name": "Hindsight",
+  "kind": "product",
+  "layers": [
+    "knowledge-rag",
+    "skills-mcp"
+  ],
+  "does": "Agent memory that stores, recalls and reflects on what an agent learned.",
+  "pieces": [
+    {
+      "piece": "Hindsight",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://hindsight.ai/oss",
+    "repo": "https://github.com/hindsightai/hindsight"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.4.1",
+    "released": "2026-12-22",
+    "source": "https://github.com/hindsightai/hindsight/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/hindsightai/hindsight",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "built to create smarter agents that learn over time",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/hindsightai/hindsight",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "See the MCP server docs",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/hindsightai/hindsight/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

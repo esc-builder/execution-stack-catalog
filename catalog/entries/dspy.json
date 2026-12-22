@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "dspy",
+  "name": "DSPy",
+  "kind": "library",
+  "layers": [
+    "evaluation"
+  ],
+  "does": "Python framework that turns prompts into programs and tunes them against a measure.",
+  "pieces": [
+    {
+      "piece": "DSPy",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://dspy.ai",
+    "repo": "https://github.com/stanfordnlp/dspy"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "3.5.1",
+    "released": "2026-12-18",
+    "source": "https://github.com/stanfordnlp/dspy/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/stanfordnlp/dspy",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "DSPy is the framework for programming—rather than prompting—language models",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/stanfordnlp/dspy/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

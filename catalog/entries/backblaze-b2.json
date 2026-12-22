@@ -1,0 +1,58 @@
+{
+  "format_version": "0.1",
+  "id": "backblaze-b2",
+  "name": "Backblaze B2",
+  "kind": "provider",
+  "layers": [
+    "storage-db",
+    "backup"
+  ],
+  "does": "Hosted object storage that works with S3 tools, sold for backup and archives.",
+  "pieces": [
+    {
+      "piece": "Backblaze B2",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Backblaze service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "usage",
+    "limits": "Free downloads up to three times the stored amount, then $0.01 per GB; storage price not captured."
+  },
+  "links": {
+    "official": "https://www.backblaze.com/cloud-storage",
+    "pricing": "https://www.backblaze.com/cloud-storage/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://www.backblaze.com/cloud-storage/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "S3 compatible object storage",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://www.backblaze.com/cloud-storage/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "Purpose-built for active archiving, backup, and recovery",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. It is a place to keep copies. A backup program is a separate choice.",
+  "checked": "2026-12-22"
+}

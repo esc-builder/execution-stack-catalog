@@ -1,0 +1,58 @@
+{
+  "format_version": "0.1",
+  "id": "talon-voice",
+  "name": "Talon",
+  "kind": "product",
+  "layers": [
+    "voice",
+    "computer-control"
+  ],
+  "does": "Hands-free control of a whole computer by voice, sound and eye tracking, with scripts you can write.",
+  "pieces": [
+    {
+      "piece": "Talon",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Talon licence",
+    "class": "proprietary-free"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Price not checked here."
+  },
+  "links": {
+    "official": "https://talonvoice.com/",
+    "docs": "https://talonvoice.com/docs/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://talonvoice.com/docs/reference/official.html",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "full desktop computer proficiency to people who have limited or no use of",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://talonvoice.com/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Commands and dictation",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. Set phrases and scripts, not an AI assistant.",
+  "checked": "2026-12-22"
+}

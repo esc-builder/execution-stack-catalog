@@ -1,0 +1,57 @@
+{
+  "format_version": "0.1",
+  "id": "voiceattack",
+  "name": "VoiceAttack",
+  "kind": "product",
+  "layers": [
+    "voice",
+    "computer-control"
+  ],
+  "does": "Windows program that runs key presses, mouse clicks and app launches when you say a phrase you set.",
+  "pieces": [
+    {
+      "piece": "VoiceAttack",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "VoiceAttack licence",
+    "class": "proprietary-paid"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Price not checked here."
+  },
+  "links": {
+    "official": "https://voiceattack.com/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://voiceattack.com/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Add your voice as an extra controller with voice commands that YOU create",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://voiceattack.com/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Launch and control applications with phrases you can actually remember",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. Fixed phrases, not an AI assistant.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "agent-plugins-spec",
+  "name": "Agent Plugins specification",
+  "kind": "library",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Open format for packaging skills, MCP servers and other agent parts as one plugin.",
+  "pieces": [
+    {
+      "piece": "Agent Plugins specification",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "CC-BY-4.0 (specification); separate licence for code",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://agent-plugins.org",
+    "repo": "https://github.com/agentplugins/agent-plugins-spec"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-16. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/agentplugins/agent-plugins-spec",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "The specification defines a portable package format for Agent Skills, MCP servers, and",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/agentplugins/agent-plugins-spec/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "the Creative Commons Attribution 4.0 International License(LICENSES/CC-BY-4.0.txt)",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

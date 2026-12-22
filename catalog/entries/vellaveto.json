@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "vellaveto",
+  "name": "VellaVeto",
+  "kind": "product",
+  "layers": [
+    "approvals"
+  ],
+  "does": "Policy gateway between agents and their tools, with an audit record.",
+  "pieces": [
+    {
+      "piece": "VellaVeto",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MPL-2.0, Apache-2.0 and BUSL-1.1 by folder",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/paolovella/vellaveto",
+    "repo": "https://github.com/paolovella/vellaveto"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v6.1.1",
+    "released": "2026-03-27",
+    "source": "https://github.com/paolovella/vellaveto/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/paolovella/vellaveto",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Every side-effecting call is evaluated against policy before execution",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/paolovella/vellaveto/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "LICENSE-MPL-2.0 — Core and Consumer Shield crates",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "notion-mcp",
+  "name": "Notion MCP",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Notion's MCP connection. The hosted server is the supported one; the self-run version is no longer actively maintained.",
+  "pieces": [
+    {
+      "piece": "Notion MCP",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/makenotion/notion-mcp-server",
+    "repo": "https://github.com/makenotion/notion-mcp-server"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-18. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.1.0",
+    "released": "2026-01-31",
+    "source": "https://github.com/makenotion/notion-mcp-server/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/makenotion/notion-mcp-server",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "server implementation that is no longer actively maintained or supported",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/makenotion/notion-mcp-server/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted, free of charge, to",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. The maker says the self-hosted server is no longer maintained and points to its hosted server.",
+  "checked": "2026-12-22"
+}

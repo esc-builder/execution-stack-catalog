@@ -10,7 +10,7 @@ An open catalog of the parts that make up a personal AI assistant, with a stack 
 
 | Part | What it gives you |
 |---|---|
-| [Catalog](catalog/entries) | About 600 tools, services and practices, sorted by layer: chat apps, agents, memory, approvals, hosting, backups and more. Each entry lists its sources and the date it was checked. |
+| [Catalog](catalog/entries) | Over 950 tools, services and practices, sorted by layer: chat apps, agents, memory, approvals, hosting, backups and more. Each entry lists its sources and the date it was checked. |
 | [Stack builder](viewer/README.md) | Pick one or more entries for each layer, see gaps and conflicts, and download your stack as a spec file and a readable brief. |
 | [Templates](guides/examples) | Example stacks you can load and change. |
 | [Guide template](guides/template/README.md) | Turns a stack spec into a step-by-step build plan. |

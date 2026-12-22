@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "backrest",
+  "name": "Backrest",
+  "kind": "product",
+  "layers": [
+    "backup"
+  ],
+  "does": "Web page and scheduler on top of restic backups.",
+  "pieces": [
+    {
+      "piece": "Backrest",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://garethgeorge.github.io/backrest/",
+    "repo": "https://github.com/garethgeorge/backrest"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.15.1",
+    "released": "2026-12-11",
+    "source": "https://github.com/garethgeorge/backrest/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/garethgeorge/backrest",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Backrest is a web-accessible backup solution built on top of restic",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/garethgeorge/backrest/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

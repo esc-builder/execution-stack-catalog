@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "grype",
+  "name": "Grype",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "Scans container images and folders for known weaknesses.",
+  "pieces": [
+    {
+      "piece": "Grype",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/anchore/grype",
+    "repo": "https://github.com/anchore/grype"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.124.0",
+    "released": "2026-12-17",
+    "source": "https://github.com/anchore/grype/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/anchore/grype",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Scan container images, filesystems, and SBOMs for known vulnerabilities (see the docs for",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/anchore/grype/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

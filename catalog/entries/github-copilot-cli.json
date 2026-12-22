@@ -1,0 +1,66 @@
+{
+  "format_version": "0.1",
+  "id": "github-copilot-cli",
+  "name": "GitHub Copilot CLI",
+  "kind": "product",
+  "layers": [
+    "coding-agent"
+  ],
+  "does": "GitHub's coding agent for the terminal.",
+  "pieces": [
+    {
+      "piece": "GitHub Copilot CLI",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        },
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GitHub Copilot CLI License",
+    "class": "proprietary-free",
+    "notes": "Use needs a Copilot plan."
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Needs a Copilot plan; plan prices not checked here."
+  },
+  "links": {
+    "official": "https://github.com/github/copilot-cli",
+    "repo": "https://github.com/github/copilot-cli"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.0.129",
+    "released": "2026-12-18",
+    "source": "https://github.com/github/copilot-cli/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/github/copilot-cli",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Powered by the same agentic harness as GitHub's Copilot coding agent, it provides",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/github/copilot-cli/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GitHub Copilot CLI License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

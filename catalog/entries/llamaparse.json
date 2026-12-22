@@ -1,0 +1,58 @@
+{
+  "format_version": "0.1",
+  "id": "llamaparse",
+  "name": "LlamaParse",
+  "kind": "service",
+  "layers": [
+    "source-capture",
+    "knowledge-rag"
+  ],
+  "does": "Hosted service that turns PDFs, scans and Office files into text or named fields, and can index them for retrieval.",
+  "pieces": [
+    {
+      "piece": "LlamaParse",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "LlamaIndex service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://www.llamaindex.ai/llamaparse",
+    "docs": "https://developers.llamaindex.ai/llamaparse/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://developers.llamaindex.ai/llamaparse/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Parse converts PDFs, scans and Office files to markdown or JSON",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://developers.llamaindex.ai/llamaparse/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Managed ingestion, embedding, and retrieval for RAG over your document set",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. Documents are uploaded to the vendor.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "cronicle",
+  "name": "Cronicle v1",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Task scheduler for several servers with a web page. The maker ends v1 on 31 December 2026 in favour of xyOps.",
+  "pieces": [
+    {
+      "piece": "Cronicle v1",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/jhuckaby/Cronicle",
+    "repo": "https://github.com/jhuckaby/Cronicle"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-03. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.9.149",
+    "released": "2026-11-28",
+    "source": "https://github.com/jhuckaby/Cronicle/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/jhuckaby/Cronicle",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Cronicle v1 will reach end of life on December 31, 2026",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/jhuckaby/Cronicle/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "The MIT License (MIT)",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. The project says version 1 reaches end of life on 31 December 2026 and names xyOps as the successor.",
+  "checked": "2026-12-22"
+}

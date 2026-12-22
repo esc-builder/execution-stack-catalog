@@ -1,0 +1,70 @@
+{
+  "format_version": "0.1",
+  "id": "open-llm-vtuber",
+  "name": "Open-LLM-VTuber",
+  "kind": "product",
+  "layers": [
+    "chat-client",
+    "voice"
+  ],
+  "does": "Local voice conversation with any LLM through an animated Live2D character, with interruption by voice.",
+  "pieces": [
+    {
+      "piece": "Open-LLM-VTuber",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "The bundled Live2D sample models have their own terms."
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://open-llm-vtuber.github.io/",
+    "repo": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber"
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Last push to the repository 2026-05-15. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.2.1",
+    "released": "2025-08-26",
+    "source": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Open-LLM-VTuber is a unique voice-interactive AI companion that not only supports real-time voice",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Open-LLM-VTuber is a unique voice-interactive AI companion that not only supports real-time",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

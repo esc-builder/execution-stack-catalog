@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "ccpm",
+  "name": "CCPM",
+  "kind": "product",
+  "layers": [
+    "task-graph",
+    "skills-mcp"
+  ],
+  "does": "Skill set that plans work as GitHub Issues and runs several coding agents in separate worktrees.",
+  "pieces": [
+    {
+      "piece": "CCPM",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/automazeio/ccpm",
+    "repo": "https://github.com/automazeio/ccpm"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-11-04. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/automazeio/ccpm",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Spec-driven development for AI agents",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/automazeio/ccpm",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "📢 CCPM is now an AGENT SKILL!",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/automazeio/ccpm/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "memos",
+  "name": "Memos",
+  "kind": "product",
+  "layers": [
+    "notes"
+  ],
+  "does": "Self-hosted app for quick notes on a personal timeline.",
+  "pieces": [
+    {
+      "piece": "Memos",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://usememos.com",
+    "repo": "https://github.com/usememos/memos"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "26.11.3",
+    "released": "2026-11-28",
+    "source": "https://github.com/usememos/memos/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/usememos/memos",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "self-hosted note-taking app that brings your everyday thoughts together in a personal timeline",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/usememos/memos/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

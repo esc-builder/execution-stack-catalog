@@ -1,0 +1,58 @@
+{
+  "format_version": "0.1",
+  "id": "devin",
+  "name": "Devin",
+  "kind": "service",
+  "layers": [
+    "coding-agent",
+    "agent-workspace"
+  ],
+  "does": "Hosted coding agent that works in its own cloud session, with a desktop version.",
+  "pieces": [
+    {
+      "piece": "Devin",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Devin service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "paid_from": "$80 a month for teams"
+  },
+  "links": {
+    "official": "https://devin.ai/",
+    "pricing": "https://devin.ai/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://devin.ai/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "Access to Devin Bots",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://devin.ai/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "Shared on-demand credits for up to 100 members",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

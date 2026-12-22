@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "anythingmcp",
+  "name": "AnythingMCP",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Self-hosted MCP gateway that connects databases, web services and files to assistants, with roles and an audit log.",
+  "pieces": [
+    {
+      "piece": "AnythingMCP",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://anythingmcp.com",
+    "repo": "https://github.com/HelpCode-ai/anythingmcp"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.55.42",
+    "released": "2026-12-22",
+    "source": "https://github.com/HelpCode-ai/anythingmcp/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/HelpCode-ai/anythingmcp",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "AnythingMCP is an open-source, self-hosted MCP gateway that connects Claude, ChatGPT, Copilot and",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/HelpCode-ai/anythingmcp/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

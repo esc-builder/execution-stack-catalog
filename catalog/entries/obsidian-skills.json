@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "obsidian-skills",
+  "name": "Obsidian Skills",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Skills that teach agents Obsidian's file formats and command line.",
+  "pieces": [
+    {
+      "piece": "Obsidian Skills",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/obsidianmd/obsidian-skills",
+    "repo": "https://github.com/obsidianmd/obsidian-skills"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-14. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "1.2.4",
+    "released": "2026-12-14",
+    "source": "https://github.com/obsidianmd/obsidian-skills/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/obsidianmd/obsidian-skills",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Agent Skills for use with Obsidian",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/obsidianmd/obsidian-skills/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

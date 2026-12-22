@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "paper-search-mcp",
+  "name": "Paper Search MCP",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "skills-mcp"
+  ],
+  "does": "Searches and downloads papers from arXiv, PubMed and other sources, over MCP or the command line.",
+  "pieces": [
+    {
+      "piece": "Paper Search MCP",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/openags/paper-search-mcp",
+    "repo": "https://github.com/openags/paper-search-mcp"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-10-02. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/openags/paper-search-mcp",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Context Protocol (MCP) server for searching and downloading academic papers from multiple sources",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/openags/paper-search-mcp",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Paper Search MCP",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/openags/paper-search-mcp/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
