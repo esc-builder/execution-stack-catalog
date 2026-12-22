@@ -1,0 +1,85 @@
+{
+  "format_version": "0.3",
+  "id": "tapewatch",
+  "name": "Tapewatch",
+  "kind": "product",
+  "layers": [
+    "trading-market-data",
+    "trading-rules",
+    "trading-analytics",
+    "trading-charting",
+    "trading-interface",
+    "trading-broker-gateway"
+  ],
+  "does": "Read-only US equity momentum scanner with relative-volume/gap thresholds, quote/chart dashboard and deterministic replay of captured data.",
+  "pieces": [
+    {
+      "piece": "Tapewatch",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Source Python; README mentions executable but release endpoint found none"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD ab3301c0ec988dac3472074206bfc9961f287134, reported commit date 2026-08-13; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/JunhongZhou7/TapeWatch",
+    "repo": "https://github.com/JunhongZhou7/TapeWatch"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/JunhongZhou7/TapeWatch/blob/ab3301c0ec988dac3472074206bfc9961f287134/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Real-time US equity momentum scanner.",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/JunhongZhou7/TapeWatch/blob/ab3301c0ec988dac3472074206bfc9961f287134/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Click any row for candlesticks, volume, and a live quote panel",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/JunhongZhou7/TapeWatch/blob/ab3301c0ec988dac3472074206bfc9961f287134/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "115 tests",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/JunhongZhou7/TapeWatch/blob/ab3301c0ec988dac3472074206bfc9961f287134/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/JunhongZhou7/TapeWatch/blob/ab3301c0ec988dac3472074206bfc9961f287134/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "IBKR (needs a data subscription)",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "No order-entry route. Offline market tape is not portfolio or fill simulation; claimed tests not independently run. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD. IBKR live read-only account route documented; no orders.",
+  "checked": "2026-12-22"
+}

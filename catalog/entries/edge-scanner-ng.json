@@ -1,0 +1,85 @@
+{
+  "format_version": "0.3",
+  "id": "edge-scanner-ng",
+  "name": "Edge Scanner NG",
+  "kind": "product",
+  "layers": [
+    "trading-market-data",
+    "trading-analytics",
+    "trading-rules",
+    "trading-signal-record",
+    "trading-charting",
+    "trading-interface"
+  ],
+  "does": "Distinct hard fork streams stock bars, evaluates configurable setups, explains blocked alerts and supports offline alert replay.",
+  "pieces": [
+    {
+      "piece": "Edge Scanner NG",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Local Python and Node dashboard"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD f8996a0f908c4d9f6afbc1e9fb1390b36eae2564, reported commit date 2026-09-28; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/neusse/Edge-Scanner-NG",
+    "repo": "https://github.com/neusse/Edge-Scanner-NG"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/neusse/Edge-Scanner-NG/blob/f8996a0f908c4d9f6afbc1e9fb1390b36eae2564/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "exactly which filter stopped an alert",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/neusse/Edge-Scanner-NG/blob/f8996a0f908c4d9f6afbc1e9fb1390b36eae2564/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Offline alert replay",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/neusse/Edge-Scanner-NG/blob/f8996a0f908c4d9f6afbc1e9fb1390b36eae2564/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Free and MIT licensed",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/neusse/Edge-Scanner-NG/blob/f8996a0f908c4d9f6afbc1e9fb1390b36eae2564/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "WebSocket feed",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/neusse/Edge-Scanner-NG/blob/f8996a0f908c4d9f6afbc1e9fb1390b36eae2564/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Uses own Alpaca or Schwab market source; no orders; alert replay not a fill backtest. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
