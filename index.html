@@ -112,9 +112,11 @@ ul{margin:.2rem 0 .5rem;padding-left:20px}li{margin:.1rem 0}
 <div class="grid">
 <label class="field" for="f-layer">Layer<select id="f-layer"><option value="">All layers</option></select></label>
 <label class="field" for="f-mode">Hosting mode<select id="f-mode"><option value="">All modes</option></select></label>
+<label class="field" for="f-trust">How well checked<select id="f-trust" aria-describedby="trust-key"><option value="">All</option></select></label>
 <label class="field" for="f-lens">Lens (adds grades; never hides)<select id="f-lens"><option value="">No lens</option></select></label>
 <label class="field" for="f-search">Search every field<input id="f-search" type="search" placeholder="names, sources, relations, prices…"></label>
 </div>
+<div id="trust-key" class="small mut"></div>
 <p id="catalog-count" role="status" aria-live="polite" class="small"></p>
 <div id="lens-panel"></div>
 <div id="catalog"></div>
@@ -798,6 +800,21 @@ function renderSharing() {
   out.append(box);
 }
 
+/* ---------- how well an entry was checked ---------- */
+// Plain words for the stored evidence grade. The grade itself stays in the entry file.
+const TRUST = [
+  {id: 'checked', word: 'Checked', grades: ['official-checked', 'repo-read'], means: "official pages or the project's own files were read."},
+  {id: 'short-look', word: 'Short look', grades: ['official-excerpt'], means: "only a short extract of the maker's own page was read."},
+  {id: 'lead', word: 'Lead', grades: ['prior-report', 'owner-reported', 'lead-only', 'unchecked'], means: 'from an earlier report or a tip, or not checked yet.'}
+];
+// An unknown or missing grade gets the most careful word.
+const trustOf = e => TRUST.find(t => t.grades.includes(str((e.evidence || {}).grade))) || TRUST[TRUST.length - 1];
+function renderTrustKey() {
+  const u = el('ul');
+  for (const t of TRUST) { const li = el('li'); li.append(el('strong', t.word), `: ${t.means}`); u.append(li); }
+  $('trust-key').replaceChildren(u, el('p', 'These words say how well the facts were checked, not how good a tool is. None of the tools was tried by us for this catalog.'));
+}
+
 /* ---------- lens ---------- */
 function activeLens() { const id = $('f-lens').value; return D.lenses.find(l => l.id === id) || null; }
 function assumptionLines(lens, ids) { const t = dict(); for (const a of arr(lens.assumptions)) t[a.id] = a.text; return arr(ids).map(i => `${i}: ${t[i] || '(not in this lens)'}`); }
@@ -989,10 +1006,10 @@ async function inspectHistoryFile(file) {
 }
 
 function renderCatalog() {
-  const L = $('f-layer').value, M = $('f-mode').value, q = $('f-search').value.trim().toLowerCase(), lens = activeLens();
+  const L = $('f-layer').value, M = $('f-mode').value, W = $('f-trust').value, q = $('f-search').value.trim().toLowerCase(), lens = activeLens();
   const inLayer = e => arr(e.layers).includes(L) || childLayers(L).some(c => arr(e.layers).includes(c));
   const lensText = e => lens ? strings([arr(lens.grades).filter(g => g.entry === e.id), arr(lens.context_labels).filter(x => x.entry === e.id)], []).join(' \n ').toLowerCase() : '';
-  const shown = D.entries.filter(e => (!L || inLayer(e)) && (!M || arr(e.pieces).some(p => arr(p.modes).some(m => m.mode === M))) && (!q || searchText(e).includes(q) || lensText(e).includes(q)));
+  const shown = D.entries.filter(e => (!L || inLayer(e)) && (!M || arr(e.pieces).some(p => arr(p.modes).some(m => m.mode === M))) && (!W || trustOf(e).id === W) && (!q || searchText(e).includes(q) || lensText(e).includes(q)));
   $('catalog-count').textContent = `${shown.length} of ${D.entries.length} entries shown${shown.length < D.entries.length ? ' (your filters; clear them to see all)' : ''}.`;
   const out = $('catalog'); const frag = document.createDocumentFragment();
   for (const e of shown) {
@@ -1000,7 +1017,7 @@ function renderCatalog() {
     const h = el('h3', e.name); h.id = `card-${e.id}`; card.append(h, el('p', str(e.does)));
     card.append(el('p', `Layers: ${arr(e.layers).map(layerName).join(', ')}`, 'small mut'));
     card.append(el('p', `Pieces: ${arr(e.pieces).map(p => `${p.piece} (${arr(p.modes).map(m => modeName(m.mode)).join(', ')})`).join(' · ')}`, 'small mut'));
-    card.append(el('p', `Licence: ${str((e.license || {}).name) || 'unknown'} · Cost: ${str((e.cost || {}).model) || 'unknown'} · Evidence: ${str((e.evidence || {}).grade) || 'unknown'} · Checked: ${str(e.checked) || 'unknown'}`, 'small mut'));
+    card.append(el('p', `Licence: ${str((e.license || {}).name) || 'unknown'} · Cost: ${str((e.cost || {}).model) || 'unknown'} · How well checked: ${trustOf(e).word} · Last check: ${str(e.checked) || 'unknown'}`, 'small mut'));
     holdsDataLine(card, e); blockedNote(card, e);
     if (retiredEntry(e)) card.append(el('p','Retired '+e.retired+' - historical catalog record; not available for new choices.','small warn'));
     const acts = el('div', null, 'actions');
@@ -1026,6 +1043,7 @@ function renderCatalog() {
     const links = el('p', null, 'small'); let any = false;
     for (const [k, t] of [['official', 'Official site'], ['docs', 'Docs'], ['repo', 'Repository'], ['pricing', 'Pricing']]) { const u = (e.links || {})[k]; if (u) { if (any) links.append(' · '); any = safeLink(links, t, u) || any; } }
     if (any) det.append(links);
+    fact(det, 'Evidence grade in the entry file', str((e.evidence || {}).grade) || 'not recorded');
     const src = arr((e.evidence || {}).sources); det.append(el('h4', `Sources (${src.length})`));
     for (const s of src) { const p = el('p', `${str(s.type) || 'source'} · read: ${str(s.read) || 'not stated'} · accessed ${str(s.accessed) || 'not stated'}${s.marker ? ` · marker: ${s.marker}` : ''} · `, 'small'); if (!safeLink(p, 'open', s.url)) p.append(str(s.url)); det.append(p); }
     if (arr((e.evidence || {}).prior_reports).length) { det.append(el('h4', 'Earlier research (private locators)')); list(det, arr(e.evidence.prior_reports), 'small'); }
@@ -1385,7 +1403,7 @@ function decodeDraft(v,d,historical=false){
 }
 function applyDraft(q,identity){
   invalidate();S.choices=q.choices;S.sharing=q.sharing;S.envDrafts=q.envDrafts;S.instanceEdits=q.instanceEdits;CMeta.clear();for(const [k,v] of q.cmeta)CMeta.set(k,v);CLevel=q.level;nextRowId=q.counters.nextRowId;nextEnv=q.counters.nextEnv;draftIdentity=identity;
-  $('spec-title').value=q.fields.spec_title;$('catalog-ref').value=q.fields.catalog_ref;for(const o of $('preferred-mode').options)o.selected=q.fields.preferred_modes.includes(o.value);$('f-lens').value=q.fields.lens;$('agent-level').value=CLevel;$('f-layer').value=q.ui.filters.layer;$('f-mode').value=q.ui.filters.mode;$('f-search').value=q.ui.filters.search;
+  $('spec-title').value=q.fields.spec_title;$('catalog-ref').value=q.fields.catalog_ref;for(const o of $('preferred-mode').options)o.selected=q.fields.preferred_modes.includes(o.value);$('f-lens').value=q.fields.lens;$('agent-level').value=CLevel;$('f-layer').value=q.ui.filters.layer;$('f-mode').value=q.ui.filters.mode;$('f-search').value=q.ui.filters.search;$('f-trust').value='';
   // Old DOM disclosure values must not overwrite the restored draft.
   $('layers').replaceChildren();copyDomIds.clear();nextCopyDom=0;renderLayers();renderSharing();renderEnvironments();renderInstanceEdits();renderLensPanel();renderCatalog();renderEval();
 }
@@ -1834,12 +1852,14 @@ async function start(d) {
   $('f-layer').append(option(L.id,L.name));
 }
   for (const m of D.modes) { $('f-mode').append(option(m.id, m.name)); $('preferred-mode').append(option(m.id, m.name)); }
+  for (const t of TRUST) $('f-trust').append(option(t.id, `${t.word} (${D.entries.filter(e => trustOf(e) === t).length})`));
+  renderTrustKey();
   for (const l of D.lenses) $('f-lens').append(option(l.id, l.name));
   if (D.commit) { $('catalog-ref').value = D.commit; $('catalog-ref').readOnly = true; $('ref-auto').textContent = dataMode==='static'?'Built from the stated catalog revision.':'Read from the local checkout by the server (uncommitted edits not detected).'; }
   else $('ref-auto').textContent = dataMode==='static'?'Static preview: no verified public revision established.':'The server could not read a commit; type it if you know it.';
   let st = null;
   $('f-search').addEventListener('input', () => { clearTimeout(st); st = setTimeout(renderCatalog, 200); });
-  for (const id of ['f-layer', 'f-mode']) $(id).addEventListener('change', renderCatalog);
+  for (const id of ['f-layer', 'f-mode', 'f-trust']) $(id).addEventListener('change', renderCatalog);
   $('f-lens').addEventListener('change', () => { renderLensPanel(); renderCatalog(); changed(true, 'f-lens'); });
   for (const id of ['spec-title', 'catalog-ref']) $(id).addEventListener('input', () => changed(false));
   $('preferred-mode').addEventListener('change', () => changed(false));
