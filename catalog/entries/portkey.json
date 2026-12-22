@@ -5,7 +5,9 @@
   "kind": "product",
   "layers": [
     "model-access",
-    "model-routing"
+    "model-routing",
+    "skills-mcp",
+    "credentials"
   ],
   "does": "LLM gateway and local console; routes requests across providers or models with fallback, retries and load balancing. Separate cloud and enterprise deployments; vendor docs also describe an external MCP gateway surface.",
   "pieces": [
@@ -184,6 +186,20 @@
         "type": "official-repo",
         "marker": "Budgeting",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.paloaltonetworks.com/prisma-airs/ai-gateway/ai-gateway-integrations",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "tool calls are logged and subject to workspace access policy",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.paloaltonetworks.com/prisma-airs/ai-gateway/ai-gateway-integrations",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "credentials are stored once, encrypted at rest",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -207,7 +223,7 @@
     "Deferred: data-flow inspection contradicts documented local gateway or hybrid log/control-plane boundary.",
     "Deferred: compare actual deployment feature availability and provider compatibility with documentation."
   ],
-  "notes": "Current public docs are branded Prisma AIRS AI Gateway and the former pricing page redirects to a Palo Alto Networks contact page; OSS gateway release and enterprise product terms must be kept separate. README mentions Gateway 2.0 pre-release, not established as latest stable. Some feature/plan/privacy evidence remains excerpt-only. Deployment guide also describes a Workers route; no free-serverless mode claimed until the runtime and free-plan limits are established. Do not infer local console persistence or free commercial entitlement. External MCP gateway documents two independent authentication layers; README advertises tool permissions and argument/result logs. Exact MCP code distribution, license, edition and price remain unverified; do not apply model-gateway MIT or historical free quotas to MCP. MCP roadmap lists MCP-specific budgeting as not planned; current implementation remains unverified. Do not infer a hard tool-call spend cap from model budgets.",
+  "notes": "Current public docs are branded Prisma AIRS AI Gateway and the former pricing page redirects to a Palo Alto Networks contact page; OSS gateway release and enterprise product terms must be kept separate. README mentions Gateway 2.0 pre-release, not established as latest stable. Some feature/plan/privacy evidence remains excerpt-only. Deployment guide also describes a Workers route; no free-serverless mode claimed until the runtime and free-plan limits are established. Do not infer local console persistence or free commercial entitlement. External MCP gateway documents two independent authentication layers; README advertises tool permissions and argument/result logs. Exact MCP code distribution, license, edition and price remain unverified; do not apply model-gateway MIT or historical free quotas to MCP. MCP roadmap lists MCP-specific budgeting as not planned; current implementation remains unverified. Do not infer a hard tool-call spend cap from model budgets.\n\n2026-12-22 layer check: also tagged skills-mcp and credentials, for the hosted product now named Prisma AIRS AI Gateway: it proxies registered MCP servers and keeps their credentials. Not shown for the open-source gateway.",
   "privacy": {
     "self_hostable": true,
     "data_location": "Gateway and local console may run locally. Hosted and enterprise hybrid data paths differ. Hybrid docs describe customer-environment processing but management backend can read log detail.",

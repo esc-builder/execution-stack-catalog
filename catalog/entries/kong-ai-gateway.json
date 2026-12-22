@@ -1,0 +1,80 @@
+{
+  "format_version": "0.1",
+  "id": "kong-ai-gateway",
+  "name": "Kong AI Gateway",
+  "kind": "product",
+  "layers": [
+    "skills-mcp",
+    "model-access"
+  ],
+  "does": "Gateway for model calls and MCP tool servers. Turns existing APIs into MCP tools, passes calls on to MCP servers, and can allow or refuse each tool per consumer or group.",
+  "pieces": [
+    {
+      "piece": "AI Gateway",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "The documentation lists on-prem as supported."
+        },
+        {
+          "mode": "vps",
+          "notes": "Same software on a rented server."
+        },
+        {
+          "mode": "paid-hosted",
+          "notes": "Kong Konnect."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Not checked",
+    "class": "unknown"
+  },
+  "cost": {
+    "model": "usage",
+    "paid_from": "From $25 a month plus usage (Konnect Plus, AI Management).",
+    "limits": "Whether a free edition covers the MCP features was not established."
+  },
+  "links": {
+    "official": "https://developer.konghq.com/ai-gateway/entities/ai-mcp-server",
+    "docs": "https://developer.konghq.com/ai-gateway/use-access-controls-for-mcp-tools",
+    "pricing": "https://konghq.com/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Current official documentation exists; no dated release was read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://developer.konghq.com/ai-gateway/entities/ai-mcp-server",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "MCP endpoints run directly on AI Gateway",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://developer.konghq.com/ai-gateway/use-access-controls-for-mcp-tools",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "control access to MCP tools with default and per-tool ACLs",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://konghq.com/pricing",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-pricing",
+        "marker": "Unified AI Gateway for LLM, MCP, and A2A traffic",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: it exposes and proxies MCP tool servers. model-access: the same gateway carries model calls. The access tutorial is written for the hosted control plane. Nothing here was installed or tested.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "Traffic passes the gateway; the hosted control plane is run by Kong.",
+    "self_hostable": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "format_version": "0.1",
+  "id": "docker-pass",
+  "name": "Docker Pass (Docker Secrets Engine)",
+  "kind": "product",
+  "layers": [
+    "credentials"
+  ],
+  "does": "Command and background service that fetch a secret from the computer's own key store, 1Password or another source and put it into a container or host command when it starts.",
+  "pieces": [
+    {
+      "piece": "Secrets Engine and docker pass command",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Included in Docker Desktop; separate packages for Docker CE."
+        },
+        {
+          "mode": "vps",
+          "notes": "Docker CE with Docker Engine 29.2.0 or later."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Not checked",
+    "class": "unknown"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "No separate price stated on the page read. Docker Desktop has its own plan terms."
+  },
+  "links": {
+    "official": "https://docs.docker.com/reference/cli/docker/pass"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Current official documentation exists; no dated release was read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.docker.com/reference/cli/docker/pass",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "Manage your local OS keychain secrets.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.docker.com/reference/cli/docker/pass",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "injecting them into containers and host commands",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.docker.com/reference/cli/docker/pass",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "Windows Credential Manager API",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "credentials: it stores and hands out secrets. The program that receives the secret can read it as an environment variable, so this keeps keys out of files, not away from the program or agent that is started with them. Nothing here was installed or tested.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "The computer's own key store or the chosen password manager.",
+    "self_hostable": true
+  }
+}

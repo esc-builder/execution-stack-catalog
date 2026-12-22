@@ -6,7 +6,8 @@
   "layers": [
     "agent-workspace",
     "coding-agent",
-    "sandbox"
+    "sandbox",
+    "credentials"
   ],
   "does": "Docker Sandboxes runs AI coding agents in local or Docker-managed isolated environments using the sbx CLI; organization governance is separately paid.",
   "pieces": [
@@ -138,11 +139,18 @@
         "type": "official-docs",
         "marker": "Where MCP policy applies",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.docker.com/sandboxes-cli/configuration/credentials",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "save it as a secret for the service",
+        "read": "excerpt-only"
       }
     ]
   },
   "checked": "2026-12-10",
-  "notes": "Execution confinement, permission limits and governance are not evidence of a human approving a specific consequential action. The local sbx MCP gateway is separate from Docker Desktop MCP Toolkit; their server settings are not shared. Organization policy can require request-specific elicitation, then re-evaluate with an approval digest; the prompt omits raw arguments and a client may answer programmatically. This is not administrator approval or separation of duties. Approval layer remains omitted. Plan facet applies to local CLI and own hardware; cloud and governance costs differ. Do not assume existing host user-level approval hooks are imported or enforced inside the sandbox.",
+  "notes": "Execution confinement, permission limits and governance are not evidence of a human approving a specific consequential action. The local sbx MCP gateway is separate from Docker Desktop MCP Toolkit; their server settings are not shared. Organization policy can require request-specific elicitation, then re-evaluate with an approval digest; the prompt omits raw arguments and a client may answer programmatically. This is not administrator approval or separation of duties. Approval layer remains omitted. Plan facet applies to local CLI and own hardware; cloud and governance costs differ. Do not assume existing host user-level approval hooks are imported or enforced inside the sandbox.\n\n2026-12-22 layer check: also tagged credentials: the sbx command stores service secrets, for all sandboxes or for one.",
   "plan_required": "free",
   "stale_after": "P30D",
   "falsifiers": [

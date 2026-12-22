@@ -5,7 +5,8 @@
   "kind": "product",
   "layers": [
     "model-access",
-    "model-routing"
+    "model-routing",
+    "skills-mcp"
   ],
   "does": "Self-hosted proxy giving many model providers one OpenAI-style API with keys, budgets and routing; documentation also describes MCP key/team/tool authorization.",
   "pieces": [
@@ -196,6 +197,13 @@
         "type": "official-docs",
         "marker": "Known limits",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.litellm.ai/docs/proxy/access_management/mcp",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "both the key and team must allow the server",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -208,5 +216,5 @@
     "The enterprise folder's licence terms reach the proxy features a user needs."
   ],
   "checked": "2026-11-24",
-  "notes": "LiteLLM is a routing proxy; Ollama is an inference runtime and optional cloud service. They can be used together; overlap is limited to model API access, not functional equivalence. MCP access is an additional documented surface. Native reservation does not cover all routes: DB-less global budget fails open; unpriced routes use recorded spend; batch submissions cannot reserve complete cost; zero-price configuration bypasses checks. Security guidance describes tag/Redis, access-group, admin and team-key exceptions; reconcile against the exact selected release before relying. Security assessment is explicitly v1.104.0, not a same-version contradiction. The v1.114.0rc1 notes report a fix (PR 55883); do not infer stable release coverage or adopt the RC. Historical MCP/A2A default-open and database lookup failure paths need release-specific checks."
+  "notes": "LiteLLM is a routing proxy; Ollama is an inference runtime and optional cloud service. They can be used together; overlap is limited to model API access, not functional equivalence. MCP access is an additional documented surface. Native reservation does not cover all routes: DB-less global budget fails open; unpriced routes use recorded spend; batch submissions cannot reserve complete cost; zero-price configuration bypasses checks. Security guidance describes tag/Redis, access-group, admin and team-key exceptions; reconcile against the exact selected release before relying. Security assessment is explicitly v1.104.0, not a same-version contradiction. The v1.114.0rc1 notes report a fix (PR 55883); do not infer stable release coverage or adopt the RC. Historical MCP/A2A default-open and database lookup failure paths need release-specific checks.\n\n2026-12-22 layer check: also tagged skills-mcp: it registers MCP servers and limits which servers and tools a team or key may use."
 }
