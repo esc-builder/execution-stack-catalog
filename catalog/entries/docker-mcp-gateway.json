@@ -29,8 +29,8 @@
     "self_host_cost_note": "MIT gateway code; infrastructure, Docker Desktop eligibility, individual server images and upstream services are separate. Exact self-host total cost unknown."
   },
   "maturity": {
-    "project_status": "active",
-    "basis": "Upstream docker/mcp-gateway commit dated 2026-11-19 (within six months). Project activity only; specific feature release, stable version and tests remain unverified."
+    "project_status": "dormant",
+    "basis": "The public repository is archived (read 2026-12-22); last push 2026-11-19. Docker Desktop still ships a gateway."
   },
   "links": {
     "official": "https://github.com/docker/mcp-gateway/blob/main/README.md",
@@ -144,10 +144,24 @@
         "type": "official-repo",
         "marker": "Secure handling of API keys and credentials via Docker Desktop",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://api.github.com/repos/docker/mcp-gateway",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-repo",
+        "marker": "\"archived\": true",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.docker.com/ai/mcp-catalog-and-toolkit/mcp-gateway/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "MCP Gateway as part of Docker AI Governance is an invite-only feature",
+        "read": "excerpt-only"
       }
     ]
   },
-  "checked": "2026-11-24",
+  "checked": "2026-12-22",
   "relations": {
     "connects_to": [
       "docker-mcp-toolkit",
@@ -158,7 +172,7 @@
       "toolhive-vmcp"
     ]
   },
-  "notes": "Gateway MIT applies to its code only; the Desktop-dependent route has separate Docker Subscription Service Agreement eligibility, and Docker Engine/Moby and server images have separate terms. Standalone deployment costs remain unknown.\nManual standalone Engine installation documented. MIT code license distinct from Desktop, image and hosted terms. v0.44.3 visible as pre-release 2026-10-26; stable version not established.\nv0.44.3 tag was published 2026-10-26 as a prerelease; Docker Desktop 4.99.0 release notes dated 2026-11-09 list MCP CLI v0.44.3 as bundled. The latest-release API gave 404 in this correction. This does not prove absence of a stable release. Exact latest standalone version remains unverified.\nDocumented standalone route needs a functioning Docker Engine; Desktop route uses its bundled Gateway. Do not interpret `connects_to` as requiring both Toolkit and a separately selected Engine. VPS is a deferred conditional mapping; exact supported rented host not established. Log/configuration/credential recovery remains unknown.\n\n2026-12-17 layer check: also tagged sandbox (local catalog servers run in isolated containers) and credentials (handles keys and OAuth through Docker Desktop). Search words: tool broker, context broker.",
+  "notes": "Gateway MIT applies to its code only; the Desktop-dependent route has separate Docker Subscription Service Agreement eligibility, and Docker Engine/Moby and server images have separate terms. Standalone deployment costs remain unknown.\nManual standalone Engine installation documented. MIT code license distinct from Desktop, image and hosted terms. v0.44.3 visible as pre-release 2026-10-26; stable version not established.\nv0.44.3 tag was published 2026-10-26 as a prerelease; Docker Desktop 4.99.0 release notes dated 2026-11-09 list MCP CLI v0.44.3 as bundled. The latest-release API gave 404 in this correction. This does not prove absence of a stable release. Exact latest standalone version remains unverified.\nDocumented standalone route needs a functioning Docker Engine; Desktop route uses its bundled Gateway. Do not interpret `connects_to` as requiring both Toolkit and a separately selected Engine. VPS is a deferred conditional mapping; exact supported rented host not established. Log/configuration/credential recovery remains unknown.\n\n2026-12-17 layer check: also tagged sandbox (local catalog servers run in isolated containers) and credentials (handles keys and OAuth through Docker Desktop). Search words: tool broker, context broker.\n\n2026-12-22 status check: Docker archived the open-source repository, and the docker/mcp-registry repository too. The Docker documentation still describes the gateway, runs it inside Docker Desktop, and calls the governance version invite-only. No announcement explaining the change was found in this check.",
   "custom_work_left": {
     "level": "config",
     "what": "Choose Desktop-integrated or standalone Engine route; configure profiles, server credentials and client connection. Verify upstream availability, logging/credential storage and policy boundaries."

@@ -49,8 +49,8 @@
     "what": "Read the installer before running it, pin versions, set logins, choose folders, and add a file check."
   },
   "maturity": {
-    "project_status": "unknown",
-    "basis": "Dates not read."
+    "project_status": "dormant",
+    "basis": "GitHub reports no public repository at the listed address (read 2026-12-22)."
   },
   "evidence": {
     "grade": "official-excerpt",
@@ -72,5 +72,5 @@
     "The project's component list changes."
   ],
   "checked": "2026-12-15",
-  "notes": "Described for macOS and Linux hosts. The pages read do not describe quarantining or scanning downloads."
+  "notes": "Described for macOS and Linux hosts. The pages read do not describe quarantining or scanning downloads.\n\n2026-12-22 link check: the repository is no longer public at this address. It may have been removed, renamed or made private. The record is kept for history."
 }

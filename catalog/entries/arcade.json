@@ -4,7 +4,8 @@
   "name": "Arcade MCP gateways",
   "kind": "service",
   "layers": [
-    "skills-mcp"
+    "skills-mcp",
+    "credentials"
   ],
   "does": "Arcade gateways federate selected MCP tools through the Arcade Engine. Arcade Cloud can route calls to hybrid workers you run; a full Arcade platform can also run in a Kubernetes cluster you manage.",
   "pieces": [
@@ -105,11 +106,18 @@
         "type": "official-docs",
         "read": "full",
         "marker": "Zero infrastructure"
+      },
+      {
+        "url": "https://docs.arcade.dev/en/get-started/about-arcade",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Arcade handles OAuth and manages user tokens",
+        "read": "excerpt-only"
       }
     ]
   },
   "checked": "2026-12-02",
-  "notes": "Gateways are reached over Streamable HTTP. Gateway sign-in modes are Arcade Auth, User Source and Arcade Headers; with Arcade Headers the client holds a project API key that can run any tool in the project, not only the gateway's tools. Remote MCP servers that Arcade does not host can be registered; their hosting is outside Arcade's control. A full platform on Kubernetes needs Kubernetes 1.30+, Helm 3.8+, PostgreSQL 16 to 18, Redis, an OIDC provider, ingress or Gateway API, TLS and a DNS name; no own-computer or vps mode is listed for it because no page states one. Optional usage reporting is off by default.",
+  "notes": "Gateways are reached over Streamable HTTP. Gateway sign-in modes are Arcade Auth, User Source and Arcade Headers; with Arcade Headers the client holds a project API key that can run any tool in the project, not only the gateway's tools. Remote MCP servers that Arcade does not host can be registered; their hosting is outside Arcade's control. A full platform on Kubernetes needs Kubernetes 1.30+, Helm 3.8+, PostgreSQL 16 to 18, Redis, an OIDC provider, ingress or Gateway API, TLS and a DNS name; no own-computer or vps mode is listed for it because no page states one. Optional usage reporting is off by default.\n\n2026-12-22 layer check: also tagged credentials. Its own page says it signs users in and keeps their tokens. It checks each action against rules, which is not a human yes, so approvals is left out.",
   "privacy": {
     "self_hostable": true,
     "data_location": "Arcade Cloud infrastructure, storage and processing are in the United States. Hybrid workers receive tool calls routed through the Arcade Cloud Engine. A full self-hosted platform runs the Engine, Coordinator and state stores on a Kubernetes cluster you manage.",

@@ -4,7 +4,8 @@
   "name": "Arize Phoenix",
   "kind": "product",
   "layers": [
-    "monitoring"
+    "monitoring",
+    "evaluation"
   ],
   "does": "Self-hostable AI tracing and evaluation platform.",
   "pieces": [
@@ -203,6 +204,13 @@
         "type": "official-docs",
         "marker": "Keeping built-in prices current",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Arize-ai/phoenix",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-repo",
+        "marker": "Phoenix is an open-source platform to trace, evaluate, and improve AI agents",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -211,7 +219,7 @@
     "License or storage architecture changes.",
     "Observed network, retention or restore contradicts docs."
   ],
-  "notes": "ELv2 source-available not OSI despite site wording. SQLite and PostgreSQL alternatives; explicitly persist SQLite. Default trace retention indefinite; version 9+ time/count policies. Vendor documents selected-span and complete selected-trace OTLP JSON/JSONL export (19.6+); this is not proof of full database/application export or restore. Vendor no-data-leaves claim not blanket no-network proof. Price refresh fetches GitHub about daily; both external-resources=false and disable-price-auto-update=true suppress refresh per cost docs. Existing span costs are not recomputed.",
+  "notes": "ELv2 source-available not OSI despite site wording. SQLite and PostgreSQL alternatives; explicitly persist SQLite. Default trace retention indefinite; version 9+ time/count policies. Vendor documents selected-span and complete selected-trace OTLP JSON/JSONL export (19.6+); this is not proof of full database/application export or restore. Vendor no-data-leaves claim not blanket no-network proof. Price refresh fetches GitHub about daily; both external-resources=false and disable-price-auto-update=true suppress refresh per cost docs. Existing span costs are not recomputed.\n\n2026-12-22 layer check: also tagged evaluation. It runs evaluators and experiments on saved runs.",
   "privacy": {
     "self_hostable": true,
     "data_location": "Selected self-host database/working directory. Separate AX service and configured model/sandbox destinations.",

@@ -4,7 +4,8 @@
   "name": "Langfuse",
   "kind": "product",
   "layers": [
-    "monitoring"
+    "monitoring",
+    "evaluation"
   ],
   "does": "LLM tracing, evaluation and usage monitoring platform with self-hosted and cloud options.",
   "pieces": [
@@ -267,6 +268,13 @@
         "type": "official-docs",
         "marker": "Backup Strategies",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/langfuse/langfuse",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-repo",
+        "marker": "Evaluations are key to the AI agent development workflow",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -280,7 +288,7 @@
     "Architecture, release, licensing or retention gates change.",
     "Synthetic restore missing queue, media, trace or transactional state."
   ],
-  "notes": "PG transactional/users/projects, CH traces/observations/scores, Redis/Valkey queue/cache refs, blob raw events/media/export; Web+Worker; optional gateway/model calls. Compose no HA/scaling/backups. PG dump/snapshot/managed; CH snapshots incl zookeeper/native/managed; blob replication/sync/snapshot. No Redis backup section; do not assume holds_data false. Scheduled exports not full backups; CH <25.11 Parquet incomplete output may go unreported. External media feature gate distinct from required object store. Verify secrets/config and cross-store consistency. Redis/Valkey holds queue work and cached prompts; API-key cache stores hashed/encrypted values per docs. Supported Redis >=7 (7.2 recommended v4), Valkey >=8; noeviction required. Drain/account for queued jobs before replacing the cache, and cluster key prefixes can change; raw event blob storage does not alone establish automatic replay. Backup docs cover PG, ClickHouse including coordination volumes, and blob storage (SeaweedFS chart v2+, MinIO Compose); no coordinated recovery runbook proved. Versioned blob deletion markers/noncurrent objects need separate lifecycle; retention does not cover audit logs or saved dataset data.",
+  "notes": "PG transactional/users/projects, CH traces/observations/scores, Redis/Valkey queue/cache refs, blob raw events/media/export; Web+Worker; optional gateway/model calls. Compose no HA/scaling/backups. PG dump/snapshot/managed; CH snapshots incl zookeeper/native/managed; blob replication/sync/snapshot. No Redis backup section; do not assume holds_data false. Scheduled exports not full backups; CH <25.11 Parquet incomplete output may go unreported. External media feature gate distinct from required object store. Verify secrets/config and cross-store consistency. Redis/Valkey holds queue work and cached prompts; API-key cache stores hashed/encrypted values per docs. Supported Redis >=7 (7.2 recommended v4), Valkey >=8; noeviction required. Drain/account for queued jobs before replacing the cache, and cluster key prefixes can change; raw event blob storage does not alone establish automatic replay. Backup docs cover PG, ClickHouse including coordination volumes, and blob storage (SeaweedFS chart v2+, MinIO Compose); no coordinated recovery runbook proved. Versioned blob deletion markers/noncurrent objects need separate lifecycle; retention does not cover audit logs or saved dataset data.\n\n2026-12-22 layer check: also tagged evaluation. It scores agent runs with model judges, code checks and people.",
   "privacy": {
     "self_hostable": true,
     "data_location": "Selected four stores or managed cloud; configured model/API/gateway destinations separate.",

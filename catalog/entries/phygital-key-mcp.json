@@ -28,7 +28,7 @@
     "limits": "The code is free to use under its licence; hosting may cost extra."
   },
   "links": {
-    "official": "https://github.com/Phygital-Key/phygital-key-mcp"
+    "official": "https://github.com/Phygital-Brain/phygital-key-mcp"
   },
   "maturity": {
     "project_status": "active",
@@ -59,5 +59,5 @@
       "mcp-guardian"
     ]
   },
-  "notes": "The service that acts must check the signed approval; without that nothing is blocked. Nothing run. Search words: passkey approval, offline check, signed yes."
+  "notes": "The service that acts must check the signed approval; without that nothing is blocked. Nothing run. Search words: passkey approval, offline check, signed yes.\n\n2026-12-22 link check: the repository moved from Phygital-Key/phygital-key-mcp to Phygital-Brain/phygital-key-mcp; GitHub forwards the old address."
 }

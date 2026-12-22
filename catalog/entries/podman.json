@@ -35,7 +35,7 @@
   "links": {
     "official": "https://podman.io/",
     "docs": "https://docs.podman.io/en/latest/Introduction.html",
-    "repo": "https://github.com/containers/podman"
+    "repo": "https://github.com/podman-container-tools/podman"
   },
   "privacy": {
     "data_location": "Host/VM and per-user storage, mounted host paths and remote registries; telemetry/registry retention unverified.",
@@ -155,7 +155,7 @@
     "Homepage stable release or OCI workflow support changes.",
     "Upstream support table or tag license changes."
   ],
-  "notes": "Rootless uses user namespaces and user-specific storage; host files accessible to that user remain relevant. Optional transient-store loses container/volume metadata across reboot, not volume bytes. Compose delegates to external provider; Docker-compatible CLI/API does not guarantee all Compose semantics. Podman Desktop is a separate UI and version; not evaluated as its own product. Upstream support policy: latest GitHub release generally supported; 5.8 LTS through 2027-06-07. No runtime/registry traffic verification.",
+  "notes": "Rootless uses user namespaces and user-specific storage; host files accessible to that user remain relevant. Optional transient-store loses container/volume metadata across reboot, not volume bytes. Compose delegates to external provider; Docker-compatible CLI/API does not guarantee all Compose semantics. Podman Desktop is a separate UI and version; not evaluated as its own product. Upstream support policy: latest GitHub release generally supported; 5.8 LTS through 2027-06-07. No runtime/registry traffic verification.\n\n2026-12-22 link check: the repository moved from containers/podman to podman-container-tools/podman; GitHub forwards the old address.",
   "relations": {
     "overlaps": [
       "docker-engine"
