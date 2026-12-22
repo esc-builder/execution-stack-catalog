@@ -1,0 +1,63 @@
+{
+  "format_version": "0.3",
+  "id": "mbo-orderbook",
+  "name": "mbo-orderbook",
+  "kind": "library",
+  "layers": [
+    "trading-market-data"
+  ],
+  "does": "Rust DBN replay, encoding, streaming and consuming utilities for market-by-order data.",
+  "pieces": [
+    {
+      "piece": "mbo-orderbook",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Rust source binaries or self-built Docker image"
+        },
+        {
+          "mode": "vps",
+          "notes": "Rust source binaries or self-built Docker image"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Unknown",
+    "class": "unknown",
+    "notes": "License not verified at pinned revision; no reuse rights inferred."
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Current prices, provider fees and entitlements not qualified."
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Upstream HEAD 2c59cf31fc4bf524ff144986fb444bb7ab84b38f, reported commit date 2025-11-25; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/vchernoy/mbo-orderbook",
+    "repo": "https://github.com/vchernoy/mbo-orderbook"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/vchernoy/mbo-orderbook/blob/2c59cf31fc4bf524ff144986fb444bb7ab84b38f/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "DBN replay, TCP streaming, raw feeding",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/vchernoy/mbo-orderbook/blob/2c59cf31fc4bf524ff144986fb444bb7ab84b38f/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "production-style market data pipeline",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "No license located at pinned commit. Not marketed as complete backtesting engine. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
