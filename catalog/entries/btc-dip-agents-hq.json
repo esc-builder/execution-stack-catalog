@@ -9,7 +9,6 @@
     "workflow-automation",
     "trading-interface",
     "agent-workspace",
-    "task-graph",
     "trading-market-data",
     "approvals"
   ],
@@ -82,6 +81,6 @@
       }
     ]
   },
-  "notes": "Source present without verified license; trade-plan journal is not demonstrated actual-fill/import journal. No autonomous order execution claimed. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "notes": "Source present without verified license; trade-plan journal is not demonstrated actual-fill/import journal. No autonomous order execution claimed. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD. Scheduled tasks do not establish dependency blocking; task-graph excluded.",
   "checked": "2026-12-22"
 }
