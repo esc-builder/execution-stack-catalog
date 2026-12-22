@@ -7,7 +7,10 @@
   "name": "NautilusTrader",
   "kind": "product",
   "layers": [
-    "trading-backtest"
+    "trading-backtest",
+    "trading-broker-gateway",
+    "trading-market-data",
+    "trading-analytics"
   ],
   "does": "Rust-core, Python-driven engine. Same strategy code runs in backtest, sandbox and live. Pre-trade risk engine, Parquet catalog, HTML tearsheets.",
   "pieces": [
@@ -48,16 +51,37 @@
     "official": "https://github.com/nautechsystems/nautilus_trader"
   },
   "evidence": {
-    "grade": "prior-report",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/nautechsystems/nautilus_trader",
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/nautechsystems/nautilus_trader/blob/b9aa9d4189f33046856e0f1c6d46c8cbdce05870/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Brokerage (multi-venue)",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/nautechsystems/nautilus_trader/blob/b9aa9d4189f33046856e0f1c6d46c8cbdce05870/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Data Provider",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/nautechsystems/nautilus_trader/blob/b9aa9d4189f33046856e0f1c6d46c8cbdce05870/README.md",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Indicators and strategies can be developed in Python or Rust",
+        "read": "full"
       }
     ]
   },
-  "notes": "Strongest deterministic engine and plug-in model. Trade-off: No UI. v2 still a release candidate. Version: 1.231.0 stable (Aug 2026); v2 RC in progress Broker: built-in Can place orders. Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
-  "checked": "2026-12-05"
+  "notes": "Strongest deterministic engine and plug-in model. Trade-off: No UI. v2 still a release candidate. Version: 1.231.0 stable (Aug 2026); v2 RC in progress Broker: built-in Can place orders. Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n2026-12-22: Documented broker/data adapters and native indicators. Adapter lifecycle, data permissions and account setup separate.",
+  "checked": "2026-12-22"
 }

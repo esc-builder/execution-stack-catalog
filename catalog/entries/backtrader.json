@@ -9,7 +9,10 @@
   "name": "Backtrader",
   "kind": "library",
   "layers": [
-    "trading-backtest"
+    "trading-backtest",
+    "trading-analytics",
+    "trading-market-data",
+    "trading-broker-gateway"
   ],
   "does": "Classic Python backtest + live library.",
   "pieces": [
@@ -48,16 +51,44 @@
     "official": "https://github.com/mementum/backtrader"
   },
   "evidence": {
-    "grade": "prior-report",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/mementum/backtrader",
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/README.rst",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Live Data Feed and Trading with",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/README.rst",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Data feeds from csv/files, online sources",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/README.rst",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Integrated battery of indicators",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/mementum/backtrader/blob/b853d7c90b6721476eb5a5ea3135224e33db1f14/README.rst",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Analyzers (for example: TimeReturn",
+        "read": "full"
       }
     ]
   },
-  "notes": "Huge community knowledge base. Trade-off: Abandoned; old IbPy-based IB support. Version: 1.9.78.123 Broker: plugin Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
-  "checked": "2026-12-05"
+  "notes": "Huge community knowledge base. Trade-off: Abandoned; old IbPy-based IB support. Version: 1.9.78.123 Broker: plugin Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n2026-12-22: Integrated data adapters, indicators, analyzers and legacy broker integrations; current compatibility not tested.",
+  "checked": "2026-12-22"
 }
