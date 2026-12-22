@@ -6,9 +6,18 @@
   "layers": [
     "trading-interface",
     "trading-charting",
-    "trading-broker-gateway"
+    "trading-broker-gateway",
+    "trading-market-data",
+    "trading-backtest",
+    "trading-analytics",
+    "trading-options-analytics",
+    "trading-journal",
+    "trading-rules",
+    "trading-signal-record",
+    "workflow-automation",
+    "skills-mcp"
   ],
-  "does": "Self-hostable trading workspace with charting, market data, portfolio and broker integration.",
+  "does": "Self-hostable workspace with charts, datasets, backtesting, quant/options analytics, rule signals, scanner hit records, journal, broker integration, Automator workflows and built-in MCP.",
   "pieces": [
     {
       "piece": "Workspace and server",
@@ -19,7 +28,8 @@
         {
           "mode": "vps"
         }
-      ]
+      ],
+      "holds_data": true
     }
   ],
   "license": {
@@ -48,10 +58,66 @@
         "type": "official-repo",
         "marker": "OpenTraderWorld",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://g-otw.github.io/OpenTraderWorld/modules/market-data",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "downloads price history into local datasets",
+        "read": "full"
+      },
+      {
+        "url": "https://g-otw.github.io/OpenTraderWorld/modules/market-data",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "greeks beside the provider's, and payoff",
+        "read": "full"
+      },
+      {
+        "url": "https://g-otw.github.io/OpenTraderWorld/modules/market-data",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "A hit is recorded once per alert, item and bar",
+        "read": "full"
+      },
+      {
+        "url": "https://g-otw.github.io/OpenTraderWorld/modules/market-data",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "A signal is a reusable condition",
+        "read": "full"
+      },
+      {
+        "url": "https://g-otw.github.io/OpenTraderWorld/modules/journal",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "Log every trade, in any currency",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://g-otw.github.io/OpenTraderWorld/modules/automator",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "Run it by hand, on a schedule, or from an inbound webhook",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://g-otw.github.io/OpenTraderWorld/config/ai-agents",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-docs",
+        "marker": "ships a built-in **MCP server**",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/G-OTW/OpenTraderWorld/blob/master/LICENSE",
+        "accessed": "2026-12-22 14:54 Pacific",
+        "type": "official-repo",
+        "marker": "A Permitted Purpose is any purpose other than a Competing Use.",
+        "read": "full"
       }
     ]
   },
-  "notes": "Documented brokerage order capability; experimental chart trading. Broker and market-data entitlements vary. No installation, account operation or independent testing performed.",
-  "checked": "2026-12-12",
+  "notes": "Documented brokerage order capability; experimental chart trading. Broker and market-data entitlements vary. No installation, account operation or independent testing performed.\nHistorical Data stores/imports datasets; Backtest and Quant Tools use them; Options shows chain, greeks and model payoff; Scanner defines reusable signals and records hits for 90 days; journal records trades and performance; Automator supports manual, scheduled and inbound-webhook workflows; MCP exposes controlled module tools. Documented capabilities, not independent runtime or entitlement verification.",
+  "checked": "2026-12-22",
   "acts_on_accounts": true
 }
