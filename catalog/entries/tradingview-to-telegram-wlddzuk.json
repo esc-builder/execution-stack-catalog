@@ -1,0 +1,72 @@
+{
+  "format_version": "0.3",
+  "id": "tradingview-to-telegram-wlddzuk",
+  "name": "TradingView-to-Telegram Signal Bot",
+  "kind": "product",
+  "layers": [
+    "trading-signal-record",
+    "workflow-automation",
+    "trading-rules"
+  ],
+  "does": "FastAPI webhook server forwards formatted signals to Telegram, tracks signal statistics and includes a Pine strategy example.",
+  "pieces": [
+    {
+      "piece": "TradingView-to-Telegram Signal Bot",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Local Python or Docker; documented hosted deployment"
+        },
+        {
+          "mode": "vps",
+          "notes": "Local Python or Docker; documented hosted deployment"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Unknown",
+    "class": "unknown",
+    "notes": "License not verified at pinned revision; no reuse rights inferred."
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Current prices, provider fees and entitlements not qualified."
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Upstream HEAD a36873bba7c95430aafc471da15a1cc057e5a39b, reported commit date 2025-08-26; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/Wlddzuk/TradingView-to-Telegram",
+    "repo": "https://github.com/Wlddzuk/TradingView-to-Telegram"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/Wlddzuk/TradingView-to-Telegram/blob/a36873bba7c95430aafc471da15a1cc057e5a39b/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "forwards formatted trading signals to Telegram channels",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/Wlddzuk/TradingView-to-Telegram/blob/a36873bba7c95430aafc471da15a1cc057e5a39b/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Comprehensive signal tracking and reporting",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/Wlddzuk/TradingView-to-Telegram/blob/a36873bba7c95430aafc471da15a1cc057e5a39b/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "ema_bounce_vwap_macd_strategy.pine",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "README claims MIT but license file unavailable. TradingView alert headers described by README require compatibility check; no order path. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}

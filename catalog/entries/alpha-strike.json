@@ -1,0 +1,73 @@
+{
+  "format_version": "0.3",
+  "id": "alpha-strike",
+  "name": "Alpha Strike",
+  "kind": "product",
+  "layers": [
+    "trading-broker-gateway",
+    "trading-signal-record",
+    "workflow-automation"
+  ],
+  "does": "Self-hosted FastAPI webhook bridge routes TradingView signals to moomoo or OANDA and appends event records.",
+  "pieces": [
+    {
+      "piece": "Alpha Strike",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Python package or source; also VPS deployment documented"
+        },
+        {
+          "mode": "vps",
+          "notes": "Python package or source; also VPS deployment documented"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD 9724bd912026e6fb3751c9f8d1ec0d98c62c6a9d, reported commit date 2026-10-15; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/alforge-labs/alpha-strike",
+    "repo": "https://github.com/alforge-labs/alpha-strike"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/alforge-labs/alpha-strike/blob/9724bd912026e6fb3751c9f8d1ec0d98c62c6a9d/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "moomoo OpenD",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/alforge-labs/alpha-strike/blob/9724bd912026e6fb3751c9f8d1ec0d98c62c6a9d/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "JSONL イベントログ",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/alforge-labs/alpha-strike/blob/9724bd912026e6fb3751c9f8d1ec0d98c62c6a9d/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "Version 2.0",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Both simulated and real routes documented; broker account and data terms separate. No action authorization. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22",
+  "acts_on_accounts": true
+}
