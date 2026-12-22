@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "cloudflare-mcp-servers",
+  "name": "Cloudflare MCP servers",
+  "kind": "service",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Cloudflare's own MCP servers: one for its whole API, and separate ones for single products.",
+  "pieces": [
+    {
+      "piece": "Cloudflare MCP servers",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown"
+  },
+  "links": {
+    "official": "https://github.com/cloudflare/mcp",
+    "repo": "https://github.com/cloudflare/mcp"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/cloudflare/mcp",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "A token-efficient MCP server for the entire Cloudflare API",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/cloudflare/mcp/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. The single-product servers are in the repository cloudflare/mcp-server-cloudflare.",
+  "checked": "2026-12-22"
+}

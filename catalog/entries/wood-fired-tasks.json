@@ -53,6 +53,13 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Wood-Fired-Games/wood-fired-tasks/blob/HEAD/README.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "dependency auto-unblock",
+        "read": "excerpt-only"
       }
     ]
   },

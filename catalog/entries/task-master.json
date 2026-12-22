@@ -79,6 +79,13 @@
         "type": "official-repo",
         "marker": "\"Commons Clause\" License Condition v1.0",
         "read": "full"
+      },
+      {
+        "url": "https://github.com/TriangleLabs/task-master/blob/HEAD/docs/task-structure.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "IDs of tasks that must be completed before this task",
+        "read": "excerpt-only"
       }
     ]
   },

@@ -94,6 +94,13 @@
         "type": "official-docs",
         "marker": "Automations include a trigger and one or more actions",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://support.airtable.com/articles/9146034701-gantt-view-milestones-dependencies-and-critical-paths",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-docs",
+        "marker": "When tasks are dependent on each other",
+        "read": "excerpt-only"
       }
     ]
   },

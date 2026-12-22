@@ -93,6 +93,13 @@
         "type": "official-repo",
         "marker": "Approval gates are enforced, config changes are revisioned",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/paperclipai/paperclip/blob/HEAD/README.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "first-class blocker dependencies",
+        "read": "excerpt-only"
       }
     ]
   },

@@ -29,8 +29,8 @@
     "self_host_cost_note": "MIT gateway code; infrastructure, Docker Desktop eligibility, individual server images and upstream services are separate. Exact self-host total cost unknown."
   },
   "maturity": {
-    "project_status": "dormant",
-    "basis": "The public repository is archived (read 2026-12-22); last push 2026-11-19. Docker Desktop still ships a gateway."
+    "project_status": "archived",
+    "basis": "The public repository is archived (read 2026-12-22); last push 2026-11-19. An archived repository is not a stopped product: Docker Desktop still ships a gateway."
   },
   "links": {
     "official": "https://github.com/docker/mcp-gateway/blob/main/README.md",

@@ -57,6 +57,13 @@
         "type": "official-release",
         "marker": "1.0.0",
         "read": "full"
+      },
+      {
+        "url": "https://github.com/jriecken/dependency-graph",
+        "accessed": "2026-12-22 12:14 Pacific",
+        "type": "official-repo",
+        "marker": "list of things that depend on certain items being done before they are",
+        "read": "excerpt-only"
       }
     ]
   },

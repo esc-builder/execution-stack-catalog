@@ -68,7 +68,7 @@
       "cloudflare-queues"
     ]
   },
-  "notes": "A queue for handing jobs to workers, with replies; links between long-lived tasks were not seen. Nothing run. Search words: job queue, leases, fencing.",
+  "notes": "A queue for handing jobs to workers, with replies; links between long-lived tasks were not seen. Nothing run. Search words: job queue, leases, fencing. 2026-12-22 layer check: the pages read show no link that says one task blocks another. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
   "version": {
     "latest": "0.7.1"
   }

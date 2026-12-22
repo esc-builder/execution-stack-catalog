@@ -50,6 +50,13 @@
         "type": "official-repo",
         "marker": "PolyForm Noncommercial License 1.0.0",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/TheAnarchoX/breakaway/blob/HEAD/README.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "every ready task in it, and on every task that blocks it",
+        "read": "excerpt-only"
       }
     ]
   },

@@ -61,6 +61,13 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/gastownhall/gascity/blob/HEAD/README.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "gates each step on its dependencies and reviews",
+        "read": "excerpt-only"
       }
     ]
   },

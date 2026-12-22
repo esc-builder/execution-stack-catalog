@@ -50,6 +50,13 @@
         "type": "official-repo",
         "marker": "Gas Town is a workspace manager that lets you coordinate multiple AI coding agents",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/gastownhall/gastown/blob/HEAD/docs/design/convoy/roadmap.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "deps are respected by the daemon feeder",
+        "read": "excerpt-only"
       }
     ]
   },

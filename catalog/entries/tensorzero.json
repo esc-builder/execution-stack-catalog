@@ -78,7 +78,7 @@
     "official": "https://github.com/tensorzero/tensorzero"
   },
   "maturity": {
-    "project_status": "dormant",
+    "project_status": "archived",
     "basis": "Official upstream GitHub archive banner dated 2026-06-12, corroborated by advisory page; latest returned release 2026.6.0 (2026-06-04). ESC maturity rule: archived repository is dormant regardless of recent release. This concerns the named OSS repo, not any successor or Autopilot."
   },
   "evidence": {

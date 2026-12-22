@@ -1,5 +1,15 @@
 # Changelog
 
+## Catalog: corrections to the task layer, status words and mixed-up tools
+
+- The task layer (`task-graph`) is for tools where one task can block another. All 65 entries with it were checked again. 29 more now cite the maker's page for it. 15 lost the tag because the pages read show no such link: `weft`, `trello`, `google-sheets`, `dolt`, `cloudflare-d1`, `json-logic-js`, `strictdoc`, `doorstop`, `trellis`, `multica`, `nimbalyst`, `plane-mcp`, `squawkbox`, `rdflib` and `apache-jena`.
+- `donetick` is withdrawn. It was added on 2026-12-22 under that layer only, and its pages show no such link. Nine older entries have the same problem and no other layer: `taiga`, `git-bug` and `tasklease`, and the code libraries `pyshacl`, `mermaid`, `cytoscape-js`, `dagrejs-graphlib`, `graphology` and `networkx`. They stay, with a note.
+- Correction: the entry below for 241 tools said every layer had a phrase from the maker's page. For six task tools it did not.
+- Two new status words: `archived` (the public repository is read-only, which is not the same as a stopped product) and `gone` (the address no longer opens). 11 entries move from `dormant` to `archived`; `cloudquant-backtrader-mcp` and `maax6-media-stack` move to `gone`. `dormant` now only means no change for over 18 months.
+- `cronicle` records the end of version 1 on 2026-12-31. `notion-mcp` and `docker-mcp-toolkit` say more in their status text.
+- Ten tools were wrongly treated as part of another entry and now have their own: `foreman-steamfield`, `nod-n8n`, `google-workspace-mcp-community`, `vercel-agent-skills`, `libsql`, `claude-code-hooks-karanb192`, `openmemory`, `cloudflare-mcp-servers`, `alertmanager` and `rivet`. None is installed, tested or recommended.
+- `foreman-thruwire` no longer says real use is free. `mistral-api` has a current source for its plan limits. `strands-agents` shows the version of its Python package.
+
 ## Catalog: twelve more tools for testing, scanning and skills
 
 - 12 new fact-only entries found when every project named in earlier notes was checked one by one: `strix`, `shannon`, `docker-bench-security`, `longmemeval`, `windows-agent-arena`, `langchain`, `wsl`, `restic-exporter`, `sentry-skills`, `claude-for-legal`, `trailofbits-claude-code-config` and `context-harness-parallax`. Each has a phrase from the maker's page. None is installed, tested or recommended.

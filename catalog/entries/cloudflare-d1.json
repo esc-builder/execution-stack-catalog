@@ -5,7 +5,6 @@
   "kind": "service",
   "layers": [
     "storage-db",
-    "task-graph",
     "knowledge-rag"
   ],
   "does": "Serverless SQLite database used from Workers; supports SQLite full-text search (FTS5).",
@@ -210,5 +209,5 @@
     "Free daily row limits change."
   ],
   "checked": "2026-12-19",
-  "notes": "Official Time Travel documentation lists 7 days on Workers Free and 30 days on Workers Paid. Treat this as in-service recovery. An independent archive remains a separate requirement.\n\nManaged serverless SQLite-semantic database with HTTP and Worker access. Time Travel and independent backup differ; pricing and retention details below are excerpt-only. Pricing excerpt: Free 5m reads and 100k writes/day, 5 GB and 10 databases. Paid 100k included databases then $0.10/month each, separate storage and usage. Time Travel 7 days Free, 30 Paid; restore overwrites current state. Time Travel applies to the production storage subsystem; legacy alpha differs. Restore is destructive in-place and cancels in-flight queries. Independent archival export remains separate.\n\nThe changelog documents a virtual-table export compatibility mode targeting the SQLite CLI only; that dump cannot be imported back into D1. Do not treat every export as a portable D1 restoration artifact. Service changelog, not a discrete installed version.\n\nKnowledge-rag: D1 supports FTS5 full-text search; lexical retrieval, not embedding inference or a vector engine. Only this layer reviewed on 2026-12-19; other facts keep their prior source dates."
+  "notes": "Official Time Travel documentation lists 7 days on Workers Free and 30 days on Workers Paid. Treat this as in-service recovery. An independent archive remains a separate requirement.\n\nManaged serverless SQLite-semantic database with HTTP and Worker access. Time Travel and independent backup differ; pricing and retention details below are excerpt-only. Pricing excerpt: Free 5m reads and 100k writes/day, 5 GB and 10 databases. Paid 100k included databases then $0.10/month each, separate storage and usage. Time Travel 7 days Free, 30 Paid; restore overwrites current state. Time Travel applies to the production storage subsystem; legacy alpha differs. Restore is destructive in-place and cancels in-flight queries. Independent archival export remains separate.\n\nThe changelog documents a virtual-table export compatibility mode targeting the SQLite CLI only; that dump cannot be imported back into D1. Do not treat every export as a portable D1 restoration artifact. Service changelog, not a discrete installed version.\n\nKnowledge-rag: D1 supports FTS5 full-text search; lexical retrieval, not embedding inference or a vector engine. Only this layer reviewed on 2026-12-19; other facts keep their prior source dates. 2026-12-22 layer check: no longer tagged task-graph, because the pages read show no link that says one task blocks another."
 }

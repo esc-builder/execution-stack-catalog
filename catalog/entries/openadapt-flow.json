@@ -30,7 +30,7 @@
     "repo": "https://github.com/OpenAdaptAI/openadapt-flow"
   },
   "maturity": {
-    "project_status": "dormant",
+    "project_status": "archived",
     "basis": "The repository is archived (read 2026-12-22); the work moved into OpenAdapt, folder packages/flow."
   },
   "version": {

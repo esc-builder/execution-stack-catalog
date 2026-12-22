@@ -50,6 +50,13 @@
         "type": "official-repo",
         "marker": "Apache License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/BloopAI/vibe-kanban/blob/HEAD/docs/integrations/vibe-kanban-mcp-server.mdx",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "Supported relationship types: `blocking`, `related`, `has_duplicate`",
+        "read": "excerpt-only"
       }
     ]
   },

@@ -77,6 +77,13 @@
         "type": "official-release",
         "marker": "\"tag_name\":\"8.6.0\"",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/obsidian-tasks-group/obsidian-tasks/blob/HEAD/docs/Getting%20Started/Task%20Dependencies.md",
+        "accessed": "2026-12-22 12:09 Pacific",
+        "type": "official-repo",
+        "marker": "the second task cannot be started until the first task is completed",
+        "read": "excerpt-only"
       }
     ]
   },

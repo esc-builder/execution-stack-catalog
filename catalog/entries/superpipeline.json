@@ -61,6 +61,13 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/SuperJackfruitLabs/superpipeline/blob/HEAD/docs-site/src/content/docs/use/planning.md",
+        "accessed": "2026-12-22 12:17 Pacific",
+        "type": "official-repo",
+        "marker": "this card cannot be worked until that one is resolved",
+        "read": "excerpt-only"
       }
     ]
   },

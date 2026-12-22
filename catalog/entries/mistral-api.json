@@ -24,7 +24,7 @@
   },
   "cost": {
     "model": "usage",
-    "limits": "The free plan does not include the API; using it needs billing turned on."
+    "limits": "The free plan has no API usage. Paid plans include some; more draws on prepaid credits."
   },
   "links": {
     "official": "https://mistral.ai/",
@@ -53,9 +53,9 @@
       },
       {
         "url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
-        "accessed": "2026-12-22 09:27 Pacific",
+        "accessed": "2026-12-22 12:09 Pacific",
         "type": "official-docs",
-        "marker": "require billing activation and pay-as-you-go",
+        "marker": "includes a monthly allowance for trying Vibe and Studio, but no API usage",
         "read": "excerpt-only"
       }
     ]
