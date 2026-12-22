@@ -1,0 +1,88 @@
+{
+  "format_version": "0.1",
+  "id": "agentvalet",
+  "name": "AgentValet",
+  "kind": "product",
+  "layers": [
+    "credentials",
+    "skills-mcp",
+    "approvals"
+  ],
+  "does": "Hosted broker for AI agents: each agent signs its requests with its own key, and the maker's proxy checks the grant, asks a person where set, adds the real credential and makes the call.",
+  "pieces": [
+    {
+      "piece": "MCP server and command line",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "The agent's private key stays on the machine."
+        }
+      ]
+    },
+    {
+      "piece": "Managed proxy",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "paid-hosted",
+          "notes": "Runs the credential vault, the rules and the audit store. Price not established."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT for the client side; hosted service terms not read",
+    "class": "mixed",
+    "notes": "The repository says the vault, rules and audit store run in the managed proxy, not in the open code."
+  },
+  "cost": {
+    "model": "unknown"
+  },
+  "links": {
+    "official": "https://github.com/AgentValet/AgentValet"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Repository created 2026-05-06; 1 release and 2 stars when read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/AgentValet/AgentValet",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "AgentValet is a credential broker for AI agents and MCP servers.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/AgentValet/AgentValet",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "The managed proxy runs the credential vault, the policy engine, and the audit store.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/AgentValet/AgentValet",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "human approval gate, if required",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/AgentValet/AgentValet",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "The server exposes seven tools",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: it runs as an MCP server for the agent. approvals: chosen actions wait for a person. The real credentials are held by the maker's service, so its terms and price need a check first. Nothing here was installed or tested. The safety claims are the maker's own.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "Real credentials and the audit log sit in the maker's managed service.",
+    "self_hostable": false
+  }
+}
