@@ -1,0 +1,67 @@
+{
+  "format_version": "0.3",
+  "id": "chart-extractor",
+  "name": "Chart Extractor",
+  "kind": "library",
+  "layers": [
+    "source-capture",
+    "trading-analytics"
+  ],
+  "does": "OCR and chart detection library converts user-supplied financial chart images into structured symbol, exchange, timeframe, price and session fields.",
+  "pieces": [
+    {
+      "piece": "Chart Extractor",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Local Python library or CLI"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD 12c249eb2544434ebfe9ffd2f130469e8de92f9a, reported commit date 2026-09-02; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/StephanAkkerman/chart-extractor",
+    "repo": "https://github.com/StephanAkkerman/chart-extractor"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/StephanAkkerman/chart-extractor/blob/12c249eb2544434ebfe9ffd2f130469e8de92f9a/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "it will extract the information such as price, symbol, exchange, and timeframe",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/StephanAkkerman/chart-extractor/blob/12c249eb2544434ebfe9ffd2f130469e8de92f9a/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "RapidOCR (ONNX runtime)",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/StephanAkkerman/chart-extractor/blob/12c249eb2544434ebfe9ffd2f130469e8de92f9a/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Normalization only; caller must establish source rights and provenance, no data feed or chart platform. Accuracy untested. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
