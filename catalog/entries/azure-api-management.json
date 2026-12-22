@@ -1,0 +1,62 @@
+{
+  "format_version": "0.1",
+  "id": "azure-api-management",
+  "name": "Azure API Management (MCP servers)",
+  "kind": "service",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "API gateway service that can offer existing REST APIs as MCP tools and put sign-in, rules and monitoring in front of existing MCP servers.",
+  "pieces": [
+    {
+      "piece": "API Management instance",
+      "modes": [
+        {
+          "mode": "paid-hosted",
+          "notes": "Managed by Microsoft in Azure."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Microsoft Azure service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices depend on tier and region and were not read."
+  },
+  "links": {
+    "official": "https://learn.microsoft.com/en-us/azure/api-management/mcp-server-overview",
+    "pricing": "https://azure.microsoft.com/en-us/pricing/details/api-management/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Current official documentation exists; no dated release was read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/api-management/mcp-server-overview",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "reuse existing APIs as agent tools",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/api-management/mcp-server-overview",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "centralized control over MCP server authentication, authorization, and monitoring",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: it exposes and governs MCP servers. Do not mix its price or limits with the separate Azure AI Gateway. Nothing here was installed or tested.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "Microsoft Azure.",
+    "self_hostable": false
+  }
+}

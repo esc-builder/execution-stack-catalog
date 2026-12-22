@@ -1,0 +1,80 @@
+{
+  "format_version": "0.1",
+  "id": "azure-ai-gateway",
+  "name": "Azure AI Gateway",
+  "kind": "service",
+  "layers": [
+    "skills-mcp",
+    "model-access",
+    "credentials"
+  ],
+  "does": "Managed Azure gateway for calls to models and MCP tool servers, with one place for access rules, spending and usage. Separate product from Azure API Management.",
+  "pieces": [
+    {
+      "piece": "Gateway",
+      "modes": [
+        {
+          "mode": "paid-hosted",
+          "notes": "Managed by Microsoft in Azure."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Microsoft Azure service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "free-tier",
+    "free_tier": "10,000 requests a month per subscription, shared across its gateways.",
+    "paid_from": "$500 a month per gateway above the free requests, billed hourly.",
+    "limits": "Paid billing begins 2027-01-01. Model and tool providers charge separately."
+  },
+  "links": {
+    "official": "https://learn.microsoft.com/en-us/azure/ai-gateway/overview",
+    "pricing": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "General availability announced at Microsoft Ignite 2026."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-gateway/overview",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "a managed gateway for AI traffic",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-gateway/overview",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "Combine tools from remote MCP servers",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://learn.microsoft.com/en-us/azure/ai-gateway/overview",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "Separate application credentials from backend credentials",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://techcommunity.microsoft.com/blog/IntegrationsonAzureBlog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in-control/4572644",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-pricing",
+        "marker": "10,000 free requests per subscription each month",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: it publishes tools from MCP servers and APIs behind one address. model-access: it fronts model endpoints. credentials: apps use their own credential and the gateway holds the one for the backend. The announcement says both per gateway and per subscription for the free requests; its footnote says per subscription. Nothing here was installed or tested.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "Microsoft Azure.",
+    "self_hostable": false
+  }
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## Catalog: more tool gateways, and Docker Pass
+
+- Five new fact-only entries: `kong-ai-gateway`, `azure-ai-gateway`, `azure-api-management`, `stacklok-connector-gateway` and `docker-pass`. None is installed, tested or recommended.
+- `litellm` also gets the `skills-mcp` layer, `portkey` gets `skills-mcp` and `credentials`, and `docker-sandboxes` gets `credentials`, each with an official page.
+
 ## Catalog: credential brokers for agents
 
 - Five new fact-only entries for tools that keep an API key away from the agent that uses it: `aegis-credential-proxy`, `agentcordon`, `keys-on-the-wire`, `tremelay` and `agent-iap`. All are young. None is installed, tested or recommended.

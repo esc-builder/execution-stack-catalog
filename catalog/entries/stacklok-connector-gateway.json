@@ -1,0 +1,70 @@
+{
+  "format_version": "0.1",
+  "id": "stacklok-connector-gateway",
+  "name": "Stacklok Connector Gateway",
+  "kind": "product",
+  "layers": [
+    "skills-mcp",
+    "credentials"
+  ],
+  "does": "One address for MCP tool calls in a company. Shows each user only the connectors they were granted and adds the needed credential to each call.",
+  "pieces": [
+    {
+      "piece": "Connector Gateway",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "vps",
+          "notes": "Part of the Stacklok Enterprise platform; where it can run was not checked further."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Stacklok Enterprise terms; not read",
+    "class": "unknown"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Enterprise product; price not read."
+  },
+  "links": {
+    "official": "https://docs.stacklok.com/connector-gateway"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Official documentation page dated 2026-12-04 when read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.stacklok.com/connector-gateway",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "identity-aware endpoint for MCP tool calls",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.stacklok.com/connector-gateway",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "brokers connector credentials on their behalf",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.stacklok.com/connector-gateway",
+        "accessed": "2026-12-22 08:10 Pacific",
+        "type": "official-docs",
+        "marker": "signs in with their corporate identity",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: it is the shared address for MCP tool servers. credentials: it attaches the stored credential to each call. Different from ToolHive vMCP, which joins a fixed set of servers. Nothing here was installed or tested.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "Managed secrets and audit records in the company deployment.",
+    "self_hostable": true
+  }
+}
