@@ -190,14 +190,14 @@
       "name": "Testing prompts, agents and models",
       "does": "Tools that run an assistant or model against test cases and score the results, so a change can be compared with what came before.",
       "optional": true,
-      "added": "2026-12-22 (PROPOSED, not approved)"
+      "added": "2026-12-22 (approved 2026-12-22)"
     },
     {
       "id": "security-scan",
       "name": "Security scanners",
       "does": "Tools that look for leaked keys, known holes in packages and images, and risky agent add-ons. Checking incoming downloads is the file-check layer.",
       "optional": true,
-      "added": "2026-12-22 (PROPOSED, not approved)"
+      "added": "2026-12-22 (approved 2026-12-22)"
     },
     {
       "id": "trading",
