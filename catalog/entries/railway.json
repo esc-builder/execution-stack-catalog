@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "railway",
+  "name": "Railway",
+  "kind": "provider",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Hosted platform that deploys apps, workers and databases from a repository or image.",
+  "pieces": [
+    {
+      "piece": "Railway",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Railway service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://railway.com/",
+    "docs": "https://docs.railway.com/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.railway.com/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "provision infrastructure, develop locally, and deploy to the cloud",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

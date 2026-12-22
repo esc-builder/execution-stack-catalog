@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "happier",
+  "name": "Happier",
+  "kind": "product",
+  "layers": [
+    "coding-agent",
+    "agent-workspace"
+  ],
+  "does": "Web, desktop and phone client that steers coding agents on your own machines, end-to-end encrypted.",
+  "pieces": [
+    {
+      "piece": "Happier",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://happier.dev",
+    "repo": "https://github.com/happier-dev/happier"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "ui-web-v0.2.29",
+    "released": "2026-12-17",
+    "source": "https://github.com/happier-dev/happier/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/happier-dev/happier",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "📱 Run your agents from your phone, desktop or the web",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/happier-dev/happier",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "The multi-device control room to orchestrate teams of 100+ coding agents",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/happier-dev/happier/blob/HEAD/LICENCE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "trivy",
+  "name": "Trivy",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "Scans images, code and settings for known weaknesses, wrong settings and secrets.",
+  "pieces": [
+    {
+      "piece": "Trivy",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://trivy.dev",
+    "repo": "https://github.com/aquasecurity/trivy"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.77.0",
+    "released": "2026-12-01",
+    "source": "https://github.com/aquasecurity/trivy/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/aquasecurity/trivy",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "is a comprehensive and versatile security scanner",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/aquasecurity/trivy/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

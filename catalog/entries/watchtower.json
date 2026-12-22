@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "watchtower",
+  "name": "Watchtower",
+  "kind": "product",
+  "layers": [
+    "monitoring"
+  ],
+  "does": "Updated running containers when a new image appeared. No longer maintained.",
+  "pieces": [
+    {
+      "piece": "Watchtower",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://containrrr.dev/watchtower/",
+    "repo": "https://github.com/containrrr/watchtower"
+  },
+  "maturity": {
+    "project_status": "dormant",
+    "basis": "Last push to the repository 2025-12-17; the repository is archived. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.7.1",
+    "released": "2023-11-11",
+    "source": "https://github.com/containrrr/watchtower/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/containrrr/watchtower",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "A process for automating Docker container base image updates",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/containrrr/watchtower/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. The project says it is no longer maintained.",
+  "checked": "2026-12-22"
+}

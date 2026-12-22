@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "openai-evals",
+  "name": "OpenAI Evals",
+  "kind": "library",
+  "layers": [
+    "evaluation"
+  ],
+  "does": "Framework and open set of benchmarks for testing LLMs and systems built on them.",
+  "pieces": [
+    {
+      "piece": "OpenAI Evals",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/openai/evals",
+    "repo": "https://github.com/openai/evals"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/openai/evals",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Evals provide a framework for evaluating large language models (LLMs) or systems built",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/openai/evals/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "ragas",
+  "name": "Ragas",
+  "kind": "library",
+  "layers": [
+    "evaluation"
+  ],
+  "does": "Library that measures LLM apps and creates test data for them.",
+  "pieces": [
+    {
+      "piece": "Ragas",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://docs.ragas.io",
+    "repo": "https://github.com/vibrantlabsai/ragas"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-11-14. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.4.4",
+    "released": "2026-11-14",
+    "source": "https://github.com/vibrantlabsai/ragas/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/vibrantlabsai/ragas",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Objective metrics, intelligent test generation, and data-driven insights for LLM apps",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/vibrantlabsai/ragas/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

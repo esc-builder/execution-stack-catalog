@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "lumina",
+  "name": "Lumina",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "chat-client"
+  ],
+  "does": "Local-first desktop agent with long-term memory, made for models that run on ordinary hardware.",
+  "pieces": [
+    {
+      "piece": "Lumina",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/Bino5150/lumina",
+    "repo": "https://github.com/Bino5150/lumina"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-20. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Bino5150/lumina",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Desktop Agent app designed from the ground up with local inference on consumer hardware",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Bino5150/lumina",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Harness/Desktop Agent app designed from the ground up with local",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Bino5150/lumina/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

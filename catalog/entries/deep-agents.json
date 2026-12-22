@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "deep-agents",
+  "name": "Deep Agents",
+  "kind": "library",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Agent harness on LangGraph with planning, files and subagents ready to use; every part can be replaced.",
+  "pieces": [
+    {
+      "piece": "Deep Agents",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://docs.langchain.com/deepagents",
+    "repo": "https://github.com/langchain-ai/deepagents"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "deepagents==0.7.55",
+    "released": "2026-12-22",
+    "source": "https://github.com/langchain-ai/deepagents/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/langchain-ai/deepagents",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Use Deep Agents when you want the full harness — planning, context management",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/langchain-ai/deepagents/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

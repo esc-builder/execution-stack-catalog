@@ -1,0 +1,58 @@
+{
+  "format_version": "0.1",
+  "id": "koyeb",
+  "name": "Koyeb",
+  "kind": "provider",
+  "layers": [
+    "serverless",
+    "hosting"
+  ],
+  "does": "Hosted platform that runs containers and GPU jobs, billed by the second and able to scale to zero.",
+  "pieces": [
+    {
+      "piece": "Koyeb",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Koyeb service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "paid_from": "$29 a month plus compute"
+  },
+  "links": {
+    "official": "https://www.koyeb.com/",
+    "pricing": "https://www.koyeb.com/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://www.koyeb.com/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "We automatically deploy your app in autoscaling, secure VMs",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://www.koyeb.com/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "Only pay for what you use, by the second",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

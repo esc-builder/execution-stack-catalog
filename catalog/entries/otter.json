@@ -1,0 +1,51 @@
+{
+  "format_version": "0.1",
+  "id": "otter",
+  "name": "Otter.ai",
+  "kind": "service",
+  "layers": [
+    "voice"
+  ],
+  "does": "Records and transcribes meetings, with search and an MCP server.",
+  "pieces": [
+    {
+      "piece": "Otter.ai",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Otter.ai terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "free-tier",
+    "free_tier": "300 transcription minutes a month",
+    "paid_from": "$8.49 per user a month, as shown with a discount"
+  },
+  "links": {
+    "official": "https://otter.ai/",
+    "pricing": "https://otter.ai/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://otter.ai/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "300 monthly transcription minutes",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. The page mentions an MCP server without details, so the skills-mcp layer is left out.",
+  "checked": "2026-12-22"
+}

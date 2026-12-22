@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "headtts",
+  "name": "HeadTTS",
+  "kind": "library",
+  "layers": [
+    "voice"
+  ],
+  "does": "Text to speech in the browser or on Node.js, with timing data for lip movement.",
+  "pieces": [
+    {
+      "piece": "HeadTTS",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://met4citizen.github.io/HeadTTS/",
+    "repo": "https://github.com/met4citizen/HeadTTS"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.0.0",
+    "released": "2026-12-21",
+    "source": "https://github.com/met4citizen/HeadTTS/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/met4citizen/HeadTTS",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "The HeadTTS JavaScript module enables in-browser text-to-speech",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/met4citizen/HeadTTS/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

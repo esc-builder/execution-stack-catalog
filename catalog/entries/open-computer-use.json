@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "open-computer-use",
+  "name": "open-computer-use",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "skills-mcp"
+  ],
+  "does": "Local MCP server that works desktop apps through their accessibility data.",
+  "pieces": [
+    {
+      "piece": "open-computer-use",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/opensymph/open-computer-use",
+    "repo": "https://github.com/opensymph/open-computer-use"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-10-17. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.3.0",
+    "released": "2026-10-17",
+    "source": "https://github.com/opensymph/open-computer-use/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/opensymph/open-computer-use",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "local MCP server that gives AI agents eyes and hands on your desktop",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/opensymph/open-computer-use",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "A local MCP server that gives AI agents eyes and hands on",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/opensymph/open-computer-use/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

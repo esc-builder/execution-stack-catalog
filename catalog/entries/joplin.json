@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "joplin",
+  "name": "Joplin",
+  "kind": "product",
+  "layers": [
+    "notes"
+  ],
+  "does": "Private notes and to-do app for computers and phones with several ways to sync.",
+  "pieces": [
+    {
+      "piece": "Joplin",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0-or-later (server folder licensed separately)",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://joplinapp.org",
+    "repo": "https://github.com/laurent22/joplin"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v3.7.27",
+    "released": "2026-12-20",
+    "source": "https://github.com/laurent22/joplin/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/laurent22/joplin",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Joplin is a free, open source note taking and to-do application",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/laurent22/joplin/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "the AGPL-3.0-or-later License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

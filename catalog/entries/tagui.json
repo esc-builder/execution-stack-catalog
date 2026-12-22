@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "tagui",
+  "name": "TagUI",
+  "kind": "product",
+  "layers": [
+    "computer-control"
+  ],
+  "does": "Command-line screen robot. AI Singapore no longer maintains it; the community does.",
+  "pieces": [
+    {
+      "piece": "TagUI",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/aisingapore/TagUI",
+    "repo": "https://github.com/aisingapore/TagUI"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-11-08. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v7.0.0",
+    "released": "2026-11-08",
+    "source": "https://github.com/aisingapore/TagUI/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/aisingapore/TagUI",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "automate away repetitive time-consuming tasks on your computer",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/aisingapore/TagUI/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. AI Singapore no longer maintains it; the project says contributors still do.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,76 @@
+{
+  "format_version": "0.1",
+  "id": "helicone",
+  "name": "Helicone",
+  "kind": "product",
+  "layers": [
+    "monitoring",
+    "model-routing"
+  ],
+  "does": "Records and compares LLM calls: cost, speed and traces.",
+  "pieces": [
+    {
+      "piece": "Helicone",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://www.helicone.ai",
+    "repo": "https://github.com/Helicone/helicone"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-20. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2025.08.21-1",
+    "released": "2025-08-21",
+    "source": "https://github.com/Helicone/helicone/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Helicone/helicone",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Helicone is an AI Gateway & LLM Observability Platform for AI Engineers",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Helicone/helicone",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "🔍 Observability | 🕸️ Agent Tracing | 🚂 LLM Routing",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Helicone/helicone/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

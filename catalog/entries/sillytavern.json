@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "sillytavern",
+  "name": "SillyTavern",
+  "kind": "product",
+  "layers": [
+    "chat-client"
+  ],
+  "does": "Chat front end you run yourself, built for power users and roleplay, that connects to many hosted and local models.",
+  "pieces": [
+    {
+      "piece": "SillyTavern",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://sillytavern.app",
+    "repo": "https://github.com/SillyTavern/SillyTavern"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "1.20.1",
+    "released": "2026-12-20",
+    "source": "https://github.com/SillyTavern/SillyTavern/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/SillyTavern/SillyTavern",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "LLM Frontend for Power Users",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/SillyTavern/SillyTavern/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "xyops",
+  "name": "xyOps",
+  "kind": "product",
+  "layers": [
+    "workflow-automation",
+    "monitoring"
+  ],
+  "does": "Self-hosted job scheduler with visual workflows, server monitoring and alerts; successor of Cronicle.",
+  "pieces": [
+    {
+      "piece": "xyOps",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "BSD-3-Clause",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://xyops.io/",
+    "repo": "https://github.com/pixlcore/xyops"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-19. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.1.23",
+    "released": "2026-12-19",
+    "source": "https://github.com/pixlcore/xyops/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/pixlcore/xyops",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "a complete, self-hosted platform for job scheduling, visual workflow automation, server monitoring, alerting",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pixlcore/xyops",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "for job scheduling, visual workflow automation, server monitoring, alerting, and incident response",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/pixlcore/xyops/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Redistribution and use in source and binary forms",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "digitalocean-droplets",
+  "name": "DigitalOcean Droplets",
+  "kind": "provider",
+  "layers": [
+    "hosting-provider"
+  ],
+  "does": "Rented Linux virtual servers.",
+  "pieces": [
+    {
+      "piece": "DigitalOcean Droplets",
+      "modes": [
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "DigitalOcean service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "usage",
+    "limits": "Prices are on the vendor page; not captured here."
+  },
+  "links": {
+    "official": "https://www.digitalocean.com/products/droplets",
+    "docs": "https://docs.digitalocean.com/products/droplets/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.digitalocean.com/products/droplets/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "DigitalOcean Droplets are Linux-based virtual machines (VMs)",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

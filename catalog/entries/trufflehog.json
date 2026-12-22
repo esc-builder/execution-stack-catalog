@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "trufflehog",
+  "name": "TruffleHog",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "Finds leaked credentials and can check whether they still work.",
+  "pieces": [
+    {
+      "piece": "TruffleHog",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://trufflesecurity.com",
+    "repo": "https://github.com/trufflesecurity/trufflehog"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v3.100.2",
+    "released": "2026-12-17",
+    "source": "https://github.com/trufflesecurity/trufflehog/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/trufflesecurity/trufflehog",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "secrets Discovery, Classification, Validation, and Analysis tool",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/trufflesecurity/trufflehog/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. It finds leaked keys; it does not store them, so the credentials layer is left out.",
+  "checked": "2026-12-22"
+}

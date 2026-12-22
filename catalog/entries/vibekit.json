@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "vibekit",
+  "name": "VibeKit",
+  "kind": "product",
+  "layers": [
+    "sandbox"
+  ],
+  "does": "Runs coding agents in an isolated container and hides sensitive data.",
+  "pieces": [
+    {
+      "piece": "VibeKit",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://vibekit.sh",
+    "repo": "https://github.com/superagent-ai/vibekit"
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Last push to the repository 2026-01-13. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "@vibe-kit/sdk@0.0.57",
+    "released": "2025-08-04",
+    "source": "https://github.com/superagent-ai/vibekit/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/superagent-ai/vibekit",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "or any coding agent — in a clean, isolated sandbox with sensitive data",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/superagent-ai/vibekit/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

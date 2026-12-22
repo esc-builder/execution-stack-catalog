@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "harbor-llm-stack",
+  "name": "Harbor (LLM stack)",
+  "kind": "product",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Command line and app that start a pre-connected local LLM stack from a long list of services.",
+  "pieces": [
+    {
+      "piece": "Harbor (LLM stack)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/av/harbor",
+    "repo": "https://github.com/av/harbor"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.5.23",
+    "released": "2026-12-21",
+    "source": "https://github.com/av/harbor/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/av/harbor",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "and companion app that lets you spin up a complete local LLM stack—backends",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/av/harbor/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. It starts model servers made by others, so the model-access layer is left out. Not the Harbor container registry.",
+  "checked": "2026-12-22"
+}

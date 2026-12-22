@@ -1,0 +1,77 @@
+{
+  "format_version": "0.1",
+  "id": "keenable",
+  "name": "Keenable",
+  "kind": "service",
+  "layers": [
+    "web-search",
+    "skills-mcp"
+  ],
+  "does": "Hosted web search and page reading for agents, by API, command line or MCP; works without an account.",
+  "pieces": [
+    {
+      "piece": "Keenable",
+      "modes": [
+        {
+          "mode": "free-service"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Keenable service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "free-tier",
+    "free_tier": "100,000 requests a month with a key; fewer without one.",
+    "paid_from": "$4 per 1,000 requests after the free ones"
+  },
+  "links": {
+    "official": "https://keenable.ai/",
+    "docs": "https://docs.keenable.ai/",
+    "pricing": "https://keenable.ai/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.keenable.ai/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Search the web from your agent. No key needed.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.keenable.ai/",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "100,000 requests a month free with an API key",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://keenable.ai/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "Keenable Search API pricing starts with 100K free requests per month",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.keenable.ai/mcp-server",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Give your agent web search and page fetch through MCP",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. Queries are sent to the service. Page reading comes with the search; it does not capture sources with recorded rights, so the source-capture layer is left out.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,59 @@
+{
+  "format_version": "0.1",
+  "id": "isolate",
+  "name": "isolate",
+  "kind": "product",
+  "layers": [
+    "sandbox"
+  ],
+  "does": "Linux sandbox for running untrusted programs, made for programming contests.",
+  "pieces": [
+    {
+      "piece": "isolate",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-2.0-or-later",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/ioi/isolate",
+    "repo": "https://github.com/ioi/isolate"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-10-26. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/ioi/isolate",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Isolate is a sandbox built to safely run untrusted executables",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ioi/isolate/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "the GNU General Public License as published by",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

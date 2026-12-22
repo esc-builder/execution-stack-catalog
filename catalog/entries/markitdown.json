@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "markitdown",
+  "name": "MarkItDown",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Converts office files, PDFs and other documents to Markdown.",
+  "pieces": [
+    {
+      "piece": "MarkItDown",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/microsoft/markitdown",
+    "repo": "https://github.com/microsoft/markitdown"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-14. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.1.10",
+    "released": "2026-12-03",
+    "source": "https://github.com/microsoft/markitdown/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/microsoft/markitdown",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "MarkItDown is a lightweight Python utility for converting various files to Markdown for",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/microsoft/markitdown/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

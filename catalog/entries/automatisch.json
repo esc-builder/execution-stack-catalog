@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "automatisch",
+  "name": "Automatisch",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Self-hosted automation tool that connects online services, as an alternative to Zapier.",
+  "pieces": [
+    {
+      "piece": "Automatisch",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0 (files with .ee. are enterprise-licensed)",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://automatisch.io",
+    "repo": "https://github.com/automatisch/automatisch"
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Last push to the repository 2026-02-11. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.15.0",
+    "released": "2025-08-08",
+    "source": "https://github.com/automatisch/automatisch/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/automatisch/automatisch",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "🧐 Automatisch is a business automation tool that lets you connect different services",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/automatisch/automatisch/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "LICENSE.agpl (AGPL-3.0) applies to all files in this",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

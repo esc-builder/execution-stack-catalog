@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "toollens",
+  "name": "ToolLens",
+  "kind": "product",
+  "layers": [
+    "skills-mcp",
+    "context-delivery"
+  ],
+  "does": "MCP gateway that shows an agent only the few tools it needs and checks policy before a call.",
+  "pieces": [
+    {
+      "piece": "ToolLens",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/krishnashakula/toollens",
+    "repo": "https://github.com/krishnashakula/toollens"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-11-15. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.2.0",
+    "released": "2026-11-01",
+    "source": "https://github.com/krishnashakula/toollens/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/krishnashakula/toollens",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "sits between the agent and your servers and shows the agent three tools",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/krishnashakula/toollens",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "calls exactly the tools it needs, and finding a tool never grants",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/krishnashakula/toollens/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "tl-task-ledger",
+  "name": "tl",
+  "kind": "product",
+  "layers": [
+    "task-graph"
+  ],
+  "does": "Task ledger kept inside a Git repository so people and coding agents can claim and hand over work.",
+  "pieces": [
+    {
+      "piece": "tl",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/aholbreich/tl",
+    "repo": "https://github.com/aholbreich/tl"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-08. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "0.12.0",
+    "released": "2026-09-08",
+    "source": "https://github.com/aholbreich/tl/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/aholbreich/tl",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "A Git-native task ledger for humans and AI coding agents",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/aholbreich/tl/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

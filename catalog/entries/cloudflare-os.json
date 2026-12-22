@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "cloudflare-os",
+  "name": "Cloudflare OS",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Agent workspace on Cloudflare Workers for documents, small apps and agents that use a company's own context.",
+  "pieces": [
+    {
+      "piece": "Cloudflare OS",
+      "modes": [
+        {
+          "mode": "free-serverless"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://os.cloudflare.app",
+    "repo": "https://github.com/cloudflare/cloudflare-os"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/cloudflare/cloudflare-os",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "An AI productivity environment",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/cloudflare/cloudflare-os/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

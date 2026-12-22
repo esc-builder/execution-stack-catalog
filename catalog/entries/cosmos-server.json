@@ -1,0 +1,73 @@
+{
+  "format_version": "0.1",
+  "id": "cosmos-server",
+  "name": "Cosmos Server",
+  "kind": "product",
+  "layers": [
+    "hosting",
+    "private-network"
+  ],
+  "does": "Home server manager with a sign-in gateway in front of your apps.",
+  "pieces": [
+    {
+      "piece": "Cosmos Server",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0 with Commons Clause",
+    "class": "source-available",
+    "notes": "Adds a condition against removing licence checks."
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://cosmos-cloud.io",
+    "repo": "https://github.com/azukaar/Cosmos-Server"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-14. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.24.2",
+    "released": "2026-12-14",
+    "source": "https://github.com/azukaar/Cosmos-Server/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/azukaar/Cosmos-Server",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "as a secure gateway to your application, as well as a server manager",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/azukaar/Cosmos-Server",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "VPN 🌐🔒 To securely access your applications from anywhere, without having to",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/azukaar/Cosmos-Server/blob/HEAD/LICENCE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "with Commons Clause and Anti Tampering Clause",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

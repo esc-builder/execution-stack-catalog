@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "tesseract",
+  "name": "Tesseract OCR",
+  "kind": "product",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Reads text from images, locally.",
+  "pieces": [
+    {
+      "piece": "Tesseract OCR",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://tesseract-ocr.github.io/",
+    "repo": "https://github.com/tesseract-ocr/tesseract"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "5.5.6",
+    "released": "2026-12-19",
+    "source": "https://github.com/tesseract-ocr/tesseract/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/tesseract-ocr/tesseract",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "This package contains an OCR engine",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/tesseract-ocr/tesseract/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:26 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

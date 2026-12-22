@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "scrapy",
+  "name": "Scrapy",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Python framework for crawling websites and extracting data.",
+  "pieces": [
+    {
+      "piece": "Scrapy",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "BSD-3-Clause",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://scrapy.org",
+    "repo": "https://github.com/scrapy/scrapy"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "2.20.0",
+    "released": "2026-11-06",
+    "source": "https://github.com/scrapy/scrapy/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/scrapy/scrapy",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Scrapy is a web scraping framework to extract structured data from websites",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/scrapy/scrapy/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Redistribution and use in source and binary forms",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

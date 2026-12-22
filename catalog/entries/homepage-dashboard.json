@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "homepage-dashboard",
+  "name": "Homepage",
+  "kind": "product",
+  "layers": [
+    "monitoring"
+  ],
+  "does": "Start page for self-hosted apps with live status from Docker and many services.",
+  "pieces": [
+    {
+      "piece": "Homepage",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://gethomepage.dev",
+    "repo": "https://github.com/gethomepage/homepage"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.11.0",
+    "released": "2026-12-22",
+    "source": "https://github.com/gethomepage/homepage/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/gethomepage/homepage",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "application dashboard with integrations for over 100 services",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/gethomepage/homepage/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

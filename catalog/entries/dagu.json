@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "dagu",
+  "name": "Dagu",
+  "kind": "product",
+  "layers": [
+    "workflow-automation",
+    "approvals"
+  ],
+  "does": "Single-program workflow engine: YAML files over your own scripts, containers and SSH commands, no database needed.",
+  "pieces": [
+    {
+      "piece": "Dagu",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://dagu.sh",
+    "repo": "https://github.com/dagucloud/dagu"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.31.1",
+    "released": "2026-12-20",
+    "source": "https://github.com/dagucloud/dagu/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/dagucloud/dagu",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Dagu is a local-first workflow engine for operations and internal automation",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/dagucloud/dagu",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "runbooks into production workflows with scheduling, retries, human tasks, and run history",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/dagucloud/dagu/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

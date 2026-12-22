@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "restic-rest-server",
+  "name": "restic Rest Server",
+  "kind": "product",
+  "layers": [
+    "backup"
+  ],
+  "does": "Server that receives restic backups over HTTP.",
+  "pieces": [
+    {
+      "piece": "restic Rest Server",
+      "modes": [
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "BSD-2-Clause",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/restic/rest-server",
+    "repo": "https://github.com/restic/rest-server"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-08. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.15.0",
+    "released": "2026-11-23",
+    "source": "https://github.com/restic/rest-server/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/restic/rest-server",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Rest Server is a high performance HTTP server that implements restic's REST backend",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/restic/rest-server/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Redistribution and use in source and binary forms",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

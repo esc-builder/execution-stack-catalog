@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "gpt-researcher",
+  "name": "GPT Researcher",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "web-search"
+  ],
+  "does": "Agent that researches a question on the web or in local files and writes a report with sources.",
+  "pieces": [
+    {
+      "piece": "GPT Researcher",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://gptr.dev",
+    "repo": "https://github.com/assafelovic/gpt-researcher"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-19. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v3.8.1",
+    "released": "2026-12-16",
+    "source": "https://github.com/assafelovic/gpt-researcher/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/assafelovic/gpt-researcher",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "is the first open deep research agent designed for both web and local",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/assafelovic/gpt-researcher",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "agent designed for both web and local research on any given task",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/assafelovic/gpt-researcher/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

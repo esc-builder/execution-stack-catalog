@@ -1,0 +1,66 @@
+{
+  "format_version": "0.1",
+  "id": "nimble-web",
+  "name": "Nimble",
+  "kind": "service",
+  "layers": [
+    "web-search",
+    "source-capture",
+    "skills-mcp"
+  ],
+  "does": "Hosted web search, page extraction and crawling for agents, by API or MCP.",
+  "pieces": [
+    {
+      "piece": "Nimble",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Nimble service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://www.nimbleway.com/",
+    "docs": "https://docs.nimbleway.com/home"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.nimbleway.com/home",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "AI Agents search the live web to retrieve precise information",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.nimbleway.com/home",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "Agents that turn any website into structured knowledge for AI",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.nimbleway.com/home",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-docs",
+        "marker": "MCP Server",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

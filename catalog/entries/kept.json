@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "kept",
+  "name": "Kept",
+  "kind": "product",
+  "layers": [
+    "notes"
+  ],
+  "does": "Simple coloured notes for web, iPhone and Android, offline first, with optional sync to your own server.",
+  "pieces": [
+    {
+      "piece": "Kept",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://keepitkept.xyz/",
+    "repo": "https://github.com/ericerkz/kept"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.9.12",
+    "released": "2026-12-22",
+    "source": "https://github.com/ericerkz/kept/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/ericerkz/kept",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Fast, colourful, offline-first, and designed to stay simple",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ericerkz/kept/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:26 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

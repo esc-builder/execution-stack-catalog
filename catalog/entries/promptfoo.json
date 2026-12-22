@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "promptfoo",
+  "name": "Promptfoo",
+  "kind": "product",
+  "layers": [
+    "evaluation"
+  ],
+  "does": "Command line and library for testing prompts and agents and attacking them on purpose.",
+  "pieces": [
+    {
+      "piece": "Promptfoo",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://promptfoo.dev",
+    "repo": "https://github.com/promptfoo/promptfoo"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "0.128.0",
+    "released": "2026-12-13",
+    "source": "https://github.com/promptfoo/promptfoo/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/promptfoo/promptfoo",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "promptfoo is a CLI and library for evaluating and red-teaming LLM-based apps",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/promptfoo/promptfoo/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted, free of charge, to",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. The project says it is now part of OpenAI and stays MIT licensed.",
+  "checked": "2026-12-22"
+}

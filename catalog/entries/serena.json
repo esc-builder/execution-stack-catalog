@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "serena",
+  "name": "Serena",
+  "kind": "product",
+  "layers": [
+    "skills-mcp",
+    "context-delivery"
+  ],
+  "does": "MCP server that lets coding agents find and edit code by symbol instead of by text.",
+  "pieces": [
+    {
+      "piece": "Serena",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-3.0-or-later (application); MIT (SolidLSP library)",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://oraios.github.io/serena",
+    "repo": "https://github.com/oraios/serena"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.1.0",
+    "released": "2026-10-19",
+    "source": "https://github.com/oraios/serena/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/oraios/serena",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Serena provides essential semantic code retrieval, editing, refactoring and debugging tools",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/oraios/serena",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Serena provides essential semantic code retrieval, editing, refactoring and debugging tools that",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/oraios/serena/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "under GPL-3.0-or-later",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "wasabi",
+  "name": "Wasabi",
+  "kind": "provider",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Hosted object storage at a flat price per terabyte, with no charge for downloads.",
+  "pieces": [
+    {
+      "piece": "Wasabi",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Wasabi service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "usage",
+    "paid_from": "$7.99 per TB a month"
+  },
+  "links": {
+    "official": "https://wasabi.com/",
+    "pricing": "https://wasabi.com/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://wasabi.com/pricing",
+        "accessed": "2026-12-22 09:27 Pacific",
+        "type": "official-pricing",
+        "marker": "No fees for egress or API requests",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested.",
+  "checked": "2026-12-22"
+}

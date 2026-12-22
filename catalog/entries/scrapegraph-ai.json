@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "scrapegraph-ai",
+  "name": "ScrapeGraphAI",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Python library that uses a model to pull named fields out of web pages and local documents.",
+  "pieces": [
+    {
+      "piece": "ScrapeGraphAI",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://scrapegraphai.com",
+    "repo": "https://github.com/ScrapeGraphAI/Scrapegraph-ai"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-10-06. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.3.1",
+    "released": "2026-10-06",
+    "source": "https://github.com/ScrapeGraphAI/Scrapegraph-ai/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "ScrapeGraphAI is a web scraping python library that uses LLM and direct graph",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted, free of charge, to",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

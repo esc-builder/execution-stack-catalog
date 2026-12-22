@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "rclone",
+  "name": "rclone",
+  "kind": "product",
+  "layers": [
+    "backup"
+  ],
+  "does": "Command-line program that copies and syncs files to and from many cloud storage services.",
+  "pieces": [
+    {
+      "piece": "rclone",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://rclone.org",
+    "repo": "https://github.com/rclone/rclone"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.76.1",
+    "released": "2026-12-09",
+    "source": "https://github.com/rclone/rclone/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/rclone/rclone",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Rclone (\"rsync for cloud storage\") is a command-line program to sync files and",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/rclone/rclone/blob/HEAD/COPYING",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted, free of charge, to",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

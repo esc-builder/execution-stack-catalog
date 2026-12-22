@@ -1,0 +1,69 @@
+{
+  "format_version": "0.1",
+  "id": "freefall-skydive-client",
+  "name": "Freefall (Skydive client)",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "voice"
+  ],
+  "does": "Unofficial open-source client for OpenAI Skydive on Linux, Windows and Android.",
+  "pieces": [
+    {
+      "piece": "Freefall (Skydive client)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://colonelpanic8.github.io/freefall/",
+    "repo": "https://github.com/colonelpanic8/freefall"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.15.0",
+    "released": "2026-12-22",
+    "source": "https://github.com/colonelpanic8/freefall/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/colonelpanic8/freefall",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Native Linux, Windows, and Android client for OpenAI Skydive",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/colonelpanic8/freefall",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Skydive a question by voice or text and see the answer drawn",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/colonelpanic8/freefall/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

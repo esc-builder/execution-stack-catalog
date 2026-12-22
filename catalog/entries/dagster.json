@@ -1,0 +1,68 @@
+{
+  "format_version": "0.1",
+  "id": "dagster",
+  "name": "Dagster",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Orchestrator for data work that tracks each data asset it produces.",
+  "pieces": [
+    {
+      "piece": "Dagster",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://dagster.io",
+    "repo": "https://github.com/dagster-io/dagster"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "1.13.35",
+    "released": "2026-12-18",
+    "source": "https://github.com/dagster-io/dagster/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/dagster-io/dagster",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Dagster is a cloud-native data pipeline orchestrator for the whole development lifecycle, with",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/dagster-io/dagster/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

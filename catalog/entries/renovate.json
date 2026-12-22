@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "renovate",
+  "name": "Renovate",
+  "kind": "product",
+  "layers": [
+    "monitoring"
+  ],
+  "does": "Finds outdated dependencies in a repository and opens update requests.",
+  "pieces": [
+    {
+      "piece": "Renovate",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://mend.io/renovate",
+    "repo": "https://github.com/renovatebot/renovate"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "45.49.0",
+    "released": "2026-12-22",
+    "source": "https://github.com/renovatebot/renovate/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/renovatebot/renovate",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "Renovate is an automated dependency update tool",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/renovatebot/renovate/blob/HEAD/license",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

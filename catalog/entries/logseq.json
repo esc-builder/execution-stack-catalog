@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "logseq",
+  "name": "Logseq",
+  "kind": "product",
+  "layers": [
+    "notes"
+  ],
+  "does": "Open-source outliner and personal knowledge base.",
+  "pieces": [
+    {
+      "piece": "Logseq",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://logseq.com",
+    "repo": "https://github.com/logseq/logseq"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "2.0.4",
+    "released": "2026-12-04",
+    "source": "https://github.com/logseq/logseq/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/logseq/logseq",
+        "accessed": "2026-12-22 09:23 Pacific",
+        "type": "official-repo",
+        "marker": "A privacy-first, open-source platform for knowledge management and collaboration",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/logseq/logseq/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:25 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
