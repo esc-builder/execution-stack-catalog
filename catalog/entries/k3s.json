@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "k3s",
+  "name": "K3s",
+  "kind": "product",
+  "layers": [
+    "container-runtime"
+  ],
+  "does": "Small Kubernetes in one program, for running containers on one or more machines.",
+  "pieces": [
+    {
+      "piece": "K3s",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://k3s.io",
+    "repo": "https://github.com/k3s-io/k3s"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.37.4+k3s1",
+    "released": "2026-12-16",
+    "source": "https://github.com/k3s-io/k3s/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/k3s-io/k3s",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "K3s is a fully conformant production-ready Kubernetes distribution",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/k3s-io/k3s/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

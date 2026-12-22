@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "mariadb",
+  "name": "MariaDB Server",
+  "kind": "product",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Open-source SQL database that grew out of MySQL.",
+  "pieces": [
+    {
+      "piece": "MariaDB Server",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://mariadb.org",
+    "repo": "https://github.com/MariaDB/server"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "mariadb-13.1.2",
+    "released": "2026-11-21",
+    "source": "https://github.com/MariaDB/server/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/MariaDB/server",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "MariaDB Server is one of the most widely deployed open source relational",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/MariaDB/server/blob/HEAD/COPYING",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "GNU GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

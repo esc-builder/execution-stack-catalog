@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "node-exporter",
+  "name": "Prometheus Node Exporter",
+  "kind": "product",
+  "layers": [
+    "monitoring"
+  ],
+  "does": "Publishes a machine's processor, memory and disk figures for Prometheus to collect.",
+  "pieces": [
+    {
+      "piece": "Prometheus Node Exporter",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://prometheus.io/",
+    "repo": "https://github.com/prometheus/node_exporter"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-19. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.13.1",
+    "released": "2026-11-19",
+    "source": "https://github.com/prometheus/node_exporter/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/prometheus/node_exporter",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Prometheus exporter for hardware and OS metrics",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/prometheus/node_exporter/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

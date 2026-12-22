@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "moshi",
+  "name": "Moshi",
+  "kind": "library",
+  "layers": [
+    "voice"
+  ],
+  "does": "Open speech model and program that listens and talks at the same time.",
+  "pieces": [
+    {
+      "piece": "Moshi",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT or Apache-2.0 (code); separate licence for model weights",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/kyutai-labs/moshi",
+    "repo": "https://github.com/kyutai-labs/moshi"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-09-09. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "rustymimi-0.2.2",
+    "released": "2024-09-22",
+    "source": "https://github.com/kyutai-labs/moshi/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/kyutai-labs/moshi",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "a speech-text foundation model for real time dialogue",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/kyutai-labs/moshi/blob/HEAD/LICENSE-MIT",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted, free of charge, to",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. The model weights have their own licence.",
+  "checked": "2026-12-22"
+}

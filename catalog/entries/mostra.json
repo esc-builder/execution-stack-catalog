@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "mostra",
+  "name": "Mostra",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Lets an agent show you a page with questions or a draft and get your answer back.",
+  "pieces": [
+    {
+      "piece": "Mostra",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://mostradev.com",
+    "repo": "https://github.com/mostra-dev/mostra"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.0.3",
+    "released": "2026-12-11",
+    "source": "https://github.com/mostra-dev/mostra/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/mostra-dev/mostra",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Your AI agent shows you pages instead of walls of text",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/mostra-dev/mostra/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. It collects answers; it does not stop an agent from acting, so the approvals layer is left out. Not an MCP gateway: the MCP server is one of several ways an agent reaches it.",
+  "checked": "2026-12-22"
+}

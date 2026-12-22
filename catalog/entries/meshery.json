@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "meshery",
+  "name": "Meshery",
+  "kind": "product",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Designs, deploys and manages Kubernetes and cloud infrastructure from one place.",
+  "pieces": [
+    {
+      "piece": "Meshery",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://meshery.io",
+    "repo": "https://github.com/meshery/meshery"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.0.88",
+    "released": "2026-12-15",
+    "source": "https://github.com/meshery/meshery/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/meshery/meshery",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "cloud native manager that enables the design and management of all Kubernetes-based infrastructure",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/meshery/meshery/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Meant for Kubernetes and cloud teams.",
+  "checked": "2026-12-22"
+}

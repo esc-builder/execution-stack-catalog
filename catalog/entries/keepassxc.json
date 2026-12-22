@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "keepassxc",
+  "name": "KeePassXC",
+  "kind": "product",
+  "layers": [
+    "credentials"
+  ],
+  "does": "Password manager that keeps everything in one encrypted file on your computer.",
+  "pieces": [
+    {
+      "piece": "KeePassXC",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-2.0 or GPL-3.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://keepassxc.org/",
+    "repo": "https://github.com/keepassxreboot/keepassxc"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-21. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "2.8.0",
+    "released": "2026-10-21",
+    "source": "https://github.com/keepassxreboot/keepassxc/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/keepassxreboot/keepassxc",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "such as usernames, passwords, URLs, attachments, and notes in an offline, encrypted file",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/keepassxreboot/keepassxc/blob/HEAD/COPYING",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "the GNU General Public License as published by",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

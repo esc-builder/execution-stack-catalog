@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "openwakeword",
+  "name": "openWakeWord",
+  "kind": "library",
+  "layers": [
+    "voice"
+  ],
+  "does": "Listens for a chosen wake word on your own machine.",
+  "pieces": [
+    {
+      "piece": "openWakeWord",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/dscripka/openWakeWord",
+    "repo": "https://github.com/dscripka/openWakeWord"
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Last push to the repository 2025-12-30. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.6.0",
+    "released": "2024-02-11",
+    "source": "https://github.com/dscripka/openWakeWord/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/dscripka/openWakeWord",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "open-source wakeword library that can be used to create voice-enabled applications",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/dscripka/openWakeWord/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

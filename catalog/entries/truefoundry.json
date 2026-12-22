@@ -1,0 +1,66 @@
+{
+  "format_version": "0.1",
+  "id": "truefoundry",
+  "name": "TrueFoundry",
+  "kind": "product",
+  "layers": [
+    "model-routing",
+    "skills-mcp",
+    "hosting"
+  ],
+  "does": "Company platform with one gateway for models, MCP servers and agents, and a way to deploy models.",
+  "pieces": [
+    {
+      "piece": "TrueFoundry",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "TrueFoundry service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Prices not checked here."
+  },
+  "links": {
+    "official": "https://www.truefoundry.com/",
+    "docs": "https://www.truefoundry.com/docs/platform/overview"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted or closed product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://www.truefoundry.com/docs/platform/overview",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "provides a single interface to access all the LLMs and AI models",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://www.truefoundry.com/docs/platform/overview",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "Access all MCP servers securely through a single gateway",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://www.truefoundry.com/docs/platform/overview",
+        "accessed": "2026-12-22 10:05 Pacific",
+        "type": "official-docs",
+        "marker": "platform for building, deploying and monitoring AI applications",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the maker's own pages. Not signed up for, installed or tested. Made for organisations.",
+  "checked": "2026-12-22"
+}

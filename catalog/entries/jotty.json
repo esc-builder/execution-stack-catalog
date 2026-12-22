@@ -4,8 +4,7 @@
   "name": "jotty",
   "kind": "product",
   "layers": [
-    "notes",
-    "task-graph"
+    "notes"
   ],
   "does": "Self-hosted notes and checklists kept as files.",
   "pieces": [
@@ -60,6 +59,6 @@
       }
     ]
   },
-  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "notes": "Facts from the project's own pages. Not installed or tested. The task-graph layer is left out: its page shows no link that says one task blocks another.",
   "checked": "2026-12-22"
 }

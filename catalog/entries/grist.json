@@ -1,0 +1,68 @@
+{
+  "format_version": "0.1",
+  "id": "grist",
+  "name": "Grist",
+  "kind": "product",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Spreadsheet that works like a database, self-hosted or in the maker's cloud.",
+  "pieces": [
+    {
+      "piece": "Grist",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself under its licence. The maker's hosted plan has its own prices, not checked here."
+  },
+  "links": {
+    "official": "https://www.getgrist.com",
+    "repo": "https://github.com/gristlabs/grist-core"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.7.23",
+    "released": "2026-11-28",
+    "source": "https://github.com/gristlabs/grist-core/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/gristlabs/grist-core",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Grist is a modern relational spreadsheet",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/gristlabs/grist-core/blob/HEAD/LICENSE.txt",
+        "accessed": "2026-12-22 09:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
