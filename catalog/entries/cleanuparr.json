@@ -38,7 +38,7 @@
   "links": {
     "official": "https://cleanuparr.github.io/Cleanuparr/",
     "repo": "https://github.com/Cleanuparr/Cleanuparr",
-    "docs": "https://cleanuparr.github.io/Cleanuparr/docs/how_it_works/"
+    "docs": "https://cleanuparr.github.io/docs/how_it_works/"
   },
   "relations": {
     "connects_to": [
@@ -68,8 +68,8 @@
         "read": "excerpt-only"
       },
       {
-        "url": "https://cleanuparr.github.io/Cleanuparr/docs/how_it_works/",
-        "accessed": "2026-12-16 12:26 Pacific",
+        "url": "https://cleanuparr.github.io/docs/how_it_works/",
+        "accessed": "2026-12-22 13:26 Pacific",
         "type": "official-docs",
         "marker": "Process all items in the *arr queue",
         "read": "excerpt-only"
