@@ -3,6 +3,7 @@
 ## Catalog: credential brokers for agents
 
 - Five new fact-only entries for tools that keep an API key away from the agent that uses it: `aegis-credential-proxy`, `agentcordon`, `keys-on-the-wire`, `tremelay` and `agent-iap`. All are young. None is installed, tested or recommended.
+- One more, `agentvalet`: the client side is open source, but the vault, rules and audit store run at the maker.
 - `cloudflare-mcp-portals` and `composio` also get the `credentials` layer, each with an official page. The portals entry now says that a portal needs an active domain on Cloudflare.
 - `infisical` notes its Agent Vault feature and the status of the older open-source repository.
 
