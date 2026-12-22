@@ -1,0 +1,86 @@
+{
+  "format_version": "0.3",
+  "id": "qullamaggie-setups",
+  "name": "Qullamaggie Setups Scanner",
+  "kind": "product",
+  "layers": [
+    "trading-rules",
+    "trading-analytics",
+    "trading-charting",
+    "trading-market-data",
+    "trading-interface"
+  ],
+  "does": "Python equities setup scanner produces CSV and HTML dashboard; separate Pine indicator displays matching chart criteria.",
+  "pieces": [
+    {
+      "piece": "Python scanner",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Local Python scanner"
+        }
+      ]
+    },
+    {
+      "piece": "Pine indicator",
+      "modes": [
+        {
+          "mode": "vendor-app",
+          "notes": "Runs on TradingView"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD 02d661d00d925b2cb358239ee7a9be4be6e5f080, reported commit date 2026-08-07; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/axidzz/Qullamaggie-Setups",
+    "repo": "https://github.com/axidzz/Qullamaggie-Setups"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/axidzz/Qullamaggie-Setups/blob/02d661d00d925b2cb358239ee7a9be4be6e5f080/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "A two-stage momentum screening system",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/axidzz/Qullamaggie-Setups/blob/02d661d00d925b2cb358239ee7a9be4be6e5f080/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Stage 2 — TradingView Pine Script indicator",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/axidzz/Qullamaggie-Setups/blob/02d661d00d925b2cb358239ee7a9be4be6e5f080/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "automatic fallback to",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/axidzz/Qullamaggie-Setups/blob/02d661d00d925b2cb358239ee7a9be4be6e5f080/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Example methodology, not efficacy evidence. Data-provider rights and coverage separate. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
