@@ -1,5 +1,10 @@
 # Changelog
 
+## Catalog: twelve more tools for testing, scanning and skills
+
+- 12 new fact-only entries found when every project named in earlier notes was checked one by one: `strix`, `shannon`, `docker-bench-security`, `longmemeval`, `windows-agent-arena`, `langchain`, `wsl`, `restic-exporter`, `sentry-skills`, `claude-for-legal`, `trailofbits-claude-code-config` and `context-harness-parallax`. Each has a phrase from the maker's page. None is installed, tested or recommended.
+- `strix` and `shannon` run real attacks. Their entries say to use them only on systems you own.
+
 ## Catalog: tools named without a link, and Chroma Cloud
 
 - 44 new fact-only entries for tools that earlier notes named without a web address: self-hosted apps, speech tools, hosted sandboxes, scanners and more. Same rule as before: a phrase from the maker's page for each layer. None is installed, tested or recommended.

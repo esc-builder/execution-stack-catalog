@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "strix",
+  "name": "Strix",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "AI agents that attack your own app in a test and report the holes they could really use.",
+  "pieces": [
+    {
+      "piece": "Strix",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/usestrix/strix",
+    "repo": "https://github.com/usestrix/strix"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.8.1",
+    "released": "2026-12-11",
+    "source": "https://github.com/usestrix/strix/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/usestrix/strix",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "autonomous AI penetration testing agents that act just like real hackers",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/usestrix/strix/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Run it only against systems you own or may test.",
+  "checked": "2026-12-22"
+}

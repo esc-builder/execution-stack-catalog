@@ -1,0 +1,59 @@
+{
+  "format_version": "0.1",
+  "id": "langchain",
+  "name": "LangChain",
+  "kind": "library",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Code framework for building agents and other apps on language models.",
+  "pieces": [
+    {
+      "piece": "LangChain",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/langchain-ai/langchain",
+    "repo": "https://github.com/langchain-ai/langchain"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/langchain-ai/langchain",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "LangChain is a framework for building agents and LLM-powered applications",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/langchain-ai/langchain/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "Permission is hereby granted",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. A code library, not a ready-made app. LangGraph is listed separately.",
+  "checked": "2026-12-22"
+}

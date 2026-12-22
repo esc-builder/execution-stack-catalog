@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "docker-bench-security",
+  "name": "Docker Bench for Security",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "Script that checks a Docker computer against a public list of safe settings.",
+  "pieces": [
+    {
+      "piece": "Docker Bench for Security",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/docker/docker-bench-security",
+    "repo": "https://github.com/docker/docker-bench-security"
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Last push to the repository 2026-06-04. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.6.1",
+    "released": "2023-12-20",
+    "source": "https://github.com/docker/docker-bench-security/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/docker/docker-bench-security",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "checks for dozens of common best-practices around deploying Docker containers in production",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/docker/docker-bench-security/blob/HEAD/LICENSE.md",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. The last release is from 2023; the benchmark version it follows is named on its page.",
+  "checked": "2026-12-22"
+}

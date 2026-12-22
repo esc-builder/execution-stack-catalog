@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "claude-for-legal",
+  "name": "Claude for Legal plugins",
+  "kind": "library",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Plugins with skills and connectors for legal work. Every output is a draft for a lawyer to review.",
+  "pieces": [
+    {
+      "piece": "Claude for Legal plugins",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/anthropics/claude-for-legal",
+    "repo": "https://github.com/anthropics/claude-for-legal"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-12-16. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/anthropics/claude-for-legal",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "Reference agents, skills, and data connectors for the legal workflows we see most",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/anthropics/claude-for-legal/blob/HEAD/LICENSE",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Not legal advice, as its own page says.",
+  "checked": "2026-12-22"
+}

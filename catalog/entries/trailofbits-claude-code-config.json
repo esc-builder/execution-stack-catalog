@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "trailofbits-claude-code-config",
+  "name": "Trail of Bits Claude Code config",
+  "kind": "template",
+  "layers": [
+    "context-delivery",
+    "coding-agent"
+  ],
+  "does": "Example settings, rules and hooks for Claude Code from a security company.",
+  "pieces": [
+    {
+      "piece": "Trail of Bits Claude Code config",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Not stated",
+    "class": "unknown"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/trailofbits/claude-code-config",
+    "repo": "https://github.com/trailofbits/claude-code-config"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last push to the repository 2026-08-24. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/trailofbits/claude-code-config",
+        "accessed": "2026-12-22 09:58 Pacific",
+        "type": "official-repo",
+        "marker": "Opinionated defaults, documentation, and workflows for Claude Code at Trail of Bits",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. No licence file was found, so do not copy it into your own project without asking.",
+  "checked": "2026-12-22"
+}
