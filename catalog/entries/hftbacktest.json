@@ -4,7 +4,9 @@
   "name": "hftbacktest",
   "kind": "library",
   "layers": [
-    "trading-backtest"
+    "trading-backtest",
+    "trading-market-data",
+    "trading-broker-gateway"
   ],
   "does": "L2/L3 replay backtests; Rust live bot for Binance Futures and Bybit.",
   "pieces": [
@@ -40,16 +42,31 @@
     "official": "https://github.com/nkaz001/hftbacktest"
   },
   "evidence": {
-    "grade": "prior-report",
+    "grade": "repo-read",
     "sources": [
       {
         "url": "https://github.com/nkaz001/hftbacktest",
         "accessed": "2026-10-26 00:00 Pacific",
         "type": "prior-report",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/nkaz001/hftbacktest/blob/5f3ec40b2afb764e0fea112f941ed85523ef4e88/README.rst",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Full order book reconstruction based on Level-2",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/nkaz001/hftbacktest/blob/5f3ec40b2afb764e0fea112f941ed85523ef4e88/README.rst",
+        "accessed": "2026-12-22 15:14 Pacific",
+        "type": "official-repo",
+        "marker": "Deployment of a live trading bot for quick prototyping and testing",
+        "read": "full"
       }
     ]
   },
-  "notes": "Market making and HFT research with tick data. Trade-off: Needs tick data; steep learning curve. Version: 2.4.4 (Dec 2025) Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.",
-  "checked": "2026-12-05"
+  "notes": "Market making and HFT research with tick data. Trade-off: Needs tick data; steep learning curve. Version: 2.4.4 (Dec 2025) Source time of day not recorded; date from the Trading Stack registry. Trading facts (acts_on_accounts, deterministic, llm_role, feed, asset_classes) are from the Trading Stack registry (checked 26 Oct 2026); not re-verified in ESC.\n2026-12-22: Rust-only Binance Futures/Bybit live path documented alongside historical orderbook replay; no account or live execution test.",
+  "checked": "2026-12-22",
+  "acts_on_accounts": true
 }
