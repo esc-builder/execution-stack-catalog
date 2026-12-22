@@ -2,7 +2,7 @@
 
 ## Checks: a monthly freshness report
 
-- New `tools/freshness/` and the workflow `catalog freshness`. Once a month they run [hecat](https://github.com/nodiscc/hecat) on the catalog and report projects that were archived, moved or removed, and pages that no longer open. The report changes no entry. In a trial with four planted cases it named all four and raised no false alarm.
+- New `tools/freshness/` and the workflow `catalog freshness`. Once a month they run [hecat](https://github.com/nodiscc/hecat) on the catalog and report projects that were archived, moved or removed, and pages that no longer open. The report changes no entry. In a trial with four planted cases it named all four and raised no false alarm. The first real run missed 75 projects, because a few organizations refuse requests from GitHub's shared machines; those are now asked for one by one.
 
 ## Catalog: seven links that no longer opened
 
