@@ -1,0 +1,71 @@
+{
+  "format_version": "0.1",
+  "id": "keys-on-the-wire",
+  "name": "Keys on the Wire",
+  "kind": "product",
+  "layers": [
+    "credentials",
+    "skills-mcp"
+  ],
+  "does": "Loopback HTTPS proxy that swaps a placeholder for the real key from the user's own vault as the request leaves, limited to set methods and paths.",
+  "pieces": [
+    {
+      "piece": "Keys on the Wire",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Python package; install steps read are for Linux and macOS, with a Docker guide."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source",
+    "notes": "As shown on the repository page; dependencies were not checked."
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "No charge stated for the software. The services it reaches have their own prices."
+  },
+  "links": {
+    "official": "https://github.com/inflightsec/keys-on-the-wire"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Repository created 2026-05-29; 8 releases and 36 stars when read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/inflightsec/keys-on-the-wire",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "Your AI agent never holds your API keys. It sends a placeholder",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/inflightsec/keys-on-the-wire",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "It stops theft, not misuse.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/inflightsec/keys-on-the-wire",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "Broker MCP servers.",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: it can take the standing key out of an MCP server's settings and route that server through the proxy. Approvals left out: no person is asked. The install steps read cover Linux, macOS and Docker; Windows was not named. Nothing here was installed or tested. The safety claims are the maker's own.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "Real keys stay in the user's vault and are fetched for each request; an audit log is kept locally.",
+    "self_hostable": true
+  }
+}

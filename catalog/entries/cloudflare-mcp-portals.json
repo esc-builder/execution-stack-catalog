@@ -4,7 +4,8 @@
   "name": "Cloudflare MCP server portals",
   "kind": "service",
   "layers": [
-    "skills-mcp"
+    "skills-mcp",
+    "credentials"
   ],
   "does": "Managed Access portal proxies multiple upstream MCP servers, controls exposed tools and prompts, and supports per-user or shared administrator upstream authorization. Portal login is separate from upstream authorization.",
   "pieces": [
@@ -89,11 +90,32 @@
         "type": "official-docs",
         "marker": "The portal retains authentication, server selection, and upstream OAuth state",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-docs",
+        "marker": "attaches the appropriate credentials, and proxies the request",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-docs",
+        "marker": "An [active domain on Cloudflare]",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://developers.cloudflare.com/cloudflare-one/access-controls/ai-controls/mcp-portals/",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-docs",
+        "marker": "using the stored refresh token before connecting",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "New second-pass source sections confirm all tools/prompts exposed by default; default_disabled allowlist can hide all until explicitly enabled. API servers array replaces entire mapping, omitted mapping fields reset to defaults. Require user auth default enabled; disabled means shared administrator credential. Manual credentials require per-user OAuth; DCR sync uses admin credential roughly every two hours. Independent MFA, purpose justification, temporary authentication and approver request are not enforced for upstream servers authorized through a portal; documented policy selectors still apply. Portal sign-out revokes portal grants and deletes associated upstream OAuth state; upstream token revocation not established. Machine service-token sessions require matching policies and cannot provide per-user upstream OAuth. Upstream calls time out after 60 seconds per excerpt. Earlier protocol claims remain inherited. Portal complete text, pricing, service terms, retention and installed compatibility unverified. Freshly discovered tools/prompts are automatically enabled under default mappings; opted-in default_disabled mappings keep them hidden until enabled. This is a documented change-management hazard, not measured exposure. Legacy session inactivity expiry is 24 hours; stateless authorization grant state persists. Live permission changes, complete audit event coverage and backup/export remain unverified.",
-  "checked": "2026-11-24",
+  "notes": "New second-pass source sections confirm all tools/prompts exposed by default; default_disabled allowlist can hide all until explicitly enabled. API servers array replaces entire mapping, omitted mapping fields reset to defaults. Require user auth default enabled; disabled means shared administrator credential. Manual credentials require per-user OAuth; DCR sync uses admin credential roughly every two hours. Independent MFA, purpose justification, temporary authentication and approver request are not enforced for upstream servers authorized through a portal; documented policy selectors still apply. Portal sign-out revokes portal grants and deletes associated upstream OAuth state; upstream token revocation not established. Machine service-token sessions require matching policies and cannot provide per-user upstream OAuth. Upstream calls time out after 60 seconds per excerpt. Earlier protocol claims remain inherited. Portal complete text, pricing, service terms, retention and installed compatibility unverified. Freshly discovered tools/prompts are automatically enabled under default mappings; opted-in default_disabled mappings keep them hidden until enabled. This is a documented change-management hazard, not measured exposure. Legacy session inactivity expiry is 24 hours; stateless authorization grant state persists. Live permission changes, complete audit event coverage and backup/export remain unverified.\n\n2026-12-22: needs an active domain on Cloudflare for the portal address; a workers.dev address is not enough for the portal itself. Also tagged credentials: it stores each upstream server's sign-in, refreshes it and attaches it to calls.",
+  "checked": "2026-12-22",
   "custom_work_left": {
     "level": "significant",
     "what": "Default exposure of all upstream tools/prompts must be narrowed when least privilege is required. Per-user upstream authentication is default; disabling it delegates administrator credential. Independent MFA, purpose justification and temporary authentication approval are not enforced for upstream servers authorized through a portal. Use separate app/operation-level owner approval and upstream auth checks; portal policy does not protect direct upstream routes."

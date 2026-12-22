@@ -1,0 +1,78 @@
+{
+  "format_version": "0.1",
+  "id": "agentcordon",
+  "name": "AgentCordon",
+  "kind": "product",
+  "layers": [
+    "credentials",
+    "skills-mcp"
+  ],
+  "does": "Self-hosted broker: an agent asks for an API call by key name, a Cedar rule set decides, and the broker adds the key, makes the call and returns the answer with the key removed.",
+  "pieces": [
+    {
+      "piece": "AgentCordon",
+      "holds_data": true,
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Server as a container; broker and command line for Linux, macOS and Windows."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0-only",
+    "class": "osi-open-source",
+    "notes": "As shown on the repository page; dependencies were not checked."
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "No charge stated for the software. The services it reaches have their own prices."
+  },
+  "links": {
+    "official": "https://github.com/agentcordon/agentcordon"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Repository created 2026-03-26; 12 releases and 18 stars when read."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/agentcordon/agentcordon",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "AgentCordon is a self-hosted credential broker for AI agents.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/agentcordon/agentcordon",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "Status: pre-1.0, under active development.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/agentcordon/agentcordon",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "It also registers the CLI as an MCP server",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/agentcordon/agentcordon",
+        "accessed": "2026-12-22 00:14 Pacific",
+        "type": "official-repo",
+        "marker": "x86_64-pc-windows-msvc",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "skills-mcp: its command line registers itself as an MCP server with the agents it finds. Approvals left out: its rules allow or refuse, and the page read names no person who is asked. It needs a server, a broker on each machine and a command line, upgraded together. Nothing here was installed or tested. The safety claims are the maker's own.",
+  "checked": "2026-12-22",
+  "privacy": {
+    "data_location": "Keys sit encrypted in the server's SQLite store; the broker gets one key at a time for one call.",
+    "self_hostable": true
+  }
+}
