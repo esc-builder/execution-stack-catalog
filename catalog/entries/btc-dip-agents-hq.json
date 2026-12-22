@@ -1,0 +1,87 @@
+{
+  "format_version": "0.3",
+  "id": "btc-dip-agents-hq",
+  "name": "BTC Dip Agents HQ",
+  "kind": "product",
+  "layers": [
+    "trading-signal-record",
+    "trading-research-agents",
+    "workflow-automation",
+    "trading-interface",
+    "agent-workspace",
+    "task-graph",
+    "trading-market-data",
+    "approvals"
+  ],
+  "does": "Backend-first agent platform validates Bitcoin signals and records reviewable trade plans, job schedules, artifacts and operator review.",
+  "pieces": [
+    {
+      "piece": "BTC Dip Agents HQ",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "FastAPI backend and Next.js web app; local WSL/Linux documented"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Unknown",
+    "class": "unknown",
+    "notes": "License not verified at pinned revision; no reuse rights inferred."
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Current prices, provider fees and entitlements not qualified."
+  },
+  "maturity": {
+    "project_status": "quiet",
+    "basis": "Upstream HEAD 23848d64ca5d63b21daaeb4305b63a050df70b4e, reported commit date 2026-04-12; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/gabriel-chiappa/btc-dip-agents-hq",
+    "repo": "https://github.com/gabriel-chiappa/btc-dip-agents-hq"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/gabriel-chiappa/btc-dip-agents-hq/blob/23848d64ca5d63b21daaeb4305b63a050df70b4e/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "trade-plan journaling instead of silent execution",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/gabriel-chiappa/btc-dip-agents-hq/blob/23848d64ca5d63b21daaeb4305b63a050df70b4e/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "auditable agent/task/schedule/job records",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/gabriel-chiappa/btc-dip-agents-hq/blob/23848d64ca5d63b21daaeb4305b63a050df70b4e/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "the web UI is an operator",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/gabriel-chiappa/btc-dip-agents-hq/blob/23848d64ca5d63b21daaeb4305b63a050df70b4e/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "normalized BTC market data access (currently Coinbase-backed)",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/gabriel-chiappa/btc-dip-agents-hq/blob/23848d64ca5d63b21daaeb4305b63a050df70b4e/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "DANGEROUS_ACTION_MODE=approval_required",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Source present without verified license; trade-plan journal is not demonstrated actual-fill/import journal. No autonomous order execution claimed. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
