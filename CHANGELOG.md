@@ -1,5 +1,9 @@
 # Changelog
 
+## Checks: a monthly freshness report
+
+- New `tools/freshness/` and the workflow `catalog freshness`. Once a month they run [hecat](https://github.com/nodiscc/hecat) on the catalog and report projects that were archived, moved or removed, and pages that no longer open. The report changes no entry. In a trial with four planted cases it named all four and raised no false alarm.
+
 ## Catalog: seven links that no longer opened
 
 - `amica`, `flowise`, `guardrails-ai`, `ui-tars-desktop` and `vibekit` now link to the repository, because the maker's own site did not open on 2026-12-22. `vibekit` also links its documentation, which still opens. `cleanuparr` links the new address of its documentation page. `iex-cloud`, a closed service, keeps its old link as a record and says that it no longer opens.
