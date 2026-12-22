@@ -1,0 +1,87 @@
+{
+  "format_version": "0.3",
+  "id": "tvagent",
+  "name": "TVAgent",
+  "kind": "product",
+  "layers": [
+    "chat-client",
+    "computer-control",
+    "trading-interface",
+    "trading-charting",
+    "trading-rules",
+    "trading-research-agents",
+    "trading-analytics",
+    "trading-backtest"
+  ],
+  "does": "Chrome extension adds an AI chat panel, reads chart state, changes indicators and Pine scripts, and reads strategy reports.",
+  "pieces": [
+    {
+      "piece": "TVAgent",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Unpacked local Chrome extension from release or source build"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "License for repository code, not external data."
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Source code available without a software fee; hosting, data and provider accounts may cost."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD bf5f172475129917b77f4f30ff5301723e68e22c, reported commit date 2026-09-28; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/RinatGumarov/TVAgent",
+    "repo": "https://github.com/RinatGumarov/TVAgent"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/RinatGumarov/TVAgent/blob/bf5f172475129917b77f4f30ff5301723e68e22c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Chrome extension that adds a",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/RinatGumarov/TVAgent/blob/bf5f172475129917b77f4f30ff5301723e68e22c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "get_strategy_report",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/RinatGumarov/TVAgent/blob/bf5f172475129917b77f4f30ff5301723e68e22c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "reads the backtest report",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/RinatGumarov/TVAgent/blob/bf5f172475129917b77f4f30ff5301723e68e22c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "change it",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/RinatGumarov/TVAgent/blob/bf5f172475129917b77f4f30ff5301723e68e22c/LICENSE",
+        "accessed": "2026-12-22 15:07 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Tool reads TradingView's strategy tester; no independent engine. In-page API compatibility, model and account rights separate. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
