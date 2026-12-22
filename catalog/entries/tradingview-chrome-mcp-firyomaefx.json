@@ -1,0 +1,96 @@
+{
+  "format_version": "0.3",
+  "id": "tradingview-chrome-mcp-firyomaefx",
+  "name": "TradingView Chrome MCP (firyomaefx)",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "skills-mcp",
+    "trading-charting",
+    "trading-rules",
+    "trading-backtest",
+    "trading-interface",
+    "trading-market-data",
+    "trading-analytics",
+    "approvals",
+    "workflow-automation"
+  ],
+  "does": "Local MCP browser adapter with Pine editing, automated repair, approval-gated writes, dashboard and edition-limited simulation.",
+  "pieces": [
+    {
+      "piece": "TradingView Chrome MCP (firyomaefx)",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Windows portable binary or source; Chrome required"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Unknown",
+    "class": "unknown",
+    "notes": "License not verified at pinned revision; no reuse rights inferred."
+  },
+  "cost": {
+    "model": "free-tier",
+    "limits": "Current prices, provider fees and entitlements not qualified."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Upstream HEAD d20f0acf7a2d888ef7fe9304178fae35c233c42c, reported commit date 2026-07-28; documentary only, no runtime test."
+  },
+  "links": {
+    "official": "https://github.com/firyomaefx/tradingview-chrome-mcp",
+    "repo": "https://github.com/firyomaefx/tradingview-chrome-mcp"
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/firyomaefx/tradingview-chrome-mcp/blob/d20f0acf7a2d888ef7fe9304178fae35c233c42c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Autonomous Pine Script repair loop",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/firyomaefx/tradingview-chrome-mcp/blob/d20f0acf7a2d888ef7fe9304178fae35c233c42c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Approval-gated writes",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/firyomaefx/tradingview-chrome-mcp/blob/d20f0acf7a2d888ef7fe9304178fae35c233c42c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Paper-trading backtests",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/firyomaefx/tradingview-chrome-mcp/blob/d20f0acf7a2d888ef7fe9304178fae35c233c42c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Optional sentiment/news module",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/firyomaefx/tradingview-chrome-mcp/blob/d20f0acf7a2d888ef7fe9304178fae35c233c42c/README.md",
+        "accessed": "2026-12-22 15:12 Pacific",
+        "type": "official-repo",
+        "marker": "Self-contained local dashboard",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/firyomaefx/tradingview-chrome-mcp/blob/d20f0acf7a2d888ef7fe9304178fae35c233c42c/FREE_VS_PRO.md",
+        "accessed": "2026-12-22 15:10 Pacific",
+        "type": "official-repo",
+        "marker": "**Operational sync is mandatory**",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "README claims MIT but license file unavailable. Mandatory operational sync in all editions; Pro+ strategy tester extraction and simulation. Binary and terms not verified. No live broker route. Layer facts are documented by the pinned README. Runtime qualification UNRUN; exact release availability distinct from HEAD.",
+  "checked": "2026-12-22"
+}
