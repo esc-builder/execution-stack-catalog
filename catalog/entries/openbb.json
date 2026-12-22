@@ -14,16 +14,7 @@
       "modes": [
         {
           "mode": "own-computer",
-          "notes": "Install: pip (no official image)"
-        }
-      ]
-    },
-    {
-      "piece": "Optional OpenBB MCP extension",
-      "modes": [
-        {
-          "mode": "own-computer",
-          "notes": "Local Streamable HTTP server; provider packages determine exposed routes."
+          "notes": "Install: pip (no official image). Optional openbb-mcp-server package exposes installed REST routes via local Streamable HTTP; provider packages determine exposed routes."
         }
       ]
     }
