@@ -1,0 +1,77 @@
+{
+  "format_version": "0.1",
+  "id": "gickup",
+  "name": "Gickup",
+  "kind": "product",
+  "layers": [
+    "backup"
+  ],
+  "does": "Copies Git repositories from one host to another host or to a local folder, on a schedule or by hand.",
+  "pieces": [
+    {
+      "piece": "Gickup program or container",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    },
+    {
+      "piece": "Copied repositories",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ],
+      "holds_data": true
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "You pay for the machine it runs on and for any storage you choose."
+  },
+  "links": {
+    "official": "https://gickup.dev/",
+    "repo": "https://github.com/cooperspencer/gickup"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v0.10.48 on 2026-12-15. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.10.48",
+    "released": "2026-12-15",
+    "source": "https://github.com/cooperspencer/gickup/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/cooperspencer/gickup",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Gickup is a tool that allows you to clone/mirror repositories from one host to another",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/cooperspencer/gickup/main/LICENSE",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "A plain mirror also copies a rewritten history; keep dated copies as well. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

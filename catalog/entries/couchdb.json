@@ -1,0 +1,74 @@
+{
+  "format_version": "0.1",
+  "id": "couchdb",
+  "name": "Apache CouchDB",
+  "kind": "product",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Document database reached over HTTP that can copy changes both ways between servers, including after time apart.",
+  "pieces": [
+    {
+      "piece": "CouchDB server",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ],
+      "holds_data": true
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "You pay for the machine it runs on and for any storage you choose."
+  },
+  "links": {
+    "official": "https://couchdb.apache.org/",
+    "repo": "https://github.com/apache/couchdb",
+    "docs": "https://docs.couchdb.org/"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release 3.5.4 on 2026-12-08. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "3.5.4",
+    "released": "2026-12-08",
+    "source": "https://github.com/apache/couchdb/tags"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.couchdb.org/en/stable/intro/",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-docs",
+        "marker": "CouchDB is a database that completely embraces the web",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/apache/couchdb/tags",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-release",
+        "marker": "3.5.4",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/apache/couchdb/blob/main/LICENSE",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "When two sides changed the same document, both versions are kept and the application has to look for the clash. Copying between servers is not a backup: a deletion is copied too. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

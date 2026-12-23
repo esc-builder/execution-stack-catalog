@@ -1,0 +1,78 @@
+{
+  "format_version": "0.1",
+  "id": "conductor",
+  "name": "Conductor",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Runs multi-step workflows and saves every finished step, so a crash resumes the run instead of starting over.",
+  "pieces": [
+    {
+      "piece": "Conductor server",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ],
+      "holds_data": true
+    },
+    {
+      "piece": "Workers you write",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "mixed",
+    "self_host_cost_note": "Free to run yourself; a hosted version is sold by Orkes (price not checked)."
+  },
+  "links": {
+    "official": "https://conductor-oss.org",
+    "repo": "https://github.com/conductor-oss/conductor",
+    "docs": "https://docs.conductor-oss.org/"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v3.34.12 on 2026-12-12. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v3.34.12",
+    "released": "2026-12-12",
+    "source": "https://github.com/conductor-oss/conductor/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/conductor-oss/conductor",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Open-source durable execution for workflows, microservices, and AI agents",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/conductor-oss/conductor/main/LICENSE",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "An independent Jepsen test of the related Orkes product, version 5.3.2, saw one task run on two workers at once and runs marked completed whose task never ran: https://jepsen.io/analyses/orkes-conductor-5.3.2 . Make every step safe to repeat. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

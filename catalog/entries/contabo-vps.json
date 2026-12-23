@@ -1,0 +1,51 @@
+{
+  "format_version": "0.1",
+  "id": "contabo-vps",
+  "name": "Contabo VPS",
+  "kind": "provider",
+  "layers": [
+    "hosting-provider"
+  ],
+  "does": "Rented virtual servers with much memory for the price.",
+  "pieces": [
+    {
+      "piece": "Virtual server",
+      "modes": [
+        {
+          "mode": "vps"
+        }
+      ],
+      "holds_data": true
+    }
+  ],
+  "license": {
+    "name": "Contabo service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "free_tier": "None found on the page read.",
+    "paid_from": "Cloud VPS 4 (4 vCPU, 8 GB RAM, 100 GB SSD): EUR 5.76 a month for the first 24 months, listed at EUR 6.40; read 2026-12-22."
+  },
+  "links": {
+    "official": "https://contabo.com/en-us/vps/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted service; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://contabo.com/en-us/vps/",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-pricing",
+        "marker": "€ / month",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "The low price is for the first 24 months. Terms, stock and moving off were not checked. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

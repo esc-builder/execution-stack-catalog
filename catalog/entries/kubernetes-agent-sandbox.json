@@ -4,7 +4,8 @@
   "name": "Kubernetes SIGs Agent Sandbox",
   "kind": "library",
   "layers": [
-    "container-runtime"
+    "container-runtime",
+    "sandbox"
   ],
   "does": "Kubernetes controller for isolated, stateful singleton agent workloads.",
   "pieces": [
@@ -42,6 +43,13 @@
         "type": "official-repo",
         "marker": "Agent Sandbox",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/kubernetes-sigs/agent-sandbox",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "agent-sandbox enables easy management of isolated, stateful, singleton workloads",
+        "read": "excerpt-only"
       }
     ]
   },
@@ -50,5 +58,5 @@
     "project_status": "active",
     "basis": "Release v1.0.12 published 2026-11-20."
   },
-  "notes": "Based on official-page excerpts read 2026-11-26."
+  "notes": "Based on official-page excerpts read 2026-11-26. Also in the sandbox layer: running agent work in isolation is its stated job. Only this layer was checked on 2026-12-22; the rest keeps its earlier date."
 }

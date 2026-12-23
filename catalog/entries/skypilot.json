@@ -1,0 +1,78 @@
+{
+  "format_version": "0.1",
+  "id": "skypilot",
+  "name": "SkyPilot",
+  "kind": "product",
+  "layers": [
+    "hosting"
+  ],
+  "does": "Runs jobs on many clouds, Kubernetes clusters or your own machines from one description, mainly for AI work.",
+  "pieces": [
+    {
+      "piece": "SkyPilot client and server",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    },
+    {
+      "piece": "Machines it starts or uses",
+      "modes": [
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ],
+      "holds_data": true
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "You pay the cloud for the machines it starts."
+  },
+  "links": {
+    "official": "https://skypilot.ai/",
+    "repo": "https://github.com/skypilot-org/skypilot",
+    "docs": "https://docs.skypilot.co/"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v0.15.0 on 2026-12-16. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.15.0",
+    "released": "2026-12-16",
+    "source": "https://github.com/skypilot-org/skypilot/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/skypilot-org/skypilot",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "SkyPilot is a system to run, manage, and scale AI workloads on any AI infrastructure",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/skypilot-org/skypilot/blob/master/LICENSE",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "It reaches your own machines over SSH, so they must accept a connection. Left out of the sandbox layer: the pages read do not offer it for running untrusted code. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
