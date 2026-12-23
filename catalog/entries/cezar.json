@@ -41,14 +41,14 @@
     "sources": [
       {
         "url": "https://github.com/open-mercato/cezar",
-        "accessed": "2026-12-22 21:00 Pacific",
+        "accessed": "2026-12-22 20:40 Pacific",
         "type": "official-repo",
         "marker": "cezar limits a parent to four children in flight",
         "read": "excerpt-only"
       },
       {
         "url": "https://github.com/open-mercato/cezar",
-        "accessed": "2026-12-22 21:00 Pacific",
+        "accessed": "2026-12-22 20:40 Pacific",
         "type": "official-repo",
         "marker": "No API key needed",
         "read": "excerpt-only"

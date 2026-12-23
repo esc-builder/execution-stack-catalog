@@ -42,21 +42,21 @@
     "sources": [
       {
         "url": "https://github.com/nanocodexyz/nanocode-ts",
-        "accessed": "2026-12-22 21:00 Pacific",
+        "accessed": "2026-12-22 20:40 Pacific",
         "type": "official-repo",
         "marker": "A shared task list for agents over any SQL host",
         "read": "excerpt-only"
       },
       {
         "url": "https://github.com/nanocodexyz/nanocode-ts",
-        "accessed": "2026-12-22 21:00 Pacific",
+        "accessed": "2026-12-22 20:40 Pacific",
         "type": "official-repo",
         "marker": "Each released commit has a tarball named after it",
         "read": "excerpt-only"
       },
       {
         "url": "https://github.com/nanocodexyz/nanocode-ts",
-        "accessed": "2026-12-22 21:00 Pacific",
+        "accessed": "2026-12-22 20:40 Pacific",
         "type": "official-repo",
         "marker": "so a message sent mid-run is never skipped",
         "read": "excerpt-only"
