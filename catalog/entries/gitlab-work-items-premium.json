@@ -1,0 +1,86 @@
+{
+  "format_version": "0.4",
+  "id": "gitlab-work-items-premium",
+  "name": "GitLab Premium / Ultimate work item dependencies",
+  "kind": "service",
+  "layers": [
+    "task-graph"
+  ],
+  "does": "Paid GitLab work item dependency relations, including blocking links and warnings on closing an item with open blockers.",
+  "pieces": [
+    {
+      "piece": "Work items",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        },
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GitLab subscription agreement",
+    "class": "service-terms",
+    "notes": "Scoped to paid hosted or self-managed subscription feature; not a claim that all GitLab code has one license."
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Premium or Ultimate required for blocking relationships. Exact current price not established."
+  },
+  "plan_required": "paid-plan",
+  "links": {
+    "official": "https://docs.gitlab.com/user/work_items/linked_items/",
+    "pricing": "https://about.gitlab.com/pricing/"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Documented features; release history not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.gitlab.com/user/work_items/linked_items/",
+        "marker": "Clearly identify work that blocks or is blocked by other items.",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.gitlab.com/user/work_items/linked_items/",
+        "marker": "Warnings appear when closing items that have open blockers.",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.gitlab.com/user/work_items/linked_items/",
+        "marker": "Tier: Premium, Ultimate",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://about.gitlab.com/terms/",
+        "marker": "CURRENT TERMS OF USE",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://about.gitlab.com/pricing/",
+        "marker": "Premium",
+        "type": "official-pricing",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Separate from GitLab.com Free. A warning or confirmation is not evidence of strict task enforcement; no purchase or deployment tested.",
+  "checked": "2026-12-22"
+}
