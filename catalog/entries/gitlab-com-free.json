@@ -6,7 +6,8 @@
   "layers": [
     "free-service",
     "backup",
-    "context-delivery"
+    "context-delivery",
+    "workflow-automation"
   ],
   "does": "Managed GitLab.com repository hosting and CI/CD with storage and compute allocations.",
   "pieces": [
@@ -102,9 +103,16 @@
         "type": "official-docs",
         "marker": "Migrate GitLab data by using file exports",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.gitlab.com/ci/",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-docs",
+        "marker": "Offering: GitLab.com",
+        "read": "excerpt-only"
       }
     ]
   },
   "checked": "2026-11-24",
-  "notes": "Proposed candidate; self-managed separate offering. Confirm aliases and ownership; storage figure excerpt-only."
+  "notes": "Proposed candidate; self-managed separate offering. Confirm aliases and ownership; storage figure excerpt-only. Also in the workflow layer: GitLab CI/CD runs jobs on commits and schedules, on the Free tier too. Only this layer was checked on 2026-12-22; the rest keeps its earlier date."
 }

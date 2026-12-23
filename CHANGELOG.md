@@ -1,5 +1,11 @@
 # Changelog
 
+## Catalog: hosting, remote jobs, backup and offline tools
+
+- Add Litestream, Duplicati and Gickup (backup); Apache CouchDB, PowerSync, Electric and cr-sqlite (databases that can work apart and join again); SkyPilot and Nomad (running work on several machines); Buildkite and Conductor (jobs and workflows); netcup VPS and Contabo VPS (rented servers).
+- Add a layer to five entries: `apps-script` (serverless), `gitlab-com-free` (workflow automation), `dockge` (hosting), `freestyle-vms` (hosting provider) and `kubernetes-agent-sandbox` (sandbox).
+- Facts come from the makers' own pages. None was installed or tested.
+
 ## Catalog: ten desktop assistants
 
 - Add Skyfall, Glidebridge, localdive, PROJECT OASIS, OpenSkydive (Mars-CRM-Agent), Open Source Skydive, OpenClicky, openSkydive (ThinkFlowLab), ShowMe and FriedLiver Code. Facts come from each project's own page and licence file at a fixed commit. None was installed or tested.

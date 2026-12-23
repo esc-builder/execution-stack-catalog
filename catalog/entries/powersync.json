@@ -1,0 +1,96 @@
+{
+  "format_version": "0.1",
+  "id": "powersync",
+  "name": "PowerSync",
+  "kind": "product",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Keeps a SQLite database on each device in step with a central database, so an app keeps working offline.",
+  "pieces": [
+    {
+      "piece": "PowerSync Cloud",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ],
+      "holds_data": true
+    },
+    {
+      "piece": "PowerSync Service, self-hosted",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ],
+      "holds_data": true
+    },
+    {
+      "piece": "SQLite database on each device",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ],
+      "holds_data": true
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0 for the service repository",
+    "class": "mixed",
+    "notes": "Licences of the client kits were not read."
+  },
+  "cost": {
+    "model": "free-tier",
+    "free_tier": "$0 a month: up to 2 GB synced a month, 500 MB hosted, 50 clients at once.",
+    "paid_from": "From $49 a month (Pro)",
+    "limits": "Free projects are deactivated after 1 week of inactivity."
+  },
+  "links": {
+    "official": "https://www.powersync.com",
+    "repo": "https://github.com/powersync-ja/powersync-service",
+    "docs": "https://docs.powersync.com",
+    "pricing": "https://www.powersync.com/pricing"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v1.32.2 on 2026-12-18. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.32.2",
+    "released": "2026-12-18",
+    "source": "https://github.com/powersync-ja/powersync-service/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/powersync-ja/powersync-service",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "keeps a client-side SQLite database in sync with your backend database",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://powersync.com/pricing",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-pricing",
+        "marker": "Free projects are deactivated after 1 week of inactivity",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/powersync-ja/powersync-service/blob/main/LICENSE",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Works with Postgres, MongoDB, Azure DocumentDB, MySQL and SQL Server; the pages read do not name Cloudflare D1. The named version is marked as a pre-release. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

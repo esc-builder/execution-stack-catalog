@@ -1,0 +1,60 @@
+{
+  "format_version": "0.1",
+  "id": "cr-sqlite",
+  "name": "cr-sqlite",
+  "kind": "product",
+  "layers": [
+    "storage-db"
+  ],
+  "does": "Extension for SQLite that lets copies changed apart be merged later without a clash.",
+  "pieces": [
+    {
+      "piece": "SQLite extension",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "You pay for the machine it runs on and for any storage you choose."
+  },
+  "links": {
+    "official": "https://vlcn.io",
+    "repo": "https://github.com/vlcn-io/cr-sqlite"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Commits on 2026-08-04 and 2026-08-10, after a long pause."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/vlcn-io/cr-sqlite",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "It allows merging different SQLite databases together that have taken independent writes",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/vlcn-io/cr-sqlite/blob/main/LICENSE",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Upkeep is thin: the commit list showed nothing between October 2024 and August 2026. A merge settles clashes by itself; it does not show them to a person. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

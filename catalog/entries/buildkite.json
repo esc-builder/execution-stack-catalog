@@ -1,0 +1,91 @@
+{
+  "format_version": "0.1",
+  "id": "buildkite",
+  "name": "Buildkite",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Hosted build and job service whose agents run on your own machines and ask it for work.",
+  "pieces": [
+    {
+      "piece": "Buildkite service",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        }
+      ],
+      "holds_data": true
+    },
+    {
+      "piece": "Buildkite agent",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT for the agent; service terms for the rest",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free-tier",
+    "free_tier": "Free plan with up to 10 concurrent jobs shown on the pricing page.",
+    "limits": "Which limits belong to which plan was not fully clear in the text read."
+  },
+  "links": {
+    "official": "https://buildkite.com/",
+    "repo": "https://github.com/buildkite/agent",
+    "pricing": "https://buildkite.com/pricing",
+    "docs": "https://buildkite.com/docs"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v4.24.0 on 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v4.24.0",
+    "released": "2026-12-22",
+    "source": "https://github.com/buildkite/agent/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/buildkite/agent",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "makes it easy to run automated builds on your own infrastructure",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://buildkite.com/docs/agent/lifecycle",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-docs",
+        "marker": "for three consecutive minutes",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://buildkite.com/pricing/",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-pricing",
+        "marker": "Up to 10 concurrent jobs",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/buildkite/agent/main/LICENSE.txt",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "The agent calls out, so your machine needs no open port. An agent that is silent for three minutes is marked lost. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

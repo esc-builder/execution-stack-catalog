@@ -1,0 +1,87 @@
+{
+  "format_version": "0.1",
+  "id": "litestream",
+  "name": "Litestream",
+  "kind": "product",
+  "layers": [
+    "backup"
+  ],
+  "does": "Copies every change of a local SQLite database to other storage as it happens, so it can be put back after a failure.",
+  "pieces": [
+    {
+      "piece": "Litestream process next to the database",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    },
+    {
+      "piece": "Copy in the chosen storage",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ],
+      "holds_data": true
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "You pay for the machine it runs on and for any storage you choose."
+  },
+  "links": {
+    "official": "https://litestream.io",
+    "repo": "https://github.com/benbjohnson/litestream"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v0.5.21 on 2026-12-15. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.5.21",
+    "released": "2026-12-15",
+    "source": "https://github.com/benbjohnson/litestream/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/benbjohnson/litestream",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Litestream is a standalone disaster recovery tool for SQLite",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://litestream.io/",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-docs",
+        "marker": "Continuously stream SQLite changes to your preferred cloud storage or local files",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/benbjohnson/litestream/main/LICENSE",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Works on a SQLite file on a machine you control. The release notes say Windows is not an officially supported platform. Left out of the database layer because it copies a database and is not one. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

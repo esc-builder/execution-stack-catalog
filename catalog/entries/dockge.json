@@ -4,7 +4,8 @@
   "name": "Dockge",
   "kind": "product",
   "layers": [
-    "monitoring"
+    "monitoring",
+    "hosting"
   ],
   "does": "Web page for editing, starting and watching Docker Compose stacks.",
   "pieces": [
@@ -56,9 +57,16 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/louislam/dockge",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Create/Edit/Start/Stop/Restart/Delete",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "notes": "Facts from the project's own pages. Not installed or tested. Also in the hosting layer: it creates and runs app stacks and does not only show them.",
   "checked": "2026-12-22"
 }

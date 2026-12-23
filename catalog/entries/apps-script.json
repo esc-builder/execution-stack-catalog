@@ -4,7 +4,8 @@
   "name": "Google Apps Script",
   "kind": "service",
   "layers": [
-    "workflow-automation"
+    "workflow-automation",
+    "serverless"
   ],
   "does": "Google-hosted scripting, HTTP web apps and Workspace or scheduled event automation; execution identity depends on deployment or trigger type.",
   "pieces": [
@@ -83,10 +84,17 @@
         "type": "official-docs",
         "marker": "Installable triggers always run under the account",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://developers.google.com/apps-script/overview",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-docs",
+        "marker": "runs them on Google's servers",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Installable triggers generally do not fire from script/API calls (documented Form.submitGrades exception). Clock triggers range from one minute to once a month, subject to timing randomization; add-ons have separate hourly restriction. Verify pagination, identity and restart handling.",
+  "notes": "Installable triggers generally do not fire from script/API calls (documented Form.submitGrades exception). Clock triggers range from one minute to once a month, subject to timing randomization; add-ons have separate hourly restriction. Verify pagination, identity and restart handling. Also in the serverless layer: scripts run on demand on Google's machines, with no server to manage. Only this layer was checked on 2026-12-22; the rest keeps its earlier date.",
   "checked": "2026-11-24",
   "falsifiers": [
     "Deferred: ordinary API edit fires installable edit trigger, or trigger executes as editor instead of creator."

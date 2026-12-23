@@ -1,0 +1,84 @@
+{
+  "format_version": "0.1",
+  "id": "duplicati",
+  "name": "Duplicati",
+  "kind": "product",
+  "layers": [
+    "backup"
+  ],
+  "does": "Encrypted, incremental backups of files to cloud storage or remote servers, with a web page to manage them.",
+  "pieces": [
+    {
+      "piece": "Duplicati client",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    },
+    {
+      "piece": "Backup files in the chosen storage",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "paid-hosted"
+        },
+        {
+          "mode": "free-service"
+        }
+      ],
+      "holds_data": true
+    }
+  ],
+  "license": {
+    "name": "MIT, with a separate licence for the proprietary folder",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "mixed",
+    "free_tier": "The backup client is free.",
+    "limits": "Duplicati also sells plans for a central console; prices not checked here."
+  },
+  "links": {
+    "official": "https://duplicati.com",
+    "repo": "https://github.com/duplicati/duplicati"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v2.4.2.101_canary_2026-12-18 on 2026-12-18. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.4.2.101_canary_2026-12-18",
+    "released": "2026-12-18",
+    "source": "https://github.com/duplicati/duplicati/releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/duplicati/duplicati",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "Duplicati is a free, open-source backup client that securely stores encrypted, incremental, and compressed backups",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/duplicati/duplicati/master/LICENSE",
+        "accessed": "2026-12-22 18:48 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "The version named here is a canary (early test) release; use the stable or beta line for real backups. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
