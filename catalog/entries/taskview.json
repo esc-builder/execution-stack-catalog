@@ -1,0 +1,59 @@
+{
+  "format_version": "0.4",
+  "id": "taskview",
+  "name": "TaskView",
+  "kind": "product",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Self-hosted project management with interactive task dependency visualization and integration tools.",
+  "pieces": [
+    {
+      "piece": "TaskView",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Source-available (exact terms not confirmed)",
+    "class": "source-available"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Surveyed local or self-host route; infrastructure and optional editions separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit date not independently established."
+  },
+  "links": {
+    "official": "https://taskview.tech/"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://taskview.tech/",
+        "marker": "Link tasks and visualize dependencies on an interactive graph.",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:11 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://taskview.tech/",
+        "marker": "Source-available, deployed on your server in minutes via Docker.",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:11 Pacific",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Self-host route advertised free; special editions separate. Blocking relationship semantics not established; not tagged task-graph.",
+  "checked": "2026-12-22"
+}
