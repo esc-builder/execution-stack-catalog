@@ -1,0 +1,57 @@
+{
+  "format_version": "0.1",
+  "id": "ui-nexus-agent",
+  "name": "Ui_Nexus_Agent",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Lets AI chats of several desktop apps on one Windows computer message each other by chat title.",
+  "pieces": [
+    {
+      "piece": "Ui_Nexus_Agent",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/khangvicky/Ui_Nexus_Agent",
+    "repo": "https://github.com/khangvicky/Ui_Nexus_Agent"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/khangvicky/Ui_Nexus_Agent",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Public, MIT License",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/khangvicky/Ui_Nexus_Agent",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "message each other by chat title",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Repository created December 2026. It changes the settings files of the apps it links, and an app update can break it. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

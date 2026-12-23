@@ -1,0 +1,62 @@
+{
+  "format_version": "0.1",
+  "id": "agent-message-queue",
+  "name": "Agent Message Queue (AMQ)",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "File-based mailboxes for coding agents, with threads and receipts that tell a queued message from one the recipient took out.",
+  "pieces": [
+    {
+      "piece": "Agent Message Queue (AMQ)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/avivsinai/agent-message-queue",
+    "repo": "https://github.com/avivsinai/agent-message-queue"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v0.292.0 on 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.292.0",
+    "released": "2026-12-22",
+    "source": "https://github.com/avivsinai/agent-message-queue/releases/tag/v0.292.0"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/avivsinai/agent-message-queue",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Public, MIT License",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/avivsinai/agent-message-queue",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Receipts distinguish a queued message from one the recipient drained",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Native Windows supports a subset; full use needs WSL, macOS or Linux. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,50 @@
+{
+  "format_version": "0.2",
+  "id": "claude-tag",
+  "name": "Claude Tag",
+  "kind": "service",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Claude as a member of a Slack workspace: people hand it work in a channel and it reports in the thread.",
+  "pieces": [
+    {
+      "piece": "Claude Tag",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription"
+  },
+  "links": {
+    "official": "https://claude.com/product/tag",
+    "docs": "https://claude.com/docs/claude-tag/overview"
+  },
+  "plan_required": "paid-plan",
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://claude.com/docs/claude-tag/overview",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "is available on Team and Enterprise plans",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Not available on individual plans. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

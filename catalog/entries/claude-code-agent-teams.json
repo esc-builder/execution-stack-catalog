@@ -1,0 +1,63 @@
+{
+  "format_version": "0.1",
+  "id": "claude-code-agent-teams",
+  "name": "Claude Code agent teams",
+  "kind": "product",
+  "layers": [
+    "coding-agent",
+    "agent-workspace"
+  ],
+  "does": "Several Claude Code sessions with one lead, a shared task list and messages between teammates.",
+  "pieces": [
+    {
+      "piece": "Claude Code agent teams",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Uses the usage limits of the signed-in plan; exact amounts were not verified."
+  },
+  "links": {
+    "official": "https://code.claude.com/docs/en/agent-teams",
+    "docs": "https://code.claude.com/docs/en/agent-teams"
+  },
+  "relations": {
+    "overlaps": [
+      "claude-code-subagents"
+    ]
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://code.claude.com/docs/en/agent-teams",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "Agent teams are experimental and disabled by default",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://code.claude.com/docs/en/agent-teams",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "use significantly more tokens than a single session",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Experimental and off by default. Users have reported lost, late and repeated messages between teammates. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

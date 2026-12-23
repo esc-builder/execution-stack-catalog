@@ -1,0 +1,63 @@
+{
+  "format_version": "0.2",
+  "id": "openai-dots",
+  "name": "ChatGPT dots",
+  "kind": "service",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "An always-on personal agent in ChatGPT that keeps work moving, starts tasks and asks the user when a decision is needed.",
+  "pieces": [
+    {
+      "piece": "ChatGPT dots",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Tasks a dot starts in ChatGPT or Codex count toward those products' limits."
+  },
+  "links": {
+    "official": "https://learn.chatgpt.com/docs/dots",
+    "docs": "https://learn.chatgpt.com/docs/dots"
+  },
+  "relations": {
+    "connects_to": [
+      "chatgpt-mcp-events"
+    ]
+  },
+  "plan_required": "subscription",
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://learn.chatgpt.com/docs/dots",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "an always-on agent that keeps work moving across your tools and projects",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://learn.chatgpt.com/docs/dots",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "Rolling out gradually to users aged 18 and older",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Included on Pro; rolling out on Plus. The vendor's controls page says pausing a dot does not stop tasks it already handed out. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

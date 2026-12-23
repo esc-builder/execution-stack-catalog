@@ -1,0 +1,49 @@
+{
+  "format_version": "0.1",
+  "id": "conductor-build",
+  "name": "Conductor (conductor.build)",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Mac app that runs several coding agents side by side, each in its own workspace.",
+  "pieces": [
+    {
+      "piece": "Conductor (conductor.build)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Proprietary",
+    "class": "proprietary-free"
+  },
+  "cost": {
+    "model": "unknown"
+  },
+  "links": {
+    "official": "https://www.conductor.build/",
+    "docs": "https://www.conductor.build/docs/installation"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://www.conductor.build/docs/installation",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "Conductor is not available for Windows or Linux yet",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "A different product from the workflow engine filed as conductor. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

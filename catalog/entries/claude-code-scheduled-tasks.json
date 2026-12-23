@@ -1,0 +1,65 @@
+{
+  "format_version": "0.2",
+  "id": "claude-code-scheduled-tasks",
+  "name": "Claude Code scheduled tasks (cloud, formerly routines)",
+  "kind": "service",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Starts a new Claude cloud session on a timer, on a GitHub event or by a web call to the task's own address.",
+  "pieces": [
+    {
+      "piece": "Claude Code scheduled tasks (cloud, formerly routines)",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Each task accepts up to 30 fires an hour and each account up to 100 API fires an hour; runs also use the plan's usage limits."
+  },
+  "links": {
+    "official": "https://code.claude.com/docs/en/routines",
+    "docs": "https://platform.claude.com/docs/en/api/claude-code/routines-fire"
+  },
+  "plan_required": "subscription",
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://code.claude.com/docs/en/routines",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "Scheduled tasks draw down subscription usage the same way interactive sessions do",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/api/claude-code/routines-fire",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "There is no idempotency key",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://platform.claude.com/docs/en/api/claude-code/routines-fire",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "Each successful request creates a new session",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Research preview. A repeated web call opens a second session, so the caller must remove duplicates. A run marked as succeeded says the session ended cleanly, not that the job was done. Agent-workspace left out: every run is a fresh session. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

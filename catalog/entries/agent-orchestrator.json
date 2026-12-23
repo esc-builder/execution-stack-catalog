@@ -1,0 +1,62 @@
+{
+  "format_version": "0.1",
+  "id": "agent-orchestrator",
+  "name": "Agent Orchestrator (Orchestrator.inc)",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Plans, runs and supervises several coding agents from a task to a merged pull request, with desktop and phone apps.",
+  "pieces": [
+    {
+      "piece": "Agent Orchestrator (Orchestrator.inc)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/OrchestratorInc/agent-orchestrator",
+    "repo": "https://github.com/OrchestratorInc/agent-orchestrator"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v0.16.2 on 2026-12-19. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.16.2",
+    "released": "2026-12-19",
+    "source": "https://github.com/OrchestratorInc/agent-orchestrator/releases/tag/v0.16.2"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Public, Apache License 2.0",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/OrchestratorInc/agent-orchestrator",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "fleets of agents from task to merged PR",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "For code repositories only. Coding-agent left out: it runs other coding agents. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,65 @@
+{
+  "format_version": "0.2",
+  "id": "claude-code-projects",
+  "name": "Claude Code Projects",
+  "kind": "service",
+  "layers": [
+    "agent-workspace",
+    "coding-agent"
+  ],
+  "does": "One ongoing conversation in which Claude starts a separate cloud thread for each task, follows them and gathers their reports.",
+  "pieces": [
+    {
+      "piece": "Claude Code Projects",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Uses the usage limits of the signed-in plan; exact amounts were not verified."
+  },
+  "links": {
+    "official": "https://code.claude.com/docs/en/claude-projects",
+    "docs": "https://code.claude.com/docs/en/claude-projects"
+  },
+  "relations": {
+    "overlaps": [
+      "paperclip",
+      "claude-code-subagents"
+    ]
+  },
+  "plan_required": "subscription",
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://code.claude.com/docs/en/claude-projects",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "it starts a thread for each task",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://code.claude.com/docs/en/claude-projects",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "Projects are in public beta",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Public beta with a gradual rollout on individual plans. A thread limit stated in the chat is a request to the model, not an enforced cap. This is not the Projects feature of the Claude chat app. Workflow-automation left out: the page describes coordination, not triggers. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

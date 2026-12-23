@@ -1,0 +1,63 @@
+{
+  "format_version": "0.2",
+  "id": "claude-code-workflows",
+  "name": "Claude Code dynamic workflows",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "A script, written by Claude for the task, that runs many Claude Code subagents in the background and combines their results.",
+  "pieces": [
+    {
+      "piece": "Claude Code dynamic workflows",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Uses the usage limits of the signed-in plan; exact amounts were not verified."
+  },
+  "links": {
+    "official": "https://code.claude.com/docs/en/workflows",
+    "docs": "https://code.claude.com/docs/en/workflows"
+  },
+  "relations": {
+    "connects_to": [
+      "claude-code-subagents"
+    ]
+  },
+  "plan_required": "paid-plan",
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://code.claude.com/docs/en/workflows",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "script that orchestrates many",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://code.claude.com/docs/en/workflows",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "Dynamic workflows are available on all paid plans",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "The page gives a limit of 1,000 agent calls per run. Coding-agent left out: the subagents do that work and have their own entry. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

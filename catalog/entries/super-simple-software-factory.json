@@ -1,0 +1,57 @@
+{
+  "format_version": "0.1",
+  "id": "super-simple-software-factory",
+  "name": "Super Simple Software Factory",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "A skill that puts scripted workflows into a repository: code sets the order, retries and acceptance, and coding agents work inside single steps.",
+  "pieces": [
+    {
+      "piece": "Super Simple Software Factory",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/disler/super-simple-software-factory",
+    "repo": "https://github.com/disler/super-simple-software-factory"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/disler/super-simple-software-factory",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Public, MIT License",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/disler/super-simple-software-factory",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Deterministic Python owns the graph; coding agents are bounded nodes inside it",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "No releases; repository created August 2026. Coding-agent left out: it runs other coding agents. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

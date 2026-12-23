@@ -1,0 +1,66 @@
+{
+  "format_version": "0.1",
+  "id": "codex-subagents",
+  "name": "Codex subagents",
+  "kind": "product",
+  "layers": [
+    "coding-agent",
+    "agent-workspace"
+  ],
+  "does": "Specialised agents that ChatGPT or Codex starts in parallel for one task and whose results it collects in one answer.",
+  "pieces": [
+    {
+      "piece": "Codex subagents",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Uses the usage limits of the signed-in plan; exact amounts were not verified."
+  },
+  "links": {
+    "official": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+    "docs": "https://learn.chatgpt.com/docs/agent-configuration/subagents"
+  },
+  "relations": {
+    "connects_to": [
+      "codex-cli"
+    ]
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "spawning specialized agents in parallel",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://learn.chatgpt.com/docs/agent-configuration/subagents",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "consume more tokens than comparable single-agent runs",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Helpers take over the parent's permissions; an instruction not to edit files is a request, not a lock. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
