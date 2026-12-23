@@ -1,0 +1,50 @@
+{
+  "format_version": "0.4",
+  "id": "pocket-xr-windows",
+  "name": "Pocket XR for Windows",
+  "kind": "product",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Displays PC apps on XR glasses as positioned screens in space.",
+  "pieces": [
+    {
+      "piece": "Pocket XR for Windows",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "GPL-3.0 (repository metadata)",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Library or source route only; hardware, hosting and integration costs separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://github.com/pocket-xr/pocket-xr-windows",
+    "repo": "https://github.com/pocket-xr/pocket-xr-windows"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/pocket-xr/pocket-xr-windows",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "GNU General Public License v3.0",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Preview; requires compatible XR hardware. No paid tier according to README; no independent test.",
+  "checked": "2026-12-22"
+}
