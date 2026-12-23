@@ -4,7 +4,7 @@
   "name": "Cytoscape.js",
   "kind": "library",
   "layers": [
-    "task-graph"
+    "workspace-visualization"
   ],
   "does": "JavaScript graph library for interactive visualisation, with a headless mode for graph analysis and traversal.",
   "pieces": [
@@ -55,9 +55,16 @@
         "type": "official-release",
         "marker": "3.35.0",
         "read": "full"
+      },
+      {
+        "url": "https://js.cytoscape.org/",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-docs",
+        "marker": "breadthfirst",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Earlier research places it as a viewer or read-model companion rather than the semantic core. 2026-12-22 layer check: the pages read show no link that says one task blocks another. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
-  "checked": "2026-12-06"
+  "notes": "Earlier research places it as a viewer or read-model companion rather than the semantic core. Interactive graph visualization and layout; not a task-record system.",
+  "checked": "2026-12-22"
 }
