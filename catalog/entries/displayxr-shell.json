@@ -1,0 +1,50 @@
+{
+  "format_version": "0.4",
+  "id": "displayxr-shell",
+  "name": "DisplayXR Shell",
+  "kind": "product",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Spatial window manager for tracked 3D displays with OpenXR and regular Windows app surfaces.",
+  "pieces": [
+    {
+      "piece": "DisplayXR Shell",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Not established",
+    "class": "unknown"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Library or source route only; hardware, hosting and integration costs separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://github.com/DisplayXR/displayxr-shell-releases",
+    "repo": "https://github.com/DisplayXR/displayxr-shell-releases"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/DisplayXR/displayxr-shell-releases",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "Spatial window manager for tracked 3D displays.",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Shell depends on DisplayXR Runtime; source and license terms for the distributed shell not established. Hardware-specific.",
+  "checked": "2026-12-22"
+}
