@@ -1,0 +1,68 @@
+{
+  "format_version": "0.4",
+  "id": "yt-dlp",
+  "name": "yt-dlp",
+  "kind": "product",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Command-line program that lists channels and reads metadata and captions of videos on thousands of sites, and can download audio and video.",
+  "pieces": [
+    {
+      "piece": "yt-dlp command line",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Unlicense",
+    "class": "osi-open-source",
+    "notes": "Software only."
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "Software only; the machine it runs on is separate."
+  },
+  "version": {
+    "latest": "2026.12.12",
+    "released": "2026-12-12",
+    "source": "https://github.com/yt-dlp/yt-dlp/releases"
+  },
+  "links": {
+    "official": "https://github.com/yt-dlp/yt-dlp",
+    "repo": "https://github.com/yt-dlp/yt-dlp",
+    "docs": "https://github.com/yt-dlp/yt-dlp#readme"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release listed by the project within six months of the check date."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/yt-dlp/yt-dlp",
+        "accessed": "2026-12-23 14:38 Pacific",
+        "type": "official-repo",
+        "marker": "A feature-rich command-line audio/video downloader",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/yt-dlp/yt-dlp/releases",
+        "accessed": "2026-12-23 14:38 Pacific",
+        "type": "official-release",
+        "marker": "yt-dlp 2026.12.12",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "checked": "2026-12-23",
+  "capture_role": "fetcher",
+  "notes": "The software licence gives no rights to the videos or captions. YouTube's terms apply. One use lists a channel's uploads by name and length without any download (--flat-playlist --skip-download)."
+}

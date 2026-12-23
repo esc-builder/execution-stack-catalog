@@ -1,5 +1,10 @@
 # Changelog
 
+## Catalog: reading video transcripts
+
+- Add yt-dlp, YouTube Transcript API, tube-bridge, yttranscript-mcp and Supadata to source capture. Three of them also offer tools over MCP, and two search local collections by meaning, so they carry those layers too.
+- Facts come from the makers' own pages. This entry batch tested none of them. A software licence gives no rights to the videos.
+
 ## Catalog: hosting, remote jobs, backup and offline tools
 
 - Add Litestream, Duplicati and Gickup (backup); Apache CouchDB, PowerSync, Electric and cr-sqlite (databases that can work apart and join again); SkyPilot and Nomad (running work on several machines); Buildkite and Conductor (jobs and workflows); netcup VPS and Contabo VPS (rented servers).

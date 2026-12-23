@@ -1,0 +1,65 @@
+{
+  "format_version": "0.4",
+  "id": "tube-bridge",
+  "name": "tube-bridge",
+  "kind": "product",
+  "layers": [
+    "source-capture",
+    "skills-mcp",
+    "knowledge-rag"
+  ],
+  "does": "Self-hosted MCP server for YouTube: search, transcripts, comments, single frames, and local collections searched by meaning.",
+  "pieces": [
+    {
+      "piece": "tube-bridge server",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "Software only."
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "Software only; the machine it runs on is separate."
+  },
+  "links": {
+    "official": "https://github.com/TheWhiteWater/tube-bridge",
+    "repo": "https://github.com/TheWhiteWater/tube-bridge",
+    "docs": "https://github.com/TheWhiteWater/tube-bridge#readme"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release listed by the project within six months of the check date."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/TheWhiteWater/tube-bridge",
+        "accessed": "2026-12-23 14:38 Pacific",
+        "type": "official-repo",
+        "marker": "Self-hosted YouTube research for AI agents.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/TheWhiteWater/tube-bridge/releases",
+        "accessed": "2026-12-23 14:38 Pacific",
+        "type": "official-release",
+        "marker": "tube-bridge v1.1.7",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "checked": "2026-12-23",
+  "capture_role": "fetcher",
+  "notes": "The software licence gives no rights to the videos or captions. YouTube's terms apply. Needs Python 3.12 or newer. The frame tool needs ffmpeg. Tools come over MCP (skills-mcp); collections with embeddings stay on the machine (knowledge-rag). Not installed or tested."
+}

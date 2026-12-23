@@ -1,0 +1,63 @@
+{
+  "format_version": "0.4",
+  "id": "youtube-transcript-api",
+  "name": "YouTube Transcript API",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Python library that reads the captions of a YouTube video, automatic ones included, with their times and without an API key.",
+  "pieces": [
+    {
+      "piece": "Python library",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source",
+    "notes": "Software only."
+  },
+  "cost": {
+    "model": "free",
+    "self_host_cost_note": "Software only; the machine it runs on is separate."
+  },
+  "links": {
+    "official": "https://github.com/jdepoix/youtube-transcript-api",
+    "repo": "https://github.com/jdepoix/youtube-transcript-api",
+    "docs": "https://github.com/jdepoix/youtube-transcript-api#readme"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Releases listed without a date read; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/jdepoix/youtube-transcript-api",
+        "accessed": "2026-12-23 14:38 Pacific",
+        "type": "official-repo",
+        "marker": "get the transcript/subtitles for a given YouTube video",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/jdepoix/youtube-transcript-api/releases",
+        "accessed": "2026-12-23 14:38 Pacific",
+        "type": "official-release",
+        "marker": "v1.2.6",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "checked": "2026-12-23",
+  "capture_role": "fetcher",
+  "notes": "The software licence gives no rights to the videos or captions. YouTube's terms apply. Its own error text says YouTube blocks an address after too many requests, and blocks most addresses of cloud providers. It cannot read a video with captions off or for channel members only."
+}

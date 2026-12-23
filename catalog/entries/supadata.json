@@ -1,0 +1,64 @@
+{
+  "format_version": "0.4",
+  "id": "supadata",
+  "name": "Supadata",
+  "kind": "service",
+  "layers": [
+    "source-capture",
+    "skills-mcp"
+  ],
+  "does": "Hosted API that returns transcripts and metadata of YouTube, TikTok, Instagram, Facebook and X videos, and can write a transcript when none exists.",
+  "pieces": [
+    {
+      "piece": "Supadata API",
+      "modes": [
+        {
+          "mode": "free-service"
+        },
+        {
+          "mode": "paid-hosted"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Supadata service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "free-tier",
+    "free_tier": "100 credits a month; one existing transcript is one credit, one minute of a generated transcript is two.",
+    "paid_from": "$17 a month for 3,000 credits, or $60 a year for 300 a month"
+  },
+  "links": {
+    "official": "https://supadata.ai/",
+    "docs": "https://docs.supadata.ai/",
+    "pricing": "https://supadata.ai/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Hosted product; activity not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://supadata.ai/pricing",
+        "accessed": "2026-12-23 14:38 Pacific",
+        "type": "official-pricing",
+        "marker": "1 transcript = 1 credit",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.supadata.ai/",
+        "accessed": "2026-12-23 14:38 Pacific",
+        "type": "official-docs",
+        "marker": "Extract transcripts from YouTube, TikTok, Instagram, Facebook, X (Twitter) and video files",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "checked": "2026-12-23",
+  "capture_role": "fetcher",
+  "notes": "Facts from the maker's own pages. Not signed up for or tested. The docs list an MCP integration for AI agents. The service terms give no rights to the videos."
+}
