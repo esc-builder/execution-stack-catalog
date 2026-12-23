@@ -1,0 +1,50 @@
+{
+  "format_version": "0.4",
+  "id": "dagre",
+  "name": "Dagre",
+  "kind": "library",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Client-side directed graph layout for JavaScript.",
+  "pieces": [
+    {
+      "piece": "Library",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Library or source route only; hardware, hosting and integration costs separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://github.com/dagrejs/dagre",
+    "repo": "https://github.com/dagrejs/dagre"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/dagrejs/dagre",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Layout component only; distinct from the Graphlib graph data structure.",
+  "checked": "2026-12-22"
+}
