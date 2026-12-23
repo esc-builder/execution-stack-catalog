@@ -1,0 +1,57 @@
+{
+  "format_version": "0.4",
+  "id": "babylon-js",
+  "name": "Babylon.js",
+  "kind": "library",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "JavaScript web rendering and game engine for interactive 3D scenes.",
+  "pieces": [
+    {
+      "piece": "Library",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Library or source route only; hardware, hosting and integration costs separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://www.babylonjs.com/",
+    "repo": "https://github.com/BabylonJS/Babylon.js"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/BabylonJS/Babylon.js",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License 2.0",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://www.babylonjs.com/",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-docs",
+        "marker": "web rendering engines",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Scene rendering, not a workspace manager or window-control implementation.",
+  "checked": "2026-12-22"
+}
