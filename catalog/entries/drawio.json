@@ -1,0 +1,56 @@
+{
+  "format_version": "0.4",
+  "id": "drawio",
+  "name": "draw.io",
+  "kind": "product",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Client-side configurable diagramming and whiteboarding editor with desktop and self-host routes.",
+  "pieces": [
+    {
+      "piece": "draw.io",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        },
+        {
+          "mode": "free-service"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "mixed",
+    "limits": "Open source code; paid production deployment is separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://github.com/jgraph/drawio",
+    "repo": "https://github.com/jgraph/drawio"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/jgraph/drawio",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License 2.0",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Code Apache-2.0; icon sets, stencils and templates have separate terms. Not a task record or monitoring system.",
+  "checked": "2026-12-22"
+}
