@@ -341,6 +341,13 @@
       "does": "Rented servers that download and seed torrents away from home.",
       "optional": true,
       "added": "2026-12-15 (PROPOSED, not approved)"
+    },
+    {
+      "id": "workspace-visualization",
+      "name": "Workspace visualization",
+      "does": "Render, lay out or author 2D and 3D workspace views, graphs and diagrams. A view or layout alone does not hold authoritative tasks, monitor services or control another app.",
+      "optional": true,
+      "added": "2026-12-22"
     }
   ],
   "flow": [
