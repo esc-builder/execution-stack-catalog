@@ -1,0 +1,92 @@
+{
+  "format_version": "0.4",
+  "id": "health-vietnam",
+  "name": "Health Vietnam",
+  "kind": "service",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Provides a zero-auth read-only Remote MCP server (12 tools), 5 installable Agent Skills (SKILL.md), 60 clinical calculators, 52 health quiz methodologies, and an 8-language health reference and Vietnam medical directory.",
+  "pieces": [
+    {
+      "piece": "Remote MCP endpoint",
+      "modes": [
+        {
+          "mode": "free-service",
+          "notes": "Public read-only Streamable HTTP endpoint; fair-use rate-limited, no API key required."
+        }
+      ]
+    },
+    {
+      "piece": "Agent Skills bundle (SKILL.md)",
+      "modes": [
+        {
+          "mode": "own-computer",
+          "notes": "Five Markdown skill definitions and Claude plugin metadata installed into local agent directories."
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "CC-BY-4.0",
+    "class": "source-available",
+    "notes": "Repository LICENSE file specifies Creative Commons Attribution 4.0 International (CC BY 4.0) for directory and skill content, with informational/educational medical disclaimer."
+  },
+  "cost": {
+    "model": "free",
+    "free_tier": "Public Remote MCP endpoint, web calculators, quizzes, and Agent Skills repo are free without signup."
+  },
+  "links": {
+    "official": "https://healthvietnam.com",
+    "repo": "https://github.com/healthvietnam/healthvietnam.com",
+    "docs": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md"
+  },
+  "version": {
+    "latest": "1.2.0",
+    "released": "2026-12-21",
+    "source": "https://github.com/healthvietnam/healthvietnam.com/blob/main/.claude-plugin/plugin.json"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Repository active in December 2026; plugin manifest reports 1.2.0."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md",
+        "accessed": "2026-12-23 14:23 Pacific",
+        "type": "official-docs",
+        "marker": "Remote MCP Endpoint (Streamable HTTP JSON-RPC 2.0): https://healthvietnam.com/mcp",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md",
+        "accessed": "2026-12-23 14:23 Pacific",
+        "type": "official-docs",
+        "marker": "Authentication: None required (public read-only, fair-use rate-limited, strict Zero-PHI)",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/healthvietnam/healthvietnam.com/blob/main/README.md",
+        "accessed": "2026-12-23 14:23 Pacific",
+        "type": "official-repo",
+        "marker": "5 installable Agent Skills (skills/): Medical Q&A, Lab Result Interpreter",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/healthvietnam/healthvietnam.com/blob/main/LICENSE",
+        "accessed": "2026-12-23 14:23 Pacific",
+        "type": "official-repo",
+        "marker": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "privacy": {
+    "self_hostable": false,
+    "notes": "Remote MCP calls send de-identified query parameters to the hosted endpoint; educational reference only (Zero-PHI policy documented, not for clinical diagnosis or personal patient records)."
+  },
+  "checked": "2026-12-24",
+  "notes": "Only skills-mcp is tagged because the hosted service exposes read-only clinical/directory MCP tools and installable SKILL.md packs; knowledge-rag is omitted because it serves a public health reference library rather than user-owned vector storage. Discloses relationship: submitted on behalf of Health Vietnam."
+}
