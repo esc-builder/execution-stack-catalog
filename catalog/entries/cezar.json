@@ -1,0 +1,60 @@
+{
+  "format_version": "0.1",
+  "id": "cezar",
+  "name": "cezar",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Runs Claude Code, Codex and other coding agents in parallel with the user's own logins, on a computer or a server; an agent can hand out child tasks.",
+  "pieces": [
+    {
+      "piece": "cezar",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/open-mercato/cezar",
+    "repo": "https://github.com/open-mercato/cezar"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/open-mercato/cezar",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "cezar limits a parent to four children in flight",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/open-mercato/cezar",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "No API key needed",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Child tasks share the budget of the parent. Made for code repositories. Coding-agent left out: it runs other coding agents. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,68 @@
+{
+  "format_version": "0.1",
+  "id": "nanocode-ts",
+  "name": "nanocode-ts",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "task-graph"
+  ],
+  "does": "TypeScript package for lasting agents, with a shared task board that runs inside a Cloudflare Durable Object: timed claims, waiting links, limits per label and messages to a running task.",
+  "pieces": [
+    {
+      "piece": "nanocode-ts",
+      "modes": [
+        {
+          "mode": "free-serverless"
+        },
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT or Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/nanocodexyz/nanocode-ts",
+    "repo": "https://github.com/nanocodexyz/nanocode-ts"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/nanocodexyz/nanocode-ts",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "A shared task list for agents over any SQL host",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/nanocodexyz/nanocode-ts",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "Each released commit has a tarball named after it",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/nanocodexyz/nanocode-ts",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "so a message sent mid-run is never skipped",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Not on the npm registry; every version is a file tied to one commit. Fit within free hosting limits not measured. Workflow-automation left out: starting work on an event was not checked. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

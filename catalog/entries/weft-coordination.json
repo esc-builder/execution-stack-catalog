@@ -1,0 +1,53 @@
+{
+  "format_version": "0.1",
+  "id": "weft-coordination",
+  "name": "Weft Coordination Protocol",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Coordinates several coding agents that edit one repository at the same time, checking each edit against the others, on Cloudflare.",
+  "pieces": [
+    {
+      "piece": "Weft Coordination Protocol",
+      "modes": [
+        {
+          "mode": "free-serverless"
+        },
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0-only in most parts; MIT in others",
+    "class": "mixed"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/celador/weft",
+    "repo": "https://github.com/celador/weft"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/celador/weft",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "Weft coordinates coding agents while they edit",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "The maker calls it a research and demo implementation. Its ready-made builds need a paid licence for commercial use. A different product from the one filed as weft. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

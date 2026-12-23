@@ -4,7 +4,8 @@
   "name": "MCP TypeScript SDK v2",
   "kind": "library",
   "layers": [
-    "skills-mcp"
+    "skills-mcp",
+    "workflow-automation"
   ],
   "does": "Official MCP TypeScript SDK v2 for tool/resource/prompt clients and servers, split into server and client packages. Implements MCP 2026-07-28; legacy v1.x is a separate maintenance line.",
   "pieces": [
@@ -146,11 +147,18 @@
         "type": "official-docs",
         "marker": "Section 3 -- License Conditions.",
         "read": "full"
+      },
+      {
+        "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "this API may change in a minor release",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Both @modelcontextprotocol/server and @modelcontextprotocol/client npm latest tags are 2.4.0, Node >=20. Optional runtime middleware is not a hard requirement. v1.x @modelcontextprotocol/sdk receives security/bug fixes for at least six months after 2026-07-27 v2 release; actual end date and installed interoperability unchecked. Exact release record: Adds experimental skills-over-MCP (SEP-2640) on 2025-11-25 and 2026-07-28; core/server-legacy/codemod also 2.4.0; node adapter 2.1.2. Includes schema compatibility changes. Npm published UTC: 2026-10-23T18:20:13.773Z, 2026-10-23T18:21:05.614Z. Server and client 2.4.0 have distinct npm timestamps; the version.released date is their common UTC date.",
-  "checked": "2026-11-24",
+  "notes": "Both @modelcontextprotocol/server and @modelcontextprotocol/client npm latest tags are 2.4.0, Node >=20. Optional runtime middleware is not a hard requirement. v1.x @modelcontextprotocol/sdk receives security/bug fixes for at least six months after 2026-07-27 v2 release; actual end date and installed interoperability unchecked. Exact release record: Adds experimental skills-over-MCP (SEP-2640) on 2025-11-25 and 2026-07-28; core/server-legacy/codemod also 2.4.0; node adapter 2.1.2. Includes schema compatibility changes. Npm published UTC: 2026-10-23T18:20:13.773Z, 2026-10-23T18:21:05.614Z. Server and client 2.4.0 have distinct npm timestamps; the version.released date is their common UTC date. 2026-12-22: server package 2.6.0 adds the MCP Events extension (subscribe, signed delivery, retry), which its makers call experimental. Also tagged workflow-automation for that part, as the ChatGPT side of the same events is.",
+  "checked": "2026-12-22",
   "falsifiers": [
     "Published client/server tags diverge, v1 maintenance policy changes, or supported protocol changes.",
     "Release tarball notices contradict licence metadata.",
@@ -160,8 +168,8 @@
     "notes": "Client and server libraries run in integrating applications; stdio and Streamable HTTP support. OAuth helpers are not an end-to-end privacy or authorization guarantee. Storage, logs, tool results and credential routing depend on host implementation."
   },
   "version": {
-    "latest": "2.4.0",
-    "source": "https://registry.npmjs.org/@modelcontextprotocol%2Fserver",
-    "released": "2026-10-23"
+    "latest": "@modelcontextprotocol/server@2.6.0",
+    "released": "2026-12-17",
+    "source": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/@modelcontextprotocol/server@2.6.0"
   }
 }

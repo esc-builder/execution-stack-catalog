@@ -1,0 +1,58 @@
+{
+  "format_version": "0.1",
+  "id": "claw-orchestrator",
+  "name": "Claw Orchestrator",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "workflow-automation"
+  ],
+  "does": "Runs several coding agents as lasting sessions behind one interface, with handed-out jobs, spending caps and a switch to another engine at a usage limit.",
+  "pieces": [
+    {
+      "piece": "Claw Orchestrator",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/Enderfga/claw-orchestrator",
+    "repo": "https://github.com/Enderfga/claw-orchestrator"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Enderfga/claw-orchestrator",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "Embedding the runtime in your own service",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Enderfga/claw-orchestrator",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "spend caps",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Also usable as a TypeScript library and as a tool server for chat apps. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

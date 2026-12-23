@@ -1,0 +1,61 @@
+{
+  "format_version": "0.1",
+  "id": "muse-mcp-bridge",
+  "name": "muse-mcp-bridge",
+  "kind": "product",
+  "layers": [
+    "task-graph",
+    "skills-mcp"
+  ],
+  "does": "Small task inbox on a Cloudflare Worker with D1, through which Claude, Gemini and Meta Muse hand tasks to each other.",
+  "pieces": [
+    {
+      "piece": "muse-mcp-bridge",
+      "modes": [
+        {
+          "mode": "free-serverless"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/alan8983/muse-mcp-bridge",
+    "repo": "https://github.com/alan8983/muse-mcp-bridge"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/alan8983/muse-mcp-bridge",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "A tiny MCP task inbox",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/alan8983/muse-mcp-bridge",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "Take the oldest pending task addressed to you",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "It stores tasks and leases them; it does not wake an agent. No links between tasks. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

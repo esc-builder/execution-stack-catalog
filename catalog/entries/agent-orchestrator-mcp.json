@@ -1,0 +1,51 @@
+{
+  "format_version": "0.1",
+  "id": "agent-orchestrator-mcp",
+  "name": "Agent Orchestrator (ralphkrauss)",
+  "kind": "product",
+  "layers": [
+    "agent-workspace",
+    "skills-mcp"
+  ],
+  "does": "Local tool server through which one agent starts, follows and cancels Codex, Claude and Cursor worker runs.",
+  "pieces": [
+    {
+      "piece": "Agent Orchestrator (ralphkrauss)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/ralphkrauss/agent-orchestrator",
+    "repo": "https://github.com/ralphkrauss/agent-orchestrator"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/ralphkrauss/agent-orchestrator",
+        "accessed": "2026-12-22 20:40 Pacific",
+        "type": "official-repo",
+        "marker": "Local MCP orchestrator for managing Codex, Claude, and Cursor worker runs",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "A different product from the one filed as agent-orchestrator. Last change seen 2026-05-25. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
