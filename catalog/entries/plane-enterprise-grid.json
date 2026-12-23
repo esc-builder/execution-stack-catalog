@@ -1,0 +1,87 @@
+{
+  "format_version": "0.4",
+  "id": "plane-enterprise-grid",
+  "name": "Plane Enterprise Grid workflows and approvals",
+  "kind": "service",
+  "layers": [
+    "task-graph",
+    "approvals",
+    "workflow-automation"
+  ],
+  "does": "Paid Plane work-item workflows with designated approval gates and transition conditions supporting scripts and webhooks.",
+  "pieces": [
+    {
+      "piece": "Enterprise Grid",
+      "modes": [
+        {
+          "mode": "paid-hosted"
+        },
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Enterprise subscription terms (exact license not checked)",
+    "class": "unknown"
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Enterprise Grid pricing is quote on request; no free approval-flow entitlement established."
+  },
+  "plan_required": "paid-plan",
+  "links": {
+    "official": "https://docs.plane.so/workflows-and-approvals/workflows",
+    "pricing": "https://plane.so/pricing"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Documented plan; release history not checked."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.plane.so/workflows-and-approvals/workflows",
+        "marker": "Approval flows Enterprise Grid",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.plane.so/workflows-and-approvals/workflows",
+        "marker": "designated approvers accept or reject it",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.plane.so/workflows-and-approvals/workflows",
+        "marker": "sends a webhook to an external service",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.plane.so/work-items/work-item-details",
+        "marker": "This work item can't start until the other one finishes.",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://plane.so/pricing",
+        "marker": "Quote on request",
+        "type": "official-pricing",
+        "accessed": "2026-12-22 17:21 Pacific",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "The paid Enterprise Grid version is distinct from the free community entry. Approval flow is a Plane state transition gate, not an external agent authorization or proof of a successful registry claim.",
+  "checked": "2026-12-22"
+}
