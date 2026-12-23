@@ -1,0 +1,57 @@
+{
+  "format_version": "0.4",
+  "id": "likec4",
+  "name": "LikeC4",
+  "kind": "product",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Generate live software architecture diagrams from code.",
+  "pieces": [
+    {
+      "piece": "LikeC4",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Surveyed local or self-host route; infrastructure and optional editions separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit date not independently established."
+  },
+  "links": {
+    "official": "https://github.com/likec4/likec4",
+    "repo": "https://github.com/likec4/likec4"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/likec4/likec4",
+        "marker": "MIT License",
+        "type": "official-repo",
+        "accessed": "2026-12-22 17:11 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/likec4/likec4",
+        "marker": "live diagrams generated from your code",
+        "type": "official-repo",
+        "accessed": "2026-12-22 17:11 Pacific",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Model-based diagrams; requires integration to project an existing model.",
+  "checked": "2026-12-22"
+}
