@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "showme-vynoriq",
+  "name": "ShowMe",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "voice",
+    "approvals"
+  ],
+  "does": "Windows and Mac assistant that teaches a task on the user's own screen or does it one step at a time.",
+  "pieces": [
+    {
+      "piece": "ShowMe",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/vynoriq/showme",
+    "repo": "https://github.com/vynoriq/showme"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last change on the default branch 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/vynoriq/showme/blob/dccbf1ed8ce1aa52d3ea24d6a74331624663bcbf/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "moves the mouse and types for you",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/vynoriq/showme/blob/dccbf1ed8ce1aa52d3ea24d6a74331624663bcbf/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "Say or type what you want to do",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/vynoriq/showme/blob/dccbf1ed8ce1aa52d3ea24d6a74331624663bcbf/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "asks before anything risky",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/vynoriq/showme/blob/dccbf1ed8ce1aa52d3ea24d6a74331624663bcbf/LICENSE",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Its page calls the Mac version a preview.",
+  "checked": "2026-12-22"
+}

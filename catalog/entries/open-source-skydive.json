@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "open-source-skydive",
+  "name": "Open Source Skydive",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "voice"
+  ],
+  "does": "Desktop copilot for macOS and Windows that points in an app and waits for the user before it acts.",
+  "pieces": [
+    {
+      "piece": "Open Source Skydive",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/PansaLegrand/open-source-skydive",
+    "repo": "https://github.com/PansaLegrand/open-source-skydive"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last change on the default branch 2026-12-18. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/PansaLegrand/open-source-skydive/blob/230b7819f3590e4b981fa44405cb2f422b4972c2/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "desktop copilot you can interrupt",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/PansaLegrand/open-source-skydive/blob/230b7819f3590e4b981fa44405cb2f422b4972c2/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "Type or speak a request",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/PansaLegrand/open-source-skydive/blob/230b7819f3590e4b981fa44405cb2f422b4972c2/LICENSE",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Its page calls it a developer preview.",
+  "checked": "2026-12-22"
+}

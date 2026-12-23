@@ -1,0 +1,72 @@
+{
+  "format_version": "0.1",
+  "id": "friedliver-code",
+  "name": "FriedLiver Code",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "voice",
+    "approvals"
+  ],
+  "does": "App built on VS Code that reads and works Windows and Mac apps with an AI agent the user already has.",
+  "pieces": [
+    {
+      "piece": "FriedLiver Code",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/MrArun005/FriedLiver-Code",
+    "repo": "https://github.com/MrArun005/FriedLiver-Code"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last change on the default branch 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/MrArun005/FriedLiver-Code/blob/50537b36b45a94dc30f3f482fa8807bd8eda4bf2/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "works out the steps and does them",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/MrArun005/FriedLiver-Code/blob/50537b36b45a94dc30f3f482fa8807bd8eda4bf2/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "Talk to it or type",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/MrArun005/FriedLiver-Code/blob/50537b36b45a94dc30f3f482fa8807bd8eda4bf2/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "always asks before",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/MrArun005/FriedLiver-Code/blob/50537b36b45a94dc30f3f482fa8807bd8eda4bf2/LICENSE",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. The coding-agent layer is left out because it runs other coding agents.",
+  "checked": "2026-12-22"
+}
