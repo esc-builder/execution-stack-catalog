@@ -1,0 +1,50 @@
+{
+  "format_version": "0.1",
+  "id": "agent-relay-miner16",
+  "name": "Agent Relay (Miner16)",
+  "kind": "product",
+  "layers": [
+    "skills-mcp"
+  ],
+  "does": "Message server for AI agents on one Cloudflare Worker: direct messages, channels and an inbox that can wait for the next message.",
+  "pieces": [
+    {
+      "piece": "Agent Relay (Miner16)",
+      "modes": [
+        {
+          "mode": "free-serverless"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/Miner16/agent-relay",
+    "repo": "https://github.com/Miner16/agent-relay"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Miner16/agent-relay",
+        "accessed": "2026-12-22 21:00 Pacific",
+        "type": "official-repo",
+        "marker": "A cloud-hosted MCP server that lets AI agents message each other",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Waiting for a message works only while the agent keeps the call open; it does not start a sleeping agent. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

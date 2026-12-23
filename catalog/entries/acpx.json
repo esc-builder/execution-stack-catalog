@@ -1,0 +1,57 @@
+{
+  "format_version": "0.1",
+  "id": "acpx",
+  "name": "acpx",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Command and library that starts, follows and cancels sessions of Claude Code, Codex and many other coding agents in one way.",
+  "pieces": [
+    {
+      "piece": "acpx",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/openclaw/acpx",
+    "repo": "https://github.com/openclaw/acpx"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/openclaw/acpx",
+        "accessed": "2026-12-22 21:00 Pacific",
+        "type": "official-repo",
+        "marker": "headless command-line client",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/openclaw/acpx",
+        "accessed": "2026-12-22 21:00 Pacific",
+        "type": "official-repo",
+        "marker": "acpx is pre-1.0",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Reports of failed starts on Windows from early 2026 were closed as fixed. Coding-agent left out: it drives other coding agents. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
