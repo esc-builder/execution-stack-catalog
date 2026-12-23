@@ -1,0 +1,54 @@
+{
+  "format_version": "0.1",
+  "id": "spartito",
+  "name": "Spartito",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Runs Claude Code and Codex agents in parallel, each in its own worktree, through one orchestrator agent.",
+  "pieces": [
+    {
+      "piece": "Spartito",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://pypi.org/project/spartito/0.2.0"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release 0.2.0 on 2026-11-13. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "0.2.0",
+    "released": "2026-11-13",
+    "source": "https://pypi.org/project/spartito/0.2.0"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://pypi.org/project/spartito/0.2.0",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-release",
+        "marker": "each in its own git worktree, steered through one orchestrator agent",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "The maker states Windows is not supported. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,57 @@
+{
+  "format_version": "0.1",
+  "id": "claude-code-session-messages",
+  "name": "Claude Code cross-session messaging",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Lets running Claude Code sessions send each other messages; an idle session starts a turn when one arrives.",
+  "pieces": [
+    {
+      "piece": "Claude Code cross-session messaging",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "subscription",
+    "limits": "Uses the usage limits of the signed-in plan; exact amounts were not verified."
+  },
+  "links": {
+    "official": "https://code.claude.com/docs/en/cross-session-messaging",
+    "docs": "https://code.claude.com/docs/en/cross-session-messaging"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://code.claude.com/docs/en/cross-session-messaging",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "On native Windows, it requires Claude Code v2.1.234 or later",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://code.claude.com/docs/en/cross-session-messaging",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "send back one notice when that session next goes idle",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Works between Claude Code sessions only, not with chat apps. The vendor says a message from another session never counts as the user's approval. Filed under workflow-automation because a message triggers work. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

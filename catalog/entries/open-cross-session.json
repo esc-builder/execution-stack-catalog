@@ -1,0 +1,62 @@
+{
+  "format_version": "0.1",
+  "id": "open-cross-session",
+  "name": "Open Cross-session (ocs)",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Lets Claude Code, ChatGPT Desktop tasks and other coding agents message and wake each other on one or several computers, without a server.",
+  "pieces": [
+    {
+      "piece": "Open Cross-session (ocs)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/leeguooooo/open-cross-session",
+    "repo": "https://github.com/leeguooooo/open-cross-session"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v0.9.49 on 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v0.9.49",
+    "released": "2026-12-22",
+    "source": "https://github.com/leeguooooo/open-cross-session/releases/tag/v0.9.49"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/leeguooooo/open-cross-session",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Public, MIT License",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/leeguooooo/open-cross-session",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "wakes the target session for real instead of only writing a file",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "The desktop-app route is not an official interface of the app makers. Filed under workflow-automation because a message triggers work; skills-mcp left out: it is not a tool server. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

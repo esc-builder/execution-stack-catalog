@@ -1,0 +1,49 @@
+{
+  "format_version": "0.1",
+  "id": "gemini-scheduled-actions",
+  "name": "Gemini schedules",
+  "kind": "service",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Runs a prompt in the Gemini app on a schedule.",
+  "pieces": [
+    {
+      "piece": "Gemini schedules",
+      "modes": [
+        {
+          "mode": "vendor-app"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Hosted service terms",
+    "class": "service-terms"
+  },
+  "cost": {
+    "model": "mixed",
+    "limits": "How often a task may run depends on the Google AI plan."
+  },
+  "links": {
+    "official": "https://support.google.com/gemini/answer/16316416?co=GENIE.Platform%3DDesktop&hl=en"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://support.google.com/gemini/answer/16316416?co=GENIE.Platform%3DDesktop&hl=en",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "by scheduling recurring actions",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "A separate help page describes starting a task from a matching Gmail message on paid plans. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

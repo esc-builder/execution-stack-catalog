@@ -1,0 +1,62 @@
+{
+  "format_version": "0.1",
+  "id": "icons8-hub",
+  "name": "Hub by Icons8",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Splits a goal over many Claude Code or Codex sessions on the user's own computer and follows them.",
+  "pieces": [
+    {
+      "piece": "Hub by Icons8",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/icons8/hub",
+    "repo": "https://github.com/icons8/hub"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v1.20.1 on 2026-12-22. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v1.20.1",
+    "released": "2026-12-22",
+    "source": "https://github.com/icons8/hub/releases/tag/v1.20.1"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/icons8/hub",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Public, Apache License 2.0",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/icons8/hub",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Sessions run in bypassPermissions mode like on Claude Code",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "By default its sessions act without asking first. Task-graph left out: blocking links between tasks were not seen on the part read. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

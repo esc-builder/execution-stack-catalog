@@ -1,0 +1,57 @@
+{
+  "format_version": "0.1",
+  "id": "nattermatic",
+  "name": "nattermatic",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Messages between coding agents on different computers, with a setting for how far an agent may act on them.",
+  "pieces": [
+    {
+      "piece": "nattermatic",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The software is free; the agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://github.com/tombaldwin/nattermatic",
+    "repo": "https://github.com/tombaldwin/nattermatic"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/tombaldwin/nattermatic",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Public, MIT License",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/tombaldwin/nattermatic",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-repo",
+        "marker": "Apple silicon Macs and Linux",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "No Windows build. Very small project; release date not established. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

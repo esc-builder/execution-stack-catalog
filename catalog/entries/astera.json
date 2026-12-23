@@ -1,0 +1,57 @@
+{
+  "format_version": "0.1",
+  "id": "astera",
+  "name": "Astera",
+  "kind": "product",
+  "layers": [
+    "agent-workspace"
+  ],
+  "does": "Desktop workspace for Claude Code, Codex and other agents that turns a larger goal into jobs and tracks them.",
+  "pieces": [
+    {
+      "piece": "Astera",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0 as stated by the maker; not checked in the repository",
+    "class": "unknown"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "The agents it runs use their own plans."
+  },
+  "links": {
+    "official": "https://astera.run/",
+    "docs": "https://astera.run/guide.html"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Vendor page read 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://astera.run/guide.html",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "coordinate larger work through a visible Jobs graph",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://astera.run/guide.html",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "desktop workspace for Claude Code, Codex, Google Antigravity, and OpenCode",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Task-graph left out until a page shows one job blocking another in detail. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

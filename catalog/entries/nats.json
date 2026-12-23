@@ -1,0 +1,58 @@
+{
+  "format_version": "0.1",
+  "id": "nats",
+  "name": "NATS JetStream",
+  "kind": "product",
+  "layers": [
+    "workflow-automation"
+  ],
+  "does": "Message server that stores messages, waits for an acknowledgement and delivers again when none comes.",
+  "pieces": [
+    {
+      "piece": "NATS JetStream",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://nats.io/",
+    "docs": "https://docs.nats.io/concepts/jetstream",
+    "repo": "https://github.com/nats-io/nats-server"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release v2.15.4 on 2026-12-15. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "v2.15.4",
+    "released": "2026-12-15",
+    "source": "https://github.com/nats-io/nats-server/releases/tag/v2.15.4"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://docs.nats.io/concepts/jetstream",
+        "accessed": "2026-12-22 19:50 Pacific",
+        "type": "official-docs",
+        "marker": "JetStream adds a persistence layer on top",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Core NATS alone delivers at most once. It wakes no chat app by itself. Filed as the other message queues are. Facts from the maker's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}
