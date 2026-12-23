@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "openskydive-mars-crm-agent",
+  "name": "OpenSkydive (Mars-CRM-Agent)",
+  "kind": "product",
+  "layers": [
+    "computer-control"
+  ],
+  "does": "Desktop app and local MCP service that lets AI agents work Mac and Windows apps with their own cursors.",
+  "pieces": [
+    {
+      "piece": "OpenSkydive (Mars-CRM-Agent)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+    "repo": "https://github.com/Mars-CRM-Agent/OpenSkydive"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last change on the default branch 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/Mars-CRM-Agent/OpenSkydive/blob/d39d5c5244d7ca1493a0ec25167416df4f83a402/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "MCP computer use for any AI agent",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/Mars-CRM-Agent/OpenSkydive/blob/d39d5c5244d7ca1493a0ec25167416df4f83a402/LICENSE",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Its page calls the Windows version a preview. The voice layer is left out because the part of the page read does not describe it.",
+  "checked": "2026-12-22"
+}

@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "openskydive-thinkflowlab",
+  "name": "openSkydive (ThinkFlowLab)",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "voice"
+  ],
+  "does": "Desktop agent for macOS, Windows and Linux that clicks and types through apps; other AI clients can drive it over MCP.",
+  "pieces": [
+    {
+      "piece": "openSkydive (ThinkFlowLab)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/ThinkFlowLab/openSkydive",
+    "repo": "https://github.com/ThinkFlowLab/openSkydive"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last change on the default branch 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/ThinkFlowLab/openSkydive/blob/961422201193499e8e6b1e1eb6f120f9dda93973/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "an agent clicks",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ThinkFlowLab/openSkydive/blob/961422201193499e8e6b1e1eb6f120f9dda93973/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "Say or type a task",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/ThinkFlowLab/openSkydive/blob/961422201193499e8e6b1e1eb6f120f9dda93973/LICENSE",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

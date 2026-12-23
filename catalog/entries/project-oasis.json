@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "project-oasis",
+  "name": "PROJECT OASIS",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "voice"
+  ],
+  "does": "Voice control for Windows that clicks buttons by name or number and runs longer tasks with a chosen model.",
+  "pieces": [
+    {
+      "piece": "PROJECT OASIS",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/dhanushscience/PROJECT-OASIS",
+    "repo": "https://github.com/dhanushscience/PROJECT-OASIS"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last change on the default branch 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/dhanushscience/PROJECT-OASIS/blob/e4755eac50aa4354dac3f152cfe5d17dee3f6f9a/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "clicks buttons on your screen by name or number",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/dhanushscience/PROJECT-OASIS/blob/e4755eac50aa4354dac3f152cfe5d17dee3f6f9a/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "open-source voice control for Windows",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/dhanushscience/PROJECT-OASIS/blob/e4755eac50aa4354dac3f152cfe5d17dee3f6f9a/LICENSE",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested. Its Rust package file says MIT OR Apache-2.0; the licence file is Apache-2.0.",
+  "checked": "2026-12-22"
+}

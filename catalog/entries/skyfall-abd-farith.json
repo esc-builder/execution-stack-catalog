@@ -1,0 +1,64 @@
+{
+  "format_version": "0.1",
+  "id": "skyfall-abd-farith",
+  "name": "Skyfall",
+  "kind": "product",
+  "layers": [
+    "computer-control",
+    "voice"
+  ],
+  "does": "Voice and screen assistant for Windows that looks at the app in use, plans the steps and carries them out.",
+  "pieces": [
+    {
+      "piece": "Skyfall",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/abd-farith/skyfall",
+    "repo": "https://github.com/abd-farith/skyfall"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Last change on the default branch 2026-12-22. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/abd-farith/skyfall/blob/320c3ad1040cf5f387bd57b5f7bd913a9c8bb043/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "plans the steps",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/abd-farith/skyfall/blob/320c3ad1040cf5f387bd57b5f7bd913a9c8bb043/README.md",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "voice and screen assistant for Windows",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/abd-farith/skyfall/blob/320c3ad1040cf5f387bd57b5f7bd913a9c8bb043/LICENSE",
+        "accessed": "2026-12-22 17:43 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Facts from the project's own pages. Not installed or tested.",
+  "checked": "2026-12-22"
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## Catalog: ten desktop assistants
+
+- Add Skyfall, Glidebridge, localdive, PROJECT OASIS, OpenSkydive (Mars-CRM-Agent), Open Source Skydive, OpenClicky, openSkydive (ThinkFlowLab), ShowMe and FriedLiver Code. Facts come from each project's own page and licence file at a fixed commit. None was installed or tested.
+
 ## Catalog: optional workspace visualization layer
 
 - Add a visualization and layout layer distinct from authoritative task records, monitoring and computer control. Reclassify Cytoscape.js, Mermaid and NetworkX; add sourced diagram, layout, 3D and XR entries. Include the matching guide step and order, not a claim that any of these tools has been installed or tested.
