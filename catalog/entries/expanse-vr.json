@@ -1,0 +1,57 @@
+{
+  "format_version": "0.4",
+  "id": "expanse-vr",
+  "name": "Expanse",
+  "kind": "product",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Experimental VR desktop visualizer with a host screen capture server and Three.js client.",
+  "pieces": [
+    {
+      "piece": "Expanse",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "unknown",
+    "limits": "Library or source route only; hardware, hosting and integration costs separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://github.com/joshpaulchan/expanse",
+    "repo": "https://github.com/joshpaulchan/expanse"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/joshpaulchan/expanse",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "A VR Desktop Visualizer",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/joshpaulchan/expanse",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "MIT",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Repository describes Google Cardboard and a phone; current compatibility, maintenance and privacy not established.",
+  "checked": "2026-12-22"
+}

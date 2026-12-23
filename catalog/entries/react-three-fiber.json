@@ -1,0 +1,55 @@
+{
+  "format_version": "0.4",
+  "id": "react-three-fiber",
+  "name": "React Three Fiber",
+  "kind": "library",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "React renderer for Three.js scenes with declarative components.",
+  "pieces": [
+    {
+      "piece": "Library",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Library or source route only; hardware, hosting and integration costs separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://github.com/pmndrs/react-three-fiber",
+    "repo": "https://github.com/pmndrs/react-three-fiber"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/pmndrs/react-three-fiber",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Requires matching React major version and Three.js; this is a renderer adapter.",
+  "checked": "2026-12-22",
+  "relations": {
+    "depends_on": [
+      "three-js"
+    ]
+  }
+}

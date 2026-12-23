@@ -1,0 +1,57 @@
+{
+  "format_version": "0.4",
+  "id": "structurizr",
+  "name": "Structurizr",
+  "kind": "product",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "C4 model-based architecture diagrams from one model; local diagram viewer and layout editing.",
+  "pieces": [
+    {
+      "piece": "Structurizr",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Surveyed local or self-host route; infrastructure and optional editions separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit date not independently established."
+  },
+  "links": {
+    "official": "https://github.com/structurizr/structurizr",
+    "repo": "https://github.com/structurizr/structurizr"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/structurizr/structurizr",
+        "marker": "Apache License 2.0",
+        "type": "official-repo",
+        "accessed": "2026-12-22 17:11 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://docs.structurizr.com/local",
+        "marker": "view diagrams and modify their layout",
+        "type": "official-docs",
+        "accessed": "2026-12-22 17:11 Pacific",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Current consolidated local tooling; older Lite repo archived. No task dependencies implied.",
+  "checked": "2026-12-22"
+}

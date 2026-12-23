@@ -4,7 +4,7 @@
   "name": "Mermaid",
   "kind": "library",
   "layers": [
-    "task-graph"
+    "workspace-visualization"
   ],
   "does": "Diagram renderer using Markdown-like diagram syntax.",
   "pieces": [
@@ -18,13 +18,12 @@
     }
   ],
   "license": {
-    "name": "Not established",
-    "class": "unknown",
-    "notes": "Exact license not established by the reviewed source excerpt."
+    "name": "MIT",
+    "class": "osi-open-source"
   },
   "cost": {
-    "model": "unknown",
-    "limits": "Total hosting, service and data costs not established."
+    "model": "free",
+    "limits": "Open-source library; hosting and integrations are separate."
   },
   "maturity": {
     "project_status": "unknown",
@@ -43,9 +42,16 @@
         "type": "official-repo",
         "marker": "Mermaid v13 is a rewrite of Mermaid",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/mermaid-js/mermaid",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "README describes repository and package restructuring for version 13; actual released package and compatibility require separate verification. 2026-12-22 layer check: the pages read show no link that says one task blocks another. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
-  "checked": "2026-12-12"
+  "notes": "README describes repository and package restructuring for version 13; actual released package and compatibility require separate verification. Diagram rendering from text; a flowchart is not a task-record system.",
+  "checked": "2026-12-22"
 }

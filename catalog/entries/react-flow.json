@@ -1,0 +1,57 @@
+{
+  "format_version": "0.4",
+  "id": "react-flow",
+  "name": "React Flow",
+  "kind": "library",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "React components for interactive node-link diagrams and editors.",
+  "pieces": [
+    {
+      "piece": "Library",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Library or source route only; hardware, hosting and integration costs separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://reactflow.dev/",
+    "repo": "https://github.com/xyflow/xyflow"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/xyflow/xyflow",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://reactflow.dev/",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-docs",
+        "marker": "A customizable React component for building node-based editors",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Browser library; paid Pro support separate.",
+  "checked": "2026-12-22"
+}

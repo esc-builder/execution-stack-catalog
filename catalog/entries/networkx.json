@@ -4,7 +4,7 @@
   "name": "NetworkX",
   "kind": "library",
   "layers": [
-    "task-graph"
+    "workspace-visualization"
   ],
   "does": "Python library for building and analysing graphs: reachability, ancestors and descendants, strongly connected components, cycles, topological sort, shortest paths and many more algorithms.",
   "pieces": [
@@ -55,9 +55,16 @@
         "type": "official-release",
         "marker": "3.7",
         "read": "full"
+      },
+      {
+        "url": "https://networkx.org/documentation/stable/reference/drawing.html",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-docs",
+        "marker": "Draw networks with matplotlib",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "PyPI 2026-12-06: requires Python 3.12 or newer (excluding 3.14.1). Earlier research names it an independent structural check, not an evidence engine; running it inside Python Workers (Pyodide) is not established. 2026-12-22 layer check: a code library for graphs in general; it holds no tasks. It keeps task-graph only because an entry needs a layer and no other one fits. Do not count it as filling that layer.",
-  "checked": "2026-12-06"
+  "notes": "PyPI 2026-12-06: requires Python 3.12 or newer (excluding 3.14.1). Earlier research names it an independent structural check, not an evidence engine; running it inside Python Workers (Pyodide) is not established. Graph analysis plus basic graph drawing and layout; not a task-record system.",
+  "checked": "2026-12-22"
 }

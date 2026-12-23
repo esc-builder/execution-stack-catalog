@@ -1,0 +1,57 @@
+{
+  "format_version": "0.4",
+  "id": "elkjs",
+  "name": "elkjs",
+  "kind": "library",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Automatic diagram layout for nodes, edges and ports; computes positions rather than rendering the diagram.",
+  "pieces": [
+    {
+      "piece": "Library",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "EPL-2.0 OR GPL-3.0-or-later",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Library or source route only; hardware, hosting and integration costs separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit recency not independently established."
+  },
+  "links": {
+    "official": "https://github.com/kieler/elkjs",
+    "repo": "https://github.com/kieler/elkjs"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/kieler/elkjs",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "node.js module",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/kieler/elkjs/blob/master/package.json",
+        "accessed": "2026-12-22 17:09 Pacific",
+        "type": "official-repo",
+        "marker": "EPL-2.0 OR GPL-3.0-or-later",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Layout component only; pair with a renderer.",
+  "checked": "2026-12-22"
+}
