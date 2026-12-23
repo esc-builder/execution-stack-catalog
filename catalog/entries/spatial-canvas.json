@@ -1,0 +1,57 @@
+{
+  "format_version": "0.4",
+  "id": "spatial-canvas",
+  "name": "Spatial Canvas",
+  "kind": "product",
+  "layers": [
+    "workspace-visualization"
+  ],
+  "does": "Windows zoomable 2D spatial workspace for live application windows, sticky notes and connectors.",
+  "pieces": [
+    {
+      "piece": "Spatial Canvas",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Spatial Canvas License",
+    "class": "source-available"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Surveyed local or self-host route; infrastructure and optional editions separate."
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "Release or commit date not independently established."
+  },
+  "links": {
+    "official": "https://github.com/13auth/spatial-canvas",
+    "repo": "https://github.com/13auth/spatial-canvas"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/13auth/spatial-canvas",
+        "marker": "An infinite, zoomable workspace for your *real, running* apps.",
+        "type": "official-repo",
+        "accessed": "2026-12-22 17:11 Pacific",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/13auth/spatial-canvas/blob/main/LICENSE",
+        "marker": "Spatial Canvas License",
+        "type": "official-repo",
+        "accessed": "2026-12-22 17:11 Pacific",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Personal, educational and internal use is free under the source-available terms; no commercial exploitation or redistribution rights inferred. Not a 3D renderer. No agent computer-control capability established.",
+  "checked": "2026-12-22"
+}
