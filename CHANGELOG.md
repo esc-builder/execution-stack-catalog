@@ -1,5 +1,10 @@
 # Changelog
 
+## Catalog: agents that analyse markets, and tests for skills
+
+- Add clawock, TradeMonty Trading Agent for Hermes, OpenMobius-skill and Condor. BMad Method 7.3.0 now also carries the layers for skills and for evaluation, because its Toolsmith builds skills and its bmad-eval tests them.
+- Facts come from the projects' own files at a fixed commit. None was installed or tested, and nothing here says that a trading agent makes money.
+
 ## Catalog: reading video transcripts
 
 - Add yt-dlp, YouTube Transcript API, tube-bridge, yttranscript-mcp and Supadata to source capture. Three of them also offer tools over MCP, and two search local collections by meaning, so they carry those layers too.
