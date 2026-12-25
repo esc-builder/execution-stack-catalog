@@ -1,0 +1,82 @@
+{
+  "format_version": "0.4",
+  "id": "clawock",
+  "name": "clawock",
+  "kind": "product",
+  "layers": [
+    "trading-research-agents",
+    "trading-signal-record"
+  ],
+  "does": "Research desk for Hong Kong and US stocks: code gathers and checks, a model argues and writes a versioned decision, and code scores each decision later and publishes the record.",
+  "pieces": [
+    {
+      "piece": "clawock",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Open source. Model and data costs depend on the services it is given."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Latest commit read is of 2026-12-26 local time of the repository; tags up to v0.5.1. Its public record runs from May 2026. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "0.5.1",
+    "source": "https://github.com/KCNyu/clawock/tags"
+  },
+  "acts_on_accounts": false,
+  "deterministic": false,
+  "llm_role": "core",
+  "asset_classes": [
+    "equities"
+  ],
+  "links": {
+    "official": "https://github.com/KCNyu/clawock",
+    "repo": "https://github.com/KCNyu/clawock"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/KCNyu/clawock/blob/a6ae5b5e312f98409881f892f0dc4eb6e546f7e9/README.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "AI argues. Code settles. The losses stay on the page.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/KCNyu/clawock/blob/a6ae5b5e312f98409881f892f0dc4eb6e546f7e9/docs/how-the-desk-works.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "LLMs propose trades; Python settles them and computes the scorecard",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/KCNyu/clawock/blob/a6ae5b5e312f98409881f892f0dc4eb6e546f7e9/docs/how-the-desk-works.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "Repeated opinions on the same thesis count once",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/KCNyu/clawock/blob/a6ae5b5e312f98409881f892f0dc4eb6e546f7e9/LICENSE",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Execution stays with a person, by its own page. trading-signal-record: it stores each decision before the outcome and scores it. Not tagged as an agent workspace: it plugs into one. Its page says that its active calls have not beaten buying and holding. Not installed or tested.",
+  "checked": "2026-12-25"
+}

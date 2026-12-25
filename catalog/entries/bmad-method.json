@@ -5,9 +5,11 @@
   "kind": "product",
   "layers": [
     "coding-agent",
-    "context-delivery"
+    "context-delivery",
+    "skills-mcp",
+    "evaluation"
   ],
-  "does": "Method and skill set for planning and building software with agents, from idea to code.",
+  "does": "Method and skill set for planning and building software with agents, from idea to code. Its Toolsmith module builds and tests skills and agents.",
   "pieces": [
     {
       "piece": "BMad Method",
@@ -35,8 +37,8 @@
     "basis": "Last push to the repository 2026-12-22. This is not a reliability or security test."
   },
   "version": {
-    "latest": "v7.2.1",
-    "released": "2026-12-07",
+    "latest": "v7.3.0",
+    "released": "2026-12-22",
     "source": "https://github.com/bmad-code-org/BMAD-METHOD/releases"
   },
   "evidence": {
@@ -62,9 +64,30 @@
         "type": "official-repo",
         "marker": "MIT License",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/CHANGELOG.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "v7.3.0 - 2026-12-22",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/toolsmith/bmad-toolsmith/SKILL.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "Smithy builds, reviews and maintains BMad skills, agents, document templates and modules",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/bmad-code-org/BMAD-METHOD/blob/2047f07bc848a1f92fa28790237092cf3d260427/skills/toolsmith/bmad-eval/SKILL.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "Designs and runs skill evals, grades evidence and compares behavior",
+        "read": "excerpt-only"
       }
     ]
   },
-  "notes": "Facts from the project's own pages. Not installed or tested.",
-  "checked": "2026-12-22"
+  "notes": "Facts from the project's own pages. skills-mcp: Toolsmith builds, reviews and packages skills. evaluation: bmad-eval runs and grades tests of skills. Not installed or tested.",
+  "checked": "2026-12-25"
 }
