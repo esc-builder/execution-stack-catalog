@@ -1,0 +1,66 @@
+{
+  "format_version": "0.4",
+  "id": "pymupdf",
+  "name": "PyMuPDF (with its layout model)",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Reads, draws and changes PDFs; with its layout model it also gives Markdown with tables. Fast, and it knows the place of every word.",
+  "pieces": [
+    {
+      "piece": "Local PyMuPDF (with its layout model)",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0 or a commercial licence",
+    "class": "mixed",
+    "notes": "The licence of the layout package is not stated on its package page."
+  },
+  "cost": {
+    "model": "free"
+  },
+  "version": {
+    "latest": "2.3",
+    "released": "2026-12-18",
+    "source": "https://pypi.org/project/pymupdf4llm/"
+  },
+  "links": {
+    "official": "https://github.com/pymupdf/PyMuPDF",
+    "repo": "https://github.com/pymupdf/PyMuPDF"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release 2.3 on 2026-12-18. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/pymupdf/pymupdf4llm/HEAD/LICENSE",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "GNU AFFERO GENERAL PUBLIC LICENSE",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://pypi.org/project/pymupdf4llm/",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-release",
+        "marker": "The pymupdf-2.x package now contains the 4llm code",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "capture_role": "parser",
+  "notes": "Tried on 2026-12-25 on two processor cores without a graphics card, on ten public documents; counted were table values in their own row and column. Version 2.3 on PDFs with real text: layout mode 345 of 361, the older find_tables 181. Under one second a page. A good second reader beside Docling.",
+  "checked": "2026-12-25"
+}

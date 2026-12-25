@@ -56,6 +56,6 @@
       }
     ]
   },
-  "notes": "Facts from the project's own pages. Not installed or tested.",
-  "checked": "2026-12-22"
+  "notes": "Tried on 2026-12-25 on two processor cores without a graphics card, on ten public documents; counted were table values in their own row and column. Version 0.1.10: Word, slides and a web page 81 of 81, PDFs with real text 49 of 361. It gives no page or place. Facts beyond that come from the project's own pages.",
+  "checked": "2026-12-25"
 }

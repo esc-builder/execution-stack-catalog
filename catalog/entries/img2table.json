@@ -1,0 +1,58 @@
+{
+  "format_version": "0.4",
+  "id": "img2table",
+  "name": "img2table",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Finds tables in pictures and PDFs by their lines, without a neural network, and fills them with a text recognizer of your choice.",
+  "pieces": [
+    {
+      "piece": "Local img2table",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "version": {
+    "latest": "2.0.0",
+    "released": "2026-05-10",
+    "source": "https://pypi.org/project/img2table/"
+  },
+  "links": {
+    "official": "https://github.com/xavctn/img2table",
+    "repo": "https://github.com/xavctn/img2table"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release 2.0.0 on 2026-05-10. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/xavctn/img2table/HEAD/README.md",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "table identification and extraction Python Library",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "capture_role": "parser",
+  "notes": "Tried on 2026-12-25 on two processor cores without a graphics card, on ten public documents; counted were table values in their own row and column. Version 2.0.0 with Tesseract, only the scan of 1933: 52 of 212.",
+  "checked": "2026-12-25"
+}

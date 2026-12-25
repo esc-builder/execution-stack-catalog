@@ -1,5 +1,10 @@
 # Changelog
 
+## Catalog: document readers
+
+- Add MinerU, Marker, PyMuPDF, OpenDataLoader PDF, OXR and img2table to source capture.
+- Docling, MarkItDown, MinerU, Marker, PyMuPDF and img2table were tried on ten public documents without a graphics card. Their notes hold the counts: Docling leads on PDFs with real text and Office files, MinerU on old scans. OpenDataLoader PDF and OXR were not tried.
+
 ## Catalog: agents that analyse markets, and tests for skills
 
 - Add clawock, TradeMonty Trading Agent for Hermes, OpenMobius-skill and Condor. BMad Method 7.3.0 now also carries the layers for skills and for evaluation, because its Toolsmith builds skills and its bmad-eval tests them.

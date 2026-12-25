@@ -1,0 +1,59 @@
+{
+  "format_version": "0.4",
+  "id": "marker",
+  "name": "Marker",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Converts PDF, images, slides, Word, sheets, HTML and EPUB to Markdown, JSON or HTML with tables, forms and equations.",
+  "pieces": [
+    {
+      "piece": "Local Marker",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0 (code); modified AI Pubs OpenRAIL-M (model weights)",
+    "class": "mixed",
+    "notes": "Weights are free for research, personal use and companies under USD 5 million of funding or revenue."
+  },
+  "cost": {
+    "model": "free"
+  },
+  "version": {
+    "latest": "2.2.1",
+    "released": "2026-11-27",
+    "source": "https://pypi.org/project/marker-pdf/"
+  },
+  "links": {
+    "official": "https://github.com/datalab-to/marker",
+    "repo": "https://github.com/datalab-to/marker"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release 2.2.1 on 2026-11-27. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/datalab-to/marker/HEAD/README.md",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "Marker converts documents to markdown, JSON, chunks, and HTML",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "capture_role": "parser",
+  "notes": "Tried on 2026-12-25 on two processor cores without a graphics card, on ten public documents; counted were table values in their own row and column. Version 2.2.1, mode fast, only the scan of 1933: 106 of 212, in 12 seconds a page.",
+  "checked": "2026-12-25"
+}
