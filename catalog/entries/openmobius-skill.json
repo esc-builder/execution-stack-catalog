@@ -1,0 +1,69 @@
+{
+  "format_version": "0.4",
+  "id": "openmobius-skill",
+  "name": "OpenMobius-skill",
+  "kind": "template",
+  "layers": [
+    "trading-research-agents",
+    "skills-mcp",
+    "trading-rules"
+  ],
+  "does": "Skill with 2,008 trading knowledge cards, mostly of the ICT and SMC schools, plus market data, indicators and charts for coding agents.",
+  "pieces": [
+    {
+      "piece": "OpenMobius-skill",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Open source. Data costs were not established."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Latest commit read is of 2026-11-12. This is not a reliability or security test."
+  },
+  "acts_on_accounts": false,
+  "deterministic": false,
+  "llm_role": "core",
+  "links": {
+    "official": "https://github.com/MobiusQuant/OpenMobius-skill",
+    "repo": "https://github.com/MobiusQuant/OpenMobius-skill"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/MobiusQuant/OpenMobius-skill/blob/6b060a5658c024e5b79d529c1d05bc9bf97f072e/README.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "A `SKILL.md`-standard skill bringing 2008 curated knowledge cards, real-time",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/MobiusQuant/OpenMobius-skill/blob/6b060a5658c024e5b79d529c1d05bc9bf97f072e/README.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "Multi-school trading knowledge for AI coding agents",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/MobiusQuant/OpenMobius-skill/blob/6b060a5658c024e5b79d529c1d05bc9bf97f072e/LICENSE",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "trading-rules: the cards hold setups and rules. skills-mcp: it is a skill for nine hosts by its own list. The rights in the lessons behind the cards were not checked. Not installed or tested.",
+  "checked": "2026-12-25"
+}

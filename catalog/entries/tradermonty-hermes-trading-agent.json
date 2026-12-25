@@ -1,0 +1,74 @@
+{
+  "format_version": "0.4",
+  "id": "tradermonty-hermes-trading-agent",
+  "name": "TradeMonty Trading Agent for Hermes",
+  "kind": "template",
+  "layers": [
+    "trading-research-agents"
+  ],
+  "does": "Hermes profile and web app for one US stock trader: scheduled briefs, research presets, records and reviews, with a state and dates for each input.",
+  "pieces": [
+    {
+      "piece": "TradeMonty Trading Agent for Hermes",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Open source. Some data sources need a key of their own."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Latest commit read is of 2026-12-18, version 0.1.6. This is not a reliability or security test."
+  },
+  "version": {
+    "latest": "0.1.6",
+    "source": "https://github.com/tradermonty/hermes-trading-agent/tags"
+  },
+  "acts_on_accounts": false,
+  "deterministic": false,
+  "llm_role": "core",
+  "asset_classes": [
+    "equities"
+  ],
+  "links": {
+    "official": "https://github.com/tradermonty/hermes-trading-agent",
+    "repo": "https://github.com/tradermonty/hermes-trading-agent"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/tradermonty/hermes-trading-agent/blob/e492b218b8f9de5a22b20529f1edafaf011c6bd1/README.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "A personal trading agent powered by Claude Trading Skills",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/tradermonty/hermes-trading-agent/blob/e492b218b8f9de5a22b20529f1edafaf011c6bd1/prompts/pre-market-routine.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "Status is exactly one of `fresh`, `carried_forward`, `stale`, `unavailable`, `valid_empty`, `unknown`",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/tradermonty/hermes-trading-agent/blob/e492b218b8f9de5a22b20529f1edafaf011c6bd1/LICENSE",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Its README names read-only account observation, so acts_on_accounts is false. Needs Hermes Agent and the Claude Trading Skills. Not tagged as skills-mcp: it uses skills of another repository. Not installed or tested.",
+  "checked": "2026-12-25"
+}

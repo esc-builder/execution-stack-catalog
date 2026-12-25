@@ -1,0 +1,71 @@
+{
+  "format_version": "0.4",
+  "id": "condor",
+  "name": "Condor",
+  "kind": "product",
+  "layers": [
+    "trading-research-agents",
+    "trading-interface"
+  ],
+  "does": "Telegram bot and agent harness that monitors and trades through the Hummingbot API, with scheduled routines and trading agents.",
+  "pieces": [
+    {
+      "piece": "Condor",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free",
+    "limits": "Open source. Exchange fees, model and hosting costs come on top."
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Latest commit read is of 2026-11-26. This is not a reliability or security test."
+  },
+  "acts_on_accounts": true,
+  "deterministic": false,
+  "llm_role": "core",
+  "asset_classes": [
+    "crypto"
+  ],
+  "links": {
+    "official": "https://github.com/hummingbot/condor",
+    "repo": "https://github.com/hummingbot/condor"
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://github.com/hummingbot/condor/blob/2d8f563667eaa1dcadc7ed7848a29a10d095df54/README.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "A Telegram bot for monitoring and trading with Hummingbot via the **Hummingbot API**.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/hummingbot/condor/blob/2d8f563667eaa1dcadc7ed7848a29a10d095df54/README.md",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "Condor controls real trading through Hummingbot API: orders, balances, bots, and stored exchange keys",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/hummingbot/condor/blob/2d8f563667eaa1dcadc7ed7848a29a10d095df54/LICENSE",
+        "accessed": "2026-12-25 11:23 Pacific",
+        "type": "official-repo",
+        "marker": "MIT License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "notes": "Places real orders through Hummingbot, so acts_on_accounts is true. Sends anonymous usage figures unless switched off, by its README. Not tagged as chat-client: it is a bot inside Telegram. Not installed or tested.",
+  "checked": "2026-12-25"
+}
