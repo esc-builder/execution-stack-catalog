@@ -1,0 +1,66 @@
+{
+  "format_version": "0.4",
+  "id": "mineru",
+  "name": "MinerU",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Turns PDFs, scans and Office files into Markdown or structured JSON with the place of each block; its newer versions also keep a local, searchable library of documents.",
+  "pieces": [
+    {
+      "piece": "Local MinerU",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MinerU Open Source License (Apache-2.0 with extra terms)",
+    "class": "source-available",
+    "notes": "A separate licence is needed above 100 million monthly users or USD 20 million monthly revenue, and online services for others must name MinerU."
+  },
+  "cost": {
+    "model": "free"
+  },
+  "version": {
+    "latest": "4.5.2",
+    "released": "2026-12-25",
+    "source": "https://pypi.org/project/mineru/"
+  },
+  "links": {
+    "official": "https://github.com/opendatalab/MinerU",
+    "repo": "https://github.com/opendatalab/MinerU"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release 4.5.2 on 2026-12-25. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/opendatalab/MinerU/HEAD/README.md",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "Make complex documents AI-ready",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/opendatalab/MinerU/HEAD/LICENSE.md",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "MinerU Open Source License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "capture_role": "parser",
+  "notes": "Tried on 2026-12-25 on two processor cores without a graphics card, on ten public documents; counted were table values in their own row and column. Version 4.5.2, tier standard, run locally: PDFs with real text 339 of 361, clean scans 209 of 209, two small tables on a scan of 1933 201 of 212. By far the best free reader for old scans here, at 3 to 6 minutes a page. The local document library sends anonymous usage counts unless it is told not to, and a remote service can be chosen; mineru-kit parse without --remote reads on your machine.",
+  "checked": "2026-12-25"
+}

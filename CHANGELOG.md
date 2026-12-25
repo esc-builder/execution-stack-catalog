@@ -1,5 +1,10 @@
 # Changelog
 
+## Catalog: document readers
+
+- Add MinerU, Marker, PyMuPDF, OpenDataLoader PDF, OXR and img2table to source capture.
+- Docling, MarkItDown, MinerU, Marker, PyMuPDF and img2table were tried on ten public documents without a graphics card. Their notes hold the counts: Docling leads on PDFs with real text and Office files, MinerU on old scans. OpenDataLoader PDF and OXR were not tried.
+
 ## Catalog: reading video transcripts
 
 - Add yt-dlp, YouTube Transcript API, tube-bridge, yttranscript-mcp and Supadata to source capture. Three of them also offer tools over MCP, and two search local collections by meaning, so they carry those layers too.

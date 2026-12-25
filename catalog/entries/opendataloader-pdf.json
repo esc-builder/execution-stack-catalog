@@ -1,0 +1,65 @@
+{
+  "format_version": "0.4",
+  "id": "opendataloader-pdf",
+  "name": "OpenDataLoader PDF",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "Reads PDFs into JSON or Markdown with page and place for every element; a mode for hard pages passes them to a Docling server.",
+  "pieces": [
+    {
+      "piece": "Local OpenDataLoader PDF",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "Apache-2.0",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "version": {
+    "latest": "2.7.0",
+    "released": "2026-12-17",
+    "source": "https://pypi.org/project/opendataloader-pdf/"
+  },
+  "links": {
+    "official": "https://github.com/opendataloader-project/opendataloader-pdf",
+    "repo": "https://github.com/opendataloader-project/opendataloader-pdf"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Release 2.7.0 on 2026-12-17. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/opendataloader-project/opendataloader-pdf/HEAD/README.md",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "PDF data extraction",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/opendataloader-project/opendataloader-pdf/HEAD/LICENSE",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "Apache License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "capture_role": "parser",
+  "notes": "Facts from the project's own pages. Not installed or tested. PDFs only; needs Java. Its maker runs a benchmark in which its mode for hard pages leads.",
+  "checked": "2026-12-25"
+}

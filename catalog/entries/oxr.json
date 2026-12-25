@@ -1,0 +1,61 @@
+{
+  "format_version": "0.4",
+  "id": "oxr",
+  "name": "OXR",
+  "kind": "library",
+  "layers": [
+    "source-capture"
+  ],
+  "does": "A model with open weights that turns electronic or scanned pages into Markdown or JSON with reading order and places, tables and formulas included.",
+  "pieces": [
+    {
+      "piece": "Local OXR",
+      "modes": [
+        {
+          "mode": "own-computer"
+        },
+        {
+          "mode": "vps"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "OXR Open Source License (Apache-2.0 with extra terms)",
+    "class": "source-available",
+    "notes": "A separate licence is needed above USD 2 million of funding or yearly revenue."
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/SoMarkAI/OXR",
+    "repo": "https://github.com/SoMarkAI/OXR"
+  },
+  "maturity": {
+    "project_status": "active",
+    "basis": "Weights and code published in October 2026. This is not a reliability or security test."
+  },
+  "evidence": {
+    "grade": "official-excerpt",
+    "sources": [
+      {
+        "url": "https://raw.githubusercontent.com/SoMarkAI/OXR/HEAD/README.md",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "Turn documents into Agent-Friendly data.",
+        "read": "excerpt-only"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/SoMarkAI/OXR/HEAD/LICENSE",
+        "accessed": "2026-12-25 12:46 Pacific",
+        "type": "official-repo",
+        "marker": "OXR Open Source License",
+        "read": "excerpt-only"
+      }
+    ]
+  },
+  "capture_role": "parser",
+  "notes": "Facts from the project's own pages. Not installed or tested. The maker asks for Linux and an NVIDIA graphics card, 24 GB to start. A free online service exists; it takes your files.",
+  "checked": "2026-12-25"
+}
