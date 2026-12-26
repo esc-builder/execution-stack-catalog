@@ -53,9 +53,16 @@
         "type": "official-repo",
         "marker": "The MIT License (MIT)",
         "read": "excerpt-only"
+      },
+      {
+        "url": "https://github.com/zizmorcore/zizmor/blob/v1.33.1/README.md",
+        "accessed": "2026-12-25 23:40 Pacific",
+        "type": "official-repo",
+        "marker": "static analysis tool for CI/CD systems",
+        "read": "full"
       }
     ]
   },
-  "notes": "Facts from the project's own pages. Not installed or tested.",
-  "checked": "2026-12-22"
+  "notes": "Upstream facts are from the project's own pages. Maintainer-side offline use of v1.33.1 on a changed workflow was verified separately; the underlying project receipt is not public. This is evidence of use, not a security certification or proof of coverage of all audits.",
+  "checked": "2026-12-25"
 }
