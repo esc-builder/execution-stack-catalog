@@ -23,10 +23,10 @@ jobs:
         run: |
           test "$(git rev-parse HEAD)" = "$EXPECTED_SHA"
           git show HEAD:checks/pr_scrub_check.py > "$RUNNER_TEMP/pr_scrub_check.py"
-          printf '%s  %s\n' '024644f31a705a19aa08e53812bfe34bd2f7859888176b320eaf3fde43007e48' "$RUNNER_TEMP/pr_scrub_check.py" | sha256sum -c -
+          printf '%s  %s\n' '6cb4f4e245e5a6c666a87ce08f2b3bffd49b9e238768d61b93e0359461549b21' "$RUNNER_TEMP/pr_scrub_check.py" | sha256sum -c -
       - name: Scan metadata and added lines
         env:
-          SCRUB_WORDS: ${{ secrets.SCRUB_WORDS }}
+          SCRUB_ALLOWED_EMAILS: ${{ secrets.SCRUB_ALLOWED_EMAILS }}
           SCRUB_PRIVATE_REPOS: ${{ secrets.SCRUB_PRIVATE_REPOS }}
         run: python3 -I "$RUNNER_TEMP/pr_scrub_check.py" "$GITHUB_WORKSPACE"
   scrub-unit-tests:

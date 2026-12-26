@@ -3,8 +3,9 @@
 
 Blocks private bookkeeping in pull request metadata and in what a change adds:
 tracker and finding IDs, log references, chat session links, AI attribution
-trailers and footers, private document links, other private repo names, private
-words, and the personal-data and key shapes of the owner's file scrub check.
+trailers and footers, private document links, other private repo names, and the
+personal-data and key shapes. Names are not checked. Email addresses are
+checked unless they exactly match a privately configured exception.
 
 Scanned (pull_request): PR title, PR body, head branch name, every commit in
 base...head (message, author name, committer name), added lines of the diff and
@@ -12,14 +13,15 @@ added or renamed file paths. Scanned (push): commits and added lines in
 before..after. Deleted and unchanged lines are never scanned.
 
 Output: sorted JSON (source, line, pattern; the matched text is never printed),
-then PASS, STOP or UNSURE. Exit 0 PASS, 1 STOP, 2 UNSURE (word list or repo list
+then PASS, STOP or UNSURE. Exit 0 PASS, 1 STOP, 2 UNSURE (repo list
 missing), 3 ERROR (event or git data unreadable).
 
 Inputs: GITHUB_EVENT_NAME and the event file at GITHUB_EVENT_PATH (PR title,
 body, head ref, base and head SHAs; push before and after). Without an event
 file the same fields are read from PR_TITLE, PR_BODY, HEAD_REF, BASE_SHA,
-HEAD_SHA, BEFORE_SHA, AFTER_SHA (used by the tests). SCRUB_WORDS and
-SCRUB_PRIVATE_REPOS (comma lists, from repository secrets); GITHUB_REPOSITORY.
+HEAD_SHA, BEFORE_SHA, AFTER_SHA (used by the tests). SCRUB_PRIVATE_REPOS (comma
+list, from a repository secret); SCRUB_ALLOWED_EMAILS (optional comma list of
+exact addresses, from a repository secret); GITHUB_REPOSITORY.
 Optional GITHUB_STEP_SUMMARY receives the same table.
 
 Run:  python3 pr_scrub_check.py [repo_root]
@@ -75,19 +77,15 @@ PUBLIC_SPANS = {
                    r"(?![\w-]|\.\d)"),
     ],
 }
-# Author and committer names are public commit metadata, so the private word list does not apply to them.
-PUBLIC_NAME = frozenset({"word-list"})
 # A workflow line that calls this shared check names its home repo; that reference is allowed.
 USES_LINE = re.compile(r"^\s*-?\s*uses:\s*[\w.-]+/([\w.-]+)/")
 
 
-def compile_patterns(owner, repo, words, private_repos):
+def compile_patterns(owner, repo, private_repos):
     c = {k: re.compile(v) for k, v in PATTERNS.items()}
     if owner:
         c["same-owner-other-repo"] = re.compile(
             r"(?i)github\.com[:/]%s/(?!%s(?![\w.-]))[\w.-]+" % (re.escape(owner), re.escape(repo or "-")))
-    if words:
-        c["word-list"] = re.compile(r"(?<![A-Za-z])(?:%s)(?![A-Za-z])" % "|".join(re.escape(w) for w in words), re.I)
     names = [n for n in private_repos if n.lower() != (repo or "").lower()]
     if names:
         c["private-repo-name"] = re.compile(
@@ -95,12 +93,27 @@ def compile_patterns(owner, repo, words, private_repos):
     return c
 
 
-def line_hits(line, compiled):
+def normalize_email(value):
+    return re.sub(r"%40|\\u0040", "@", value, flags=re.IGNORECASE).casefold()
+
+
+def allowed_email_set(value):
+    """Optional exact-address configuration; reject invalid entries without echoing them."""
+    rx = re.compile(PATTERNS["email-address"])
+    entries = [normalize_email(w) for w in split_list(value)]
+    if any(not rx.fullmatch(w) or "@" not in w for w in entries):
+        raise ValueError("Invalid allowed email configuration")
+    return frozenset(entries)
+
+
+def line_hits(line, compiled, allowed_emails=()):
     """Names of the patterns that flag this line, after the public-shape allowances."""
     names = []
     uses = USES_LINE.match(line)
     for name, rx in compiled.items():
         found = list(rx.finditer(line))
+        if name == "email-address":
+            found = [m for m in found if normalize_email(m.group(0)) not in allowed_emails]
         if name == "private-link":
             found = [m for m in found if not PUBLIC_HOME_OK.match(m.group(0).rstrip("\"',)]"))]
         if name in ("private-repo-name", "same-owner-other-repo") and uses:
@@ -112,13 +125,11 @@ def line_hits(line, compiled):
     return names
 
 
-def scan_text(source, text, compiled, skip=frozenset()):
+def scan_text(source, text, compiled, allowed_emails=()):
     """Hits for one text source, line by line."""
     hits = []
     for n, line in enumerate(text.splitlines(), 1):
-        for name in line_hits(line, compiled):
-            if name in skip:
-                continue
+        for name in line_hits(line, compiled, allowed_emails):
             hits.append({"source": source, "line": n, "pattern": name})
     return hits
 
@@ -186,16 +197,16 @@ def event_env(env):
 def run(env, root):
     env = event_env(env)
     owner, _, repo = env.get("GITHUB_REPOSITORY", "").partition("/")
-    words = split_list(env.get("SCRUB_WORDS"))
     repos = split_list(env.get("SCRUB_PRIVATE_REPOS"))
-    compiled = compile_patterns(owner, repo, words, repos)
+    compiled = compile_patterns(owner, repo, repos)
+    allowed_emails = allowed_email_set(env.get("SCRUB_ALLOWED_EMAILS"))
     event = env.get("EVENT_NAME") or env.get("GITHUB_EVENT_NAME", "")
     hits, binary = [], []
     if event == "pull_request":
         base, head = env.get("BASE_SHA", ""), env.get("HEAD_SHA", "")
-        hits += scan_text("pr-title", env.get("PR_TITLE", ""), compiled)
-        hits += scan_text("pr-body", env.get("PR_BODY", ""), compiled)
-        hits += scan_text("branch", env.get("HEAD_REF", ""), compiled)
+        hits += scan_text("pr-title", env.get("PR_TITLE", ""), compiled, allowed_emails)
+        hits += scan_text("pr-body", env.get("PR_BODY", ""), compiled, allowed_emails)
+        hits += scan_text("branch", env.get("HEAD_REF", ""), compiled, allowed_emails)
         log_rng, diff_rng = "%s..%s" % (base, head), "%s...%s" % (base, head)
     elif event == "push":
         base, head = env.get("BEFORE_SHA", ""), env.get("AFTER_SHA", "")
@@ -205,21 +216,21 @@ def run(env, root):
     if not re.fullmatch(r"[0-9a-f]{40}", base or "") or base == ZERO or not re.fullmatch(r"[0-9a-f]{40}", head or ""):
         raise RuntimeError("base or head commit missing")
     for sha, an, cn, body in commits(root, log_rng):
-        hits += scan_text("commit %s message" % sha, body, compiled)
-        hits += scan_text("commit %s author" % sha, an, compiled, skip=PUBLIC_NAME)
-        hits += scan_text("commit %s committer" % sha, cn, compiled, skip=PUBLIC_NAME)
-    bad_names = {p for p in new_paths(root, diff_rng) if line_hits(p, compiled)}
+        hits += scan_text("commit %s message" % sha, body, compiled, allowed_emails)
+        hits += scan_text("commit %s author" % sha, an, compiled, allowed_emails)
+        hits += scan_text("commit %s committer" % sha, cn, compiled, allowed_emails)
+    bad_names = {p for p in new_paths(root, diff_rng) if line_hits(p, compiled, allowed_emails)}
     hits += [{"source": "file (name withheld)", "line": 0, "pattern": "match-in-file-name"} for _ in bad_names]
     rows, binary = added_lines(root, diff_rng)
     for path, n, text in rows:
         label = "file (name withheld)" if path in bad_names else "file " + path
-        for name in line_hits(text, compiled):
+        for name in line_hits(text, compiled, allowed_emails):
             hits.append({"source": label, "line": n, "pattern": name})
     binary = sorted("(name withheld)" if p in bad_names else p for p in binary)
     hits.sort(key=lambda h: (h["source"], h["line"], h["pattern"]))
-    verdict = "STOP" if hits else ("PASS" if words and repos else "UNSURE")
+    verdict = "STOP" if hits else ("PASS" if repos else "UNSURE")
     return verdict, {"event": event, "hits": hits, "binary_skipped": binary,
-                     "word_list_used": bool(words), "repo_list_used": bool(repos),
+                     "repo_list_used": bool(repos),
                      "note": "Matched text is never printed."}
 
 
@@ -229,7 +240,7 @@ def summary_table(verdict, report):
         lines += ["| Source | Line | Pattern |", "|---|---|---|"]
         lines += ["| %s | %s | %s |" % (h["source"], h["line"], h["pattern"]) for h in report["hits"]]
     if verdict == "UNSURE":
-        lines.append("Word list or repo list secret missing: not a pass.")
+        lines.append("Repo list secret missing: not a pass.")
     return "\n".join(lines) + "\n"
 
 

@@ -23,13 +23,14 @@ def j(*parts):
     return "".join(parts)
 
 
-WORDS = [j("Zephy", "rine"), j("Quil", "lon")]
+OWN = j("maintainer", "@", "example.org")
 REPOS = [j("alpha", "-notes"), j("beta", "-lab"), "home-repo"]
-C = pc.compile_patterns("acme-owner", "home-repo", WORDS, REPOS)
+C = pc.compile_patterns("acme-owner", "home-repo", REPOS)
+ALLOWED = pc.allowed_email_set(OWN)
 
 
 def hits(line):
-    return pc.line_hits(line, C)
+    return pc.line_hits(line, C, ALLOWED)
 
 
 GOOD = [
@@ -44,6 +45,10 @@ GOOD = [
     ("ai credit, chatgpt", j("Assisted", "-by: ChatGPT")),
     ("own repo name allowed", "home-repo docs"),
     ("shared check reference", j("      - uses: acme-owner/alpha", "-notes/tools/pr-scrub@abc123")),
+    ("configured name and address", "Sample Owner, " + OWN),
+    ("case-insensitive address", OWN.upper()),
+    ("percent-encoded address", OWN.replace("@", "%40")),
+    ("escaped address", OWN.replace("@", r"\u0040")),
     ("public doc link", "https://docs.github.com/en/actions"),
 ]
 
@@ -63,10 +68,12 @@ BAD = [
     ("ai co-author", j("Co-authored-by: Clau", "de <noreply", "@", "anthropic.com>"), "ai-trailer"),
     ("ai footer", j("Generated with [Clau", "de Code](x)"), "ai-footer"),
     ("drive link", j("https://dri", "ve.google.com/file/d/abc"), "private-link"),
-    ("private word", j("thanks Zephy", "rine"), "word-list"),
     ("other private repo name", j("see alpha", "-notes"), "private-repo-name"),
     ("other repo link", j("https://git", "hub.com/acme-owner/beta", "-lab"), "same-owner-other-repo"),
     ("email", j("pat", "@", "example.org"), "email-address"),
+    ("email that ends like the owner's", j("not.", OWN), "email-address"),
+    ("email that begins like the owner's", j(OWN, ".example.org"), "email-address"),
+    ("another address beside the owner's", j(OWN, " pat", "@", "example.org"), "email-address"),
     ("token shape", j("gh", "p_", "A" * 24), "key-or-token-shape"),
 ]
 
@@ -118,7 +125,7 @@ class GitRuns(unittest.TestCase):
     def env(self, head, **kw):
         e = {"EVENT_NAME": "pull_request", "GITHUB_REPOSITORY": "acme-owner/home-repo",
              "BASE_SHA": self.base, "HEAD_SHA": head, "PR_TITLE": "Add notes", "PR_BODY": "Adds notes.",
-             "HEAD_REF": "docs/notes", "SCRUB_WORDS": ",".join(WORDS), "SCRUB_PRIVATE_REPOS": ",".join(REPOS)}
+             "HEAD_REF": "docs/notes", "SCRUB_PRIVATE_REPOS": ",".join(REPOS)}
         e.update(kw)
         return e
 
@@ -127,12 +134,31 @@ class GitRuns(unittest.TestCase):
         verdict, rep = pc.run(self.env(head), self.d)
         self.assertEqual((verdict, rep["hits"]), ("PASS", []))
 
-    def test_author_name_may_be_a_listed_word_but_text_may_not(self):
-        sh(self.d, "git", "config", "user.name", WORDS[0])
-        head = self.commit("Add notes", "notes.txt", "plain\n")
-        self.assertEqual(pc.run(self.env(head), self.d)[0], "PASS")
-        head = self.commit("Thanks " + WORDS[0], "more.txt", "plain\n")
-        self.assertEqual(pc.run(self.env(head), self.d)[0], "STOP")
+    def test_owner_name_and_address_pass_everywhere(self):
+        sh(self.d, "git", "config", "user.name", "Sample Owner")
+        head = self.commit("Notes by Sample Owner", "sample-notes.txt", "Ask " + OWN + "\n")
+        e = self.env(head, PR_TITLE="Notes by Sample", PR_BODY=OWN, HEAD_REF="sample/notes",
+                     SCRUB_ALLOWED_EMAILS=OWN)
+        self.assertEqual(pc.run(e, self.d)[0], "PASS")
+
+    def test_unconfigured_address_stops(self):
+        head = self.commit("Add notes", "notes.txt", OWN + "\n")
+        verdict, report = pc.run(self.env(head), self.d)
+        self.assertEqual(verdict, "STOP")
+        self.assertTrue(any(h["pattern"] == "email-address" for h in report["hits"]))
+        self.assertNotIn(OWN, str(report))
+
+    def test_bad_exception_configuration_errors_without_echo(self):
+        with self.assertRaisesRegex(ValueError, "Invalid allowed email configuration"):
+            pc.allowed_email_set("not-an-address")
+
+    def test_word_list_cannot_exempt_an_address(self):
+        head = self.commit("Add notes", "notes.txt", OWN + "\n")
+        self.assertEqual(pc.run(self.env(head, SCRUB_WORDS=OWN), self.d)[0], "STOP")
+
+    def test_an_old_word_list_changes_nothing(self):
+        head = self.commit("Thanks Sample", "notes.txt", "plain\n")
+        self.assertEqual(pc.run(self.env(head, SCRUB_WORDS="Sample"), self.d)[0], "PASS")
 
     def test_seeded_bad_pr_stops_on_every_source(self):
         msg = j("Add notes\n\nClau", "de-Session: x\n")
@@ -151,15 +177,15 @@ class GitRuns(unittest.TestCase):
         self.assertEqual(verdict, "STOP")
         self.assertNotIn(j("r", "r-5"), str(rep))
 
-    def test_missing_lists_unsure(self):
+    def test_missing_repo_list_unsure(self):
         head = self.commit("Add notes", "notes.txt", "plain\n")
-        verdict, _ = pc.run(self.env(head, SCRUB_WORDS="", SCRUB_PRIVATE_REPOS=""), self.d)
+        verdict, _ = pc.run(self.env(head, SCRUB_PRIVATE_REPOS=""), self.d)
         self.assertEqual(verdict, "UNSURE")
 
     def test_push_event(self):
         head = self.commit(j("Fix R", "R-3"), "a.txt", "x\n")
         e = {"EVENT_NAME": "push", "GITHUB_REPOSITORY": "acme-owner/home-repo", "BEFORE_SHA": self.base,
-             "AFTER_SHA": head, "SCRUB_WORDS": "a", "SCRUB_PRIVATE_REPOS": "b"}
+             "AFTER_SHA": head, "SCRUB_PRIVATE_REPOS": "b"}
         self.assertEqual(pc.run(e, self.d)[0], "STOP")
 
     def test_event_file_is_read(self):
@@ -169,7 +195,7 @@ class GitRuns(unittest.TestCase):
         ev.write_text(_json.dumps({"pull_request": {"title": j("R", "R-2 notes"), "body": "", "head": {
             "ref": "docs/x", "sha": head}, "base": {"sha": self.base}}}), encoding="utf-8")
         e = {"GITHUB_EVENT_NAME": "pull_request", "GITHUB_EVENT_PATH": str(ev), "GITHUB_REPOSITORY": "acme-owner/home-repo",
-             "SCRUB_WORDS": "a", "SCRUB_PRIVATE_REPOS": "b"}
+             "SCRUB_PRIVATE_REPOS": "b"}
         verdict, rep = pc.run(e, self.d)
         ev.unlink()
         self.assertEqual((verdict, [h["source"] for h in rep["hits"]]), ("STOP", ["pr-title"]))
@@ -181,7 +207,7 @@ class GitRuns(unittest.TestCase):
             try:
                 self.assertEqual(pc.main(["x", self.d], self.env(head)), 0)
                 self.assertEqual(pc.main(["x", self.d], self.env(head, PR_TITLE=j("R", "R-1"))), 1)
-                self.assertEqual(pc.main(["x", self.d], self.env(head, SCRUB_WORDS="")), 2)
+                self.assertEqual(pc.main(["x", self.d], self.env(head, SCRUB_PRIVATE_REPOS="")), 2)
                 self.assertEqual(pc.main(["x", self.d], self.env(head, BASE_SHA="")), 3)
             finally:
                 sys.stdout = old
