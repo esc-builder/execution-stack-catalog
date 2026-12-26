@@ -1,0 +1,56 @@
+{
+  "format_version": "0.1",
+  "id": "actionlint",
+  "name": "actionlint",
+  "kind": "product",
+  "layers": [
+    "security-scan"
+  ],
+  "does": "Statically checks GitHub Actions workflow syntax, expressions, action inputs, reusable workflows and selected security issues, including script injection and hardcoded credentials.",
+  "pieces": [
+    {
+      "piece": "actionlint",
+      "modes": [
+        {
+          "mode": "own-computer"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "MIT",
+    "class": "osi-open-source"
+  },
+  "cost": {
+    "model": "free"
+  },
+  "links": {
+    "official": "https://github.com/rhysd/actionlint",
+    "repo": "https://github.com/rhysd/actionlint"
+  },
+  "maturity": {
+    "project_status": "unknown",
+    "basis": "The v1.7.12 source was checked; the latest release date was not verified."
+  },
+  "evidence": {
+    "grade": "repo-read",
+    "sources": [
+      {
+        "url": "https://github.com/rhysd/actionlint/blob/v1.7.12/README.md",
+        "accessed": "2026-12-25 23:40 Pacific",
+        "type": "official-repo",
+        "marker": "static checker for GitHub Actions workflow files",
+        "read": "full"
+      },
+      {
+        "url": "https://github.com/rhysd/actionlint/blob/v1.7.12/LICENSE.txt",
+        "accessed": "2026-12-25 23:40 Pacific",
+        "type": "official-repo",
+        "marker": "the MIT License",
+        "read": "full"
+      }
+    ]
+  },
+  "notes": "Security-scan layer fits the documented security checks. It checks workflows rather than running or orchestrating them, so it is not tagged workflow-automation. Maintainer-side offline use of v1.7.12 on a changed workflow was verified separately; the underlying project receipt is not public. This is not a universal security or syntax guarantee; no latest-version claim is made.",
+  "checked": "2026-12-25"
+}
