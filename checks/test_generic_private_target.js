@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');
+const m=require('../private-target/model.js');
+const digest='a'.repeat(64);
+const p={spec:{spec_id:'test',title:'Example',catalog_ref:'example',instances:[{id:'i'}],choices:[]},requirements:{baseline:{status:'unknown'},groups:[{id:'g',title:'Guide',requirements:[{id:'r',title:'Example'}]}]},hashes:{'stack-spec.json':digest,'target-requirements.json':digest}};
+const result=m.project(p);
+assert.equal(result.requirements[0].key,'g:r');
+assert.equal(result.instances[0].installation,'unknown');
+const r=m.receiptTemplate(p);
+Object.assign(r,{builder:'fixture',task:'fixture',revision:'fixture',results:[{requirement:'g:r',result:'pass',scope:'fixture',evidence:'fixture',at:'2026-01-01T00:00:00Z'}]});
+assert.equal(m.project(p,r).reported,1);
+assert.equal(m.project(p,r).requirements[0].verification,'not independently verified');
+assert.throws(()=>m.project(p,{...r,target_sha256:'f'.repeat(64)}));
+assert.throws(()=>m.project(p,{...r,results:[r.results[0],r.results[0]]}));
+console.log('Generic projection passed');
